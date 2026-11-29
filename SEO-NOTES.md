@@ -2903,3 +2903,17 @@ brise-roche à la journée ; terrassement de piscine en sol rocheux (forfait) ; 
 caniveau à grille au ml (devis 2026 : 110 à 180 € HT/ml) ; mur de soutènement par technique ;
 enrochement au m² ; démolition de garage, de hangar ; regard de branchement ; micro-station 8 EH ;
 phyto-épuration ; télécom/fibre en partie privée ; évacuation au-delà de 25 km.
+
+## 57e passe (29/11/2026) : la question en titre, le chiffre dès le premier paragraphe
+
+Les deux points mineurs laissés par la 55e passe.
+
+- **25 guides sans titre en forme de question** : dans chacun, le H2 qui portait la réponse
+  principale est reformulé en question (« Prix du rabotage d'enrobé en 2027 » → « Combien coûte
+  le rabotage d'un enrobé en 2027 ? »). L'identifiant du titre est conservé (ancres et liens
+  entrants intacts) ; le sommaire reprend le nouveau libellé. Plus aucun guide sans question.
+- **11 pages service sans chiffre dans le premier paragraphe** : une phrase de prix y est ajoutée,
+  tirée de la grille et liée à elle (allée carrossable, ANC, drainage, enrochement, fondations,
+  IRVE, goudronnage, mur de soutènement, tout-à-l'égout, piscine, viabilisation).
+  Non traitées : copropriété et lotissement (aucune ligne de grille ne s'y applique), pages
+  d'accueil, de contact et légales.
