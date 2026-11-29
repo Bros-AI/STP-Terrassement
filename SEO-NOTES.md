@@ -2917,3 +2917,16 @@ Les deux points mineurs laissés par la 55e passe.
   IRVE, goudronnage, mur de soutènement, tout-à-l'égout, piscine, viabilisation).
   Non traitées : copropriété et lotissement (aucune ligne de grille ne s'y applique), pages
   d'accueil, de contact et légales.
+
+## 58e passe (29/11/2026) : trois lignes de grille tirées des devis 2026
+
+Postes que les pages chiffraient et que la grille n'avait pas ; ajoutés seulement là où des
+devis réels de l'entreprise donnent le prix (HT ramené en TTC) :
+- « Caniveau à grille, fourni et posé » 120 – 200 €/ml (devis : 110 à 180 € HT/ml) ;
+- « Couche de forme en grave 0/31,5 sur 20 cm, compactée » 18 – 25 €/m² (devis : 18 € HT/m²) ;
+- « Enrochement fourni et posé, au m² de parement » 150 – 250 €/m² (devis : 150 à 200 € HT/m²),
+  ce qui donne enfin l'unité que le marché utilise, à côté des deux lignes au ml.
+
+La grille compte 88 lignes. Restent sans ligne, faute de devis : mini-pelle 8 t avec chauffeur,
+piscine en sol rocheux au forfait, démolition de garage ou de hangar, micro-station 8 EH.
+Pas de page « notre matériel » : le parc d'engins n'est renseigné nulle part (table vide dans l'ERP).
