@@ -2665,3 +2665,114 @@ page de toutes les pages.
 - **Pages d'affiliation, annuaire de partenaires, réseau de confrères par région.** Contenu
   propriétaire et décision commerciale ; le réseau par département produirait des pages hors
   zone, que la règle § 1.3 écarte.
+
+## 53e passe (29/11/2026) : suite de la revue d'experts — guides de démarches et de chantier
+
+La même revue proposait un « hub » de guides (trois guides piliers, trois tutoriels), une page
+« notre matériel », le format « question en H2, chiffre dans la première phrase, tableau » sur
+les pages service, et un JSON-LD complété (`areaServed`, `sameAs`, catalogue d'offres sur la
+page des prix). Chaque proposition a d'abord été comparée aux 71 guides existants.
+
+### Ce qui existait déjà
+
+| Proposition de la revue | Page existante | Suite donnée |
+|---|---|---|
+| Hub de guides | `blog.html` (groupes Prix, Techniques, Réglementation) | Cartes ajoutées, pas de nouveau répertoire |
+| Les étapes d'un chantier | `blog/terrassement-maison-individuelle-guide.html` (sept étapes) | Enrichi : section « Avant de commencer : autorisations et déclarations » |
+| Géotextile et drainage derrière un mur | `blog/mur-soutenement-guide.html` (coupe type), `blog/drainage-terrain-guide.html` | Enrichi : ordre de pose en huit étapes et tableau « élément, rôle, erreur » |
+| Débroussaillement | `blog/debroussaillement-obligatoire-paca.html` | Lié depuis le nouveau guide des autorisations |
+| SPANC | `blog/normes-assainissement-2026.html` | Lié depuis le guide des pentes |
+| Enrochement, mur de soutènement | `blog/enrochement-pierres-mise-en-oeuvre.html`, `blog/mur-soutenement-guide.html` | Rien à créer |
+| `sameAs`, catalogue d'offres de la page des prix | Présents (`#grille`, 83 offres, rattaché à l'entreprise par `provider`) | Rien à faire |
+
+### Quatre guides neufs (sujets sans page)
+
+- `blog/autorisation-terrassement-declaration-prealable.html` : déclaration préalable ou permis
+  d'aménager (2 m, 100 m², 2 ha), plan local d'urbanisme, PPRI, secteur protégé, formulaires et
+  délais, DT-DICT.
+- `blog/securite-tranchee-blindage-talus.html` : blindage au-delà de 1,30 m, berme de 40 cm,
+  talus, eau et gel, avec une coupe dessinée en SVG dans la page.
+- `blog/pente-canalisation-evacuation-calcul.html` : pentes par tronçon, formule, tableau de
+  dénivelés, exemple, profil en long en SVG.
+- `blog/preparer-acces-chantier-mini-pelle.html` : largeur de passage, sol, réseaux privés,
+  camion, dépôt de la terre, liste de la veille.
+
+Gabarit : celui de `prix-decaissement-terrain.html` (bandeau de contact, « En bref », sommaire,
+un seul formulaire). Les prix cités sont lus dans `tarifs.json` au moment de la génération. Liens
+entrants : `blog.html` (cartes et listes par service), plan du site, et deux à quatre guides
+voisins chacun. Illustrations d'en-tête et cartes sociales : celles de guides proches, faute
+d'outil d'image dans cette session — **à remplacer** (voir « Au propriétaire »).
+
+### Pages service : question, chiffre, tableau
+
+Les 19 pages service ont toutes une réponse chiffrée dans leur FAQ ; trois hubs n'avaient aucun
+tableau (`terrassement.html`, `vrd-assainissement.html`, `demolition.html`). Nouveau générateur
+`scripts/build-service-prices.py` : il pose avant la FAQ un H2 en forme de question, une phrase
+qui donne le chiffre et un tableau, tous lus dans `tarifs.json` (le script ne contient aucun prix,
+seulement le libellé des lignes ; un libellé introuvable l'arrête). `--check` ajouté à la CI.
+Ordre : après `build-price-data`, avant `build-dates`.
+
+### JSON-LD
+
+- `areaServed` de l'entreprise sur `index.html` et `qui-sommes-nous.html` : le cercle de 50 km est
+  conservé, complété par le département et par les communes qui ont leur page et sont nommées
+  dans le texte visible de la page (19 sur l'accueil, 9 sur « Qui sommes-nous »).
+- **Défaut trouvé en passant** : le sommaire `<details class="toc">` était lu comme une question
+  « Sommaire » dans le `FAQPage` de 78 pages. `build-faq-schema.py` l'exclut ; les 78 blocs sont
+  régénérés, et le `FAQPage` de « Qui sommes-nous », qui ne contenait que cette fausse question,
+  est supprimé.
+- `aggregateRating` : toujours absent.
+
+### Non fait, et pourquoi
+
+- **Page « notre matériel »** : le parc n'est pas connu du dépôt ; l'inventer serait une
+  affirmation non prouvée (§ 3.1).
+- **Répertoires `/guides/` et `/tutoriels/`** : tous les générateurs supposent `blog/`.
+- **« DTU 12 »** : seule une version de 1964, annulée, a été retrouvée chez l'AFNOR ; le guide de
+  sécurité s'appuie donc sur le Code du travail, pas sur ce document.
+- **Angles de talus, pente des eaux pluviales, montant des amendes d'urbanisme** : aucun chiffre
+  vérifiable sur une source officielle ; les pages donnent la règle et renvoient à l'étude de
+  sol, au règlement local ou à Service-Public.
+- Affiliation, annuaire de partenaires, pages hors zone, renommage de la page des prix, adresse
+  e-mail : décisions du propriétaire, inchangées.
+
+### Sources vérifiées le 29/11/2026
+
+- Code de l'urbanisme, R. 421-18, R. 421-19 k, R. 421-20, R. 421-23 f :
+  legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074075/LEGISCTA000006176112/
+- Permis d'aménager, seuils et délais (3 mois, 4 mois en secteur protégé) :
+  service-public.gouv.fr/particuliers/vosdroits/F17665 ; déclaration préalable (1 mois, 2 mois) :
+  F17578 ; cerfa 16703 (R1995) et 16297 (R21378).
+- DT-DICT, déclarants, délais 9/15 et 7/9 jours, renouvellement à 3 mois :
+  entreprendre.service-public.gouv.fr/vosdroits/F23491.
+- Loi sur l'eau, rubrique 3.2.2.0 (400 m², 10 000 m²) : article R. 214-1 du code de
+  l'environnement, legifrance.gouv.fr/codes/article_lc/LEGIARTI000048136763.
+- Code du travail, R. 4534-22 à R. 4534-39 (1,30 m, deux tiers, 15 cm, 40 cm) :
+  legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000018492077/.
+- Pente de 3 cm par mètre et diamètre de 125 mm du branchement : règlement du service de
+  l'assainissement des vingt communes du nord-ouest de la Métropole (10/10/2024), article 10,
+  eauxdemarseille.fr.
+- Pente de 1 cm par mètre et diamètre de 100 mm (NF DTU 60.11) : fiche pathologie A.08 de
+  l'Agence Qualité Construction, lue par extrait de recherche seulement (le PDF répond 404).
+- Pente de 2 à 4 % avant une fosse (NF DTU 64.1) : guides d'usager des filières agréées publiés
+  sur assainissement-non-collectif.developpement-durable.gouv.fr, lus par extraits.
+- Largeurs de mini-pelles : fiches d'un constructeur (0,68 à 0,99 m pour 1 t, 1,50 m pour 2,7 t).
+
+### Au propriétaire
+
+- **Liste du parc** (machines, tonnages, équipements) pour une page « notre matériel ».
+- **Photos ou illustrations** pour les quatre guides neufs, qui réutilisent celles de guides
+  voisins (l'en-tête et la carte sociale).
+- **Règlements d'assainissement** de Marseille, d'Aix-en-Provence et d'Aubagne : le guide des
+  pentes ne cite que celui des vingt communes du nord-ouest ; ajouter les autres s'ils diffèrent.
+- **Pratique de l'entreprise** : le guide des autorisations écrit que STP dépose la DICT de ses
+  chantiers et fournit les cotes et volumes du dossier de mairie ; à confirmer.
+- Largeur des machines réellement utilisées, pour remplacer les ordres de grandeur du guide d'accès.
+
+### Pièges
+
+- Encore un heredoc qui avale les `\` (`'\r\n'` devenu un saut de ligne dans un script) : réparé
+  avec l'outil de fichier. La règle du § 4 vaut pour toute chaîne à barre oblique, pas seulement
+  pour les expressions régulières.
+- `build-faq-schema --write` réécrit toutes les pages en LF : `git status` en liste 200, `git diff`
+  n'en montre que celles dont le contenu change.

@@ -15,4 +15,5 @@ jobs:
       - run: python scripts/build-sitemap.py --check
       - run: python scripts/build-dates.py --check
       - run: python scripts/build-price-data.py --check
+      - run: python scripts/build-service-prices.py --check
       - run: python scripts/build-llms-txt.py --check
