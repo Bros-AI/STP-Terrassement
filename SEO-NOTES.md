@@ -2804,3 +2804,43 @@ Le fichier existait et était complet ; il suit maintenant la proposition llmstx
 - renvoi explicite à `llms-full.txt` et à `tarifs.json` en tête.
 
 Le nom du fichier reste `llms.txt` (avec un s) : c'est celui que les assistants cherchent.
+
+## 55e passe (29/11/2026) : pages ville — question, chiffre et tableau ; audit des prix saisis à la main
+
+Audit de ce que `seo-qa.py` ne regarde pas (structure « réponse d'abord », pages minces ou
+quasi identiques, pages orphelines, cohérence). Le site est sain sur l'essentiel : aucun titre ni
+description en double, aucune page indexable orpheline, JSON-LD valide partout, aucune paire de
+pages ville ne partage plus de 21 % de son texte.
+
+### Fait
+
+- **81 pages ville sur 103 n'avaient ni tableau ni titre en forme de question.**
+  `build-service-prices.py` pose maintenant, avant la FAQ de 80 d'entre elles, une question qui
+  nomme la commune (« Combien coûte un enrobé à Gardanne en 2027 ? »), une première phrase qui
+  donne le chiffre et un tableau de trois ou quatre lignes, tous lus dans `tarifs.json`, par
+  famille de page (21 familles). La phrase dit que le prix est celui du département, pas un prix
+  propre à la commune. Les pages qui avaient déjà leur tableau ne sont pas touchées.
+- Après la passe : 1 page ville sans tableau (au lieu de 81), similarité maximale entre deux pages
+  ville 20 % (inchangée).
+
+### Trouvé, NON corrigé : les prix saisis à la main dans les pages ville
+
+`scripts/audit-city-prices.py` (nouveau, hors CI) : **99 pages ville sur 103 portent au moins une
+fourchette de prix qui n'est aucune ligne de la grille**, environ 800 occurrences. Deux cas :
+
+- un poste que la grille n'a pas (pelle de 15 t à la journée, budget d'un projet type) : pas une
+  contradiction, mais un prix sans source au sens du § 3.1 ;
+- le même poste que la grille, avec d'autres bornes (terrassement « 25 à 55 €/m³ » quand la
+  grille dit 25 à 40 ; piscine 8 × 4 m « 1 800 à 5 000 € » quand la grille dit 2 500 à 5 000) :
+  une contradiction d'une page à l'autre, et désormais dans la page, à côté du bloc généré.
+
+Non corrigé dans cette passe parce que réécrire des prix sur 99 pages demande une règle validée
+par le propriétaire : aligner sur la grille quand le poste y figure ; pour les autres, ajouter la
+ligne à la grille ou retirer le chiffre ; recalculer les exemples chiffrés qui en dépendent.
+À faire famille par famille, en commençant par `location-engins`, `terrassement-piscine` et
+`enrobe` (les plus chargées).
+
+### Restent, mineurs
+
+- 6 pages service dont le premier paragraphe ne donne aucun chiffre (elles ont leur FAQ chiffrée).
+- 25 guides sans aucun titre en forme de question.
