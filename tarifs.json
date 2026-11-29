@@ -4,7 +4,7 @@
  "annee_tarifaire": 2027,
  "verification_marche": "novembre 2026",
  "zone": "Bouches-du-Rhône (pays d'Aix, Marseille)",
- "base": "Prix indicatifs pour un particulier, toutes taxes comprises sauf mention HT (TVA 10 % pour des travaux sur un logement de plus de deux ans, 20 % sinon). Ne valent pas devis.",
+ "base": "Prix indicatifs pour un particulier, toutes taxes comprises sauf mention HT (TVA 10 % pour les travaux rattachés à un logement de plus de deux ans : accès, clôture, assainissement, drainage ; 20 % pour une construction neuve, un terrain nu ou des espaces verts). Ne valent pas devis.",
  "prestations": [
   {
    "prestation": "Terrassement terrain plat, sol meuble",
@@ -547,6 +547,16 @@
    "guide": "https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html"
   },
   {
+   "prestation": "Caniveau à grille, fourni et posé",
+   "famille": "Aménagement extérieur : enrobé, pavés, gravier, béton",
+   "min": 120.0,
+   "max": 200.0,
+   "unite": "ml",
+   "devise": "EUR",
+   "tva": "TTC",
+   "guide": "https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html"
+  },
+  {
    "prestation": "Gravier sur géotextile, fourni-posé",
    "famille": "Aménagement extérieur : enrobé, pavés, gravier, béton",
    "min": 15.0,
@@ -561,6 +571,16 @@
    "famille": "Aménagement extérieur : enrobé, pavés, gravier, béton",
    "min": 25.0,
    "max": 45.0,
+   "unite": "m²",
+   "devise": "EUR",
+   "tva": "TTC",
+   "guide": "https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html"
+  },
+  {
+   "prestation": "Couche de forme en grave 0/31,5 sur 20 cm, compactée",
+   "famille": "Aménagement extérieur : enrobé, pavés, gravier, béton",
+   "min": 18.0,
+   "max": 25.0,
    "unite": "m²",
    "devise": "EUR",
    "tva": "TTC",
@@ -602,6 +622,16 @@
    "min": 150.0,
    "max": 400.0,
    "unite": "ml",
+   "devise": "EUR",
+   "tva": "TTC",
+   "guide": "https://stp-terrassement.com/blog/enrochement-paysager-guide.html"
+  },
+  {
+   "prestation": "Enrochement fourni et posé, au m² de parement",
+   "famille": "Aménagement extérieur : enrobé, pavés, gravier, béton",
+   "min": 150.0,
+   "max": 250.0,
+   "unite": "m²",
    "devise": "EUR",
    "tva": "TTC",
    "guide": "https://stp-terrassement.com/blog/enrochement-paysager-guide.html"
@@ -771,6 +801,26 @@
    "famille": "Location d'engins avec ou sans chauffeur",
    "min": 250.0,
    "max": 400.0,
+   "unite": "jour",
+   "devise": "EUR",
+   "tva": "TTC",
+   "guide": "https://stp-terrassement.com/blog/location-minipelle-guide.html"
+  },
+  {
+   "prestation": "Mini-pelle 5 t, avec chauffeur",
+   "famille": "Location d'engins avec ou sans chauffeur",
+   "min": 600.0,
+   "max": 750.0,
+   "unite": "jour",
+   "devise": "EUR",
+   "tva": "TTC",
+   "guide": "https://stp-terrassement.com/blog/location-minipelle-guide.html"
+  },
+  {
+   "prestation": "Pelle 15 à 20 t, avec chauffeur (godet ou brise-roche)",
+   "famille": "Location d'engins avec ou sans chauffeur",
+   "min": 900.0,
+   "max": 1300.0,
    "unite": "jour",
    "devise": "EUR",
    "tva": "TTC",

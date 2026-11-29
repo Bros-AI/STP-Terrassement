@@ -2612,3 +2612,321 @@ et `srcset`, JSON-LD, balises d'en-tête, plan de site, fichiers machine, 60 lie
 - Faux positifs : « canonical » sur `/index.html` (l'URL testée n'est pas la canonique), Wikipédia
   en 429 (limite de débit du contrôle).
 - Lighthouse 13 ne s'installe pas (dépendance npm introuvable) : utiliser `lighthouse@12.2.1`.
+
+## 52e passe — revue d'experts du 28/11/2026 : ce qui était vrai, ce qui ne l'était pas
+
+Une revue externe (SEO local et moteurs de réponse) a été vérifiée point par point contre le
+dépôt et le site en ligne avant de toucher quoi que ce soit.
+
+### Corrigé
+
+- **Compteurs de la page d'accueil.** Le HTML porte bien « 100% » et « 15+ », mais le script
+  recomptait depuis zéro dès que le bloc était visible : un robot qui exécute le JavaScript sans
+  jamais défiler capturait l'animation en route (« 6% assuré », « 0+ années »). L'animation ne
+  démarre plus qu'après un vrai geste (défilement, toucher, clavier) et jamais avec
+  `prefers-reduced-motion`. Vérifié dans un navigateur : sans défilement, les quatre chiffres
+  restent ceux du HTML.
+- **Défaut trouvé par ce test, antérieur à la revue :** en fin d'animation, « 5,0 » devenait
+  « 50 » et « 24h » devenait « 24 ». Seuls les entiers simples (« 100% », « 15+ ») s'animent, et
+  l'animation finit toujours sur le texte d'origine.
+- **« 15 ans d'expérience ».** La société date de 2025 ; les quinze ans sont ceux de l'équipe
+  (règle § 3.1 de `SPECS-SEO-IA.md`). Le bandeau de confiance de 10 pages et l'étiquette du
+  compteur disent maintenant « de l'équipe ».
+- **Calculateur de cubage et de foisonnement**, dans le guide qui explique la formule
+  (`blog/comment-calculer-volume-terrassement.html`) plutôt que sur une page à part : volume en
+  place, volume foisonné, voyages de camion, budget indicatif. Les coefficients sont ceux du
+  tableau de la page ; les prix sont lus dans `tarifs.json` (`js/cubage.js`), donc jamais
+  recopiés. Sans JavaScript, la formule reste lisible.
+
+### Déjà en place, rien à faire
+
+`llms.txt` et `llms-full.txt` ; `robots.txt` ouvert nommément aux robots des moteurs de
+réponse ; JSON-LD `HomeAndConstructionBusiness` avec `legalName`, `taxID`, adresse,
+`areaServed`, `sameAs`, `hasOfferCatalog` ; date de création (18/11/2025) et « équipe de plus de
+15 ans d'expérience » sur « Qui sommes-nous » ; adresse de Simiane-Collongue dans le pied de
+page de toutes les pages.
+
+### Constats de la revue qui ne se vérifient pas
+
+- « 8 avis sur une page, 3 sur une autre » : les 15 occurrences du dépôt et les pages en ligne
+  disent 8 (`data-review-count`, lu aussi par `build-llms-txt.py`).
+- « Création : 4 décembre 2025 » : la page dit création le 18 novembre 2025, immatriculation au
+  RNE le 4 décembre.
+
+### Non fait, et pourquoi
+
+- **URL `tarifs-terrassement-2026.html`.** Pas de redirection 301 sur GitHub Pages (noté au
+  passage à 2027) : renommer ferait perdre les liens des sites qui citent la grille. À refaire le jour où
+  l'hébergement sait rediriger.
+- **Titre de l'accueil sur Aix-en-Provence.** La cohérence nom-adresse-téléphone porte sur
+  l'adresse, qui est partout celle de Simiane-Collongue ; le titre vise la requête principale.
+- **Adresse e-mail sur le domaine.** Décision du propriétaire : il faut d'abord créer la boîte.
+- **`aggregateRating`.** Règle conservée : pas de note agrégée dans le balisage.
+- **Pages d'affiliation, annuaire de partenaires, réseau de confrères par région.** Contenu
+  propriétaire et décision commerciale ; le réseau par département produirait des pages hors
+  zone, que la règle § 1.3 écarte.
+
+## 53e passe (29/11/2026) : suite de la revue d'experts — guides de démarches et de chantier
+
+La même revue proposait un « hub » de guides (trois guides piliers, trois tutoriels), une page
+« notre matériel », le format « question en H2, chiffre dans la première phrase, tableau » sur
+les pages service, et un JSON-LD complété (`areaServed`, `sameAs`, catalogue d'offres sur la
+page des prix). Chaque proposition a d'abord été comparée aux 71 guides existants.
+
+### Ce qui existait déjà
+
+| Proposition de la revue | Page existante | Suite donnée |
+|---|---|---|
+| Hub de guides | `blog.html` (groupes Prix, Techniques, Réglementation) | Cartes ajoutées, pas de nouveau répertoire |
+| Les étapes d'un chantier | `blog/terrassement-maison-individuelle-guide.html` (sept étapes) | Enrichi : section « Avant de commencer : autorisations et déclarations » |
+| Géotextile et drainage derrière un mur | `blog/mur-soutenement-guide.html` (coupe type), `blog/drainage-terrain-guide.html` | Enrichi : ordre de pose en huit étapes et tableau « élément, rôle, erreur » |
+| Débroussaillement | `blog/debroussaillement-obligatoire-paca.html` | Lié depuis le nouveau guide des autorisations |
+| SPANC | `blog/normes-assainissement-2026.html` | Lié depuis le guide des pentes |
+| Enrochement, mur de soutènement | `blog/enrochement-pierres-mise-en-oeuvre.html`, `blog/mur-soutenement-guide.html` | Rien à créer |
+| `sameAs`, catalogue d'offres de la page des prix | Présents (`#grille`, 83 offres, rattaché à l'entreprise par `provider`) | Rien à faire |
+
+### Quatre guides neufs (sujets sans page)
+
+- `blog/autorisation-terrassement-declaration-prealable.html` : déclaration préalable ou permis
+  d'aménager (2 m, 100 m², 2 ha), plan local d'urbanisme, PPRI, secteur protégé, formulaires et
+  délais, DT-DICT.
+- `blog/securite-tranchee-blindage-talus.html` : blindage au-delà de 1,30 m, berme de 40 cm,
+  talus, eau et gel, avec une coupe dessinée en SVG dans la page.
+- `blog/pente-canalisation-evacuation-calcul.html` : pentes par tronçon, formule, tableau de
+  dénivelés, exemple, profil en long en SVG.
+- `blog/preparer-acces-chantier-mini-pelle.html` : largeur de passage, sol, réseaux privés,
+  camion, dépôt de la terre, liste de la veille.
+
+Gabarit : celui de `prix-decaissement-terrain.html` (bandeau de contact, « En bref », sommaire,
+un seul formulaire). Les prix cités sont lus dans `tarifs.json` au moment de la génération. Liens
+entrants : `blog.html` (cartes et listes par service), plan du site, et deux à quatre guides
+voisins chacun. Illustrations d'en-tête et cartes sociales : celles de guides proches, faute
+d'outil d'image dans cette session — **à remplacer** (voir « Au propriétaire »).
+
+### Pages service : question, chiffre, tableau
+
+Les 19 pages service ont toutes une réponse chiffrée dans leur FAQ ; trois hubs n'avaient aucun
+tableau (`terrassement.html`, `vrd-assainissement.html`, `demolition.html`). Nouveau générateur
+`scripts/build-service-prices.py` : il pose avant la FAQ un H2 en forme de question, une phrase
+qui donne le chiffre et un tableau, tous lus dans `tarifs.json` (le script ne contient aucun prix,
+seulement le libellé des lignes ; un libellé introuvable l'arrête). `--check` ajouté à la CI.
+Ordre : après `build-price-data`, avant `build-dates`.
+
+### JSON-LD
+
+- `areaServed` de l'entreprise sur `index.html` et `qui-sommes-nous.html` : le cercle de 50 km est
+  conservé, complété par le département et par les communes qui ont leur page et sont nommées
+  dans le texte visible de la page (19 sur l'accueil, 9 sur « Qui sommes-nous »).
+- **Défaut trouvé en passant** : le sommaire `<details class="toc">` était lu comme une question
+  « Sommaire » dans le `FAQPage` de 78 pages. `build-faq-schema.py` l'exclut ; les 78 blocs sont
+  régénérés, et le `FAQPage` de « Qui sommes-nous », qui ne contenait que cette fausse question,
+  est supprimé.
+- `aggregateRating` : toujours absent.
+
+### Non fait, et pourquoi
+
+- **Page « notre matériel »** : le parc n'est pas connu du dépôt ; l'inventer serait une
+  affirmation non prouvée (§ 3.1).
+- **Répertoires `/guides/` et `/tutoriels/`** : tous les générateurs supposent `blog/`.
+- **« DTU 12 »** : seule une version de 1964, annulée, a été retrouvée chez l'AFNOR ; le guide de
+  sécurité s'appuie donc sur le Code du travail, pas sur ce document.
+- **Angles de talus, pente des eaux pluviales, montant des amendes d'urbanisme** : aucun chiffre
+  vérifiable sur une source officielle ; les pages donnent la règle et renvoient à l'étude de
+  sol, au règlement local ou à Service-Public.
+- Affiliation, annuaire de partenaires, pages hors zone, renommage de la page des prix, adresse
+  e-mail : décisions du propriétaire, inchangées.
+
+### Sources vérifiées le 29/11/2026
+
+- Code de l'urbanisme, R. 421-18, R. 421-19 k, R. 421-20, R. 421-23 f :
+  legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074075/LEGISCTA000006176112/
+- Permis d'aménager, seuils et délais (3 mois, 4 mois en secteur protégé) :
+  service-public.gouv.fr/particuliers/vosdroits/F17665 ; déclaration préalable (1 mois, 2 mois) :
+  F17578 ; cerfa 16703 (R1995) et 16297 (R21378).
+- DT-DICT, déclarants, délais 9/15 et 7/9 jours, renouvellement à 3 mois :
+  entreprendre.service-public.gouv.fr/vosdroits/F23491.
+- Loi sur l'eau, rubrique 3.2.2.0 (400 m², 10 000 m²) : article R. 214-1 du code de
+  l'environnement, legifrance.gouv.fr/codes/article_lc/LEGIARTI000048136763.
+- Code du travail, R. 4534-22 à R. 4534-39 (1,30 m, deux tiers, 15 cm, 40 cm) :
+  legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000018492077/.
+- Pente de 3 cm par mètre et diamètre de 125 mm du branchement : règlement du service de
+  l'assainissement des vingt communes du nord-ouest de la Métropole (10/10/2024), article 10,
+  eauxdemarseille.fr.
+- Pente de 1 cm par mètre et diamètre de 100 mm (NF DTU 60.11) : fiche pathologie A.08 de
+  l'Agence Qualité Construction, lue par extrait de recherche seulement (le PDF répond 404).
+- Pente de 2 à 4 % avant une fosse (NF DTU 64.1) : guides d'usager des filières agréées publiés
+  sur assainissement-non-collectif.developpement-durable.gouv.fr, lus par extraits.
+- Largeurs de mini-pelles : fiches d'un constructeur (0,68 à 0,99 m pour 1 t, 1,50 m pour 2,7 t).
+
+### Au propriétaire
+
+- **Liste du parc** (machines, tonnages, équipements) pour une page « notre matériel ».
+- **Photos ou illustrations** pour les quatre guides neufs, qui réutilisent celles de guides
+  voisins (l'en-tête et la carte sociale).
+- **Règlements d'assainissement** de Marseille, d'Aix-en-Provence et d'Aubagne : le guide des
+  pentes ne cite que celui des vingt communes du nord-ouest ; ajouter les autres s'ils diffèrent.
+- **Pratique de l'entreprise** : le guide des autorisations écrit que STP dépose la DICT de ses
+  chantiers et fournit les cotes et volumes du dossier de mairie ; à confirmer.
+- Largeur des machines réellement utilisées, pour remplacer les ordres de grandeur du guide d'accès.
+
+### Pièges
+
+- Encore un heredoc qui avale les `\` (`'\r\n'` devenu un saut de ligne dans un script) : réparé
+  avec l'outil de fichier. La règle du § 4 vaut pour toute chaîne à barre oblique, pas seulement
+  pour les expressions régulières.
+- `build-faq-schema --write` réécrit toutes les pages en LF : `git status` en liste 200, `git diff`
+  n'en montre que celles dont le contenu change.
+
+## 54e passe (29/11/2026) : défauts d'affichage de l'accueil, llms.txt au format de la proposition
+
+Relevés par le propriétaire sur captures d'écran.
+
+- **Pictogramme des cartes de service en haut à gauche de son carré** : `.fa-solid`, déclaré plus
+  bas dans la feuille, remettait `display:inline-block` par-dessus le `display:flex` de
+  `.card-icon`. Règle `i.card-icon` (plus précise) ajoutée. Vaut pour toutes les pages à cartes.
+- **Bande grise sous la photo des cartes** : l'image garde son rapport 20/11 (`.u-x65`) dans une
+  case de 220 px, plus haute qu'elle ; le dégradé de la case se voyait dans le vide. La case prend
+  le rapport de l'image (`.card-img:has(> img.u-x65)`).
+- **Bouton « Décrire mon terrain » à cheval sur l'encadré sombre** : `.problems-cta` remonte de
+  20 px ; après un `.cta-box`, il descend de 28 px.
+- Vérifié au navigateur (1280 px et 390 px) : pictogramme en `flex`, 0 px sous la photo, bouton
+  28 px sous l'encadré, aucun débordement.
+
+### llms.txt
+
+Le fichier existait et était complet ; il suit maintenant la proposition llmstxt.org jusqu'au bout :
+
+- section **« Où trouver la réponse »** : huit questions fréquentes, chacune avec la page qui y
+  répond (prix, volume, autorisations, devis, identité et assurance, communes, lexique, contact) ;
+- chaque ligne de prix est un lien `[prestation](guide) : fourchette` au lieu d'une URL nue ;
+- les réseaux sociaux et le flux passent sous **« Optional »**, le titre que la proposition réserve
+  à ce qu'un lecteur pressé peut sauter ;
+- renvoi explicite à `llms-full.txt` et à `tarifs.json` en tête.
+
+Le nom du fichier reste `llms.txt` (avec un s) : c'est celui que les assistants cherchent.
+
+## 55e passe (29/11/2026) : pages ville — question, chiffre et tableau ; audit des prix saisis à la main
+
+Audit de ce que `seo-qa.py` ne regarde pas (structure « réponse d'abord », pages minces ou
+quasi identiques, pages orphelines, cohérence). Le site est sain sur l'essentiel : aucun titre ni
+description en double, aucune page indexable orpheline, JSON-LD valide partout, aucune paire de
+pages ville ne partage plus de 21 % de son texte.
+
+### Fait
+
+- **81 pages ville sur 103 n'avaient ni tableau ni titre en forme de question.**
+  `build-service-prices.py` pose maintenant, avant la FAQ de 80 d'entre elles, une question qui
+  nomme la commune (« Combien coûte un enrobé à Gardanne en 2027 ? »), une première phrase qui
+  donne le chiffre et un tableau de trois ou quatre lignes, tous lus dans `tarifs.json`, par
+  famille de page (21 familles). La phrase dit que le prix est celui du département, pas un prix
+  propre à la commune. Les pages qui avaient déjà leur tableau ne sont pas touchées.
+- Après la passe : 1 page ville sans tableau (au lieu de 81), similarité maximale entre deux pages
+  ville 20 % (inchangée).
+
+### Trouvé, NON corrigé : les prix saisis à la main dans les pages ville
+
+`scripts/audit-city-prices.py` (nouveau, hors CI) : **99 pages ville sur 103 portent au moins une
+fourchette de prix qui n'est aucune ligne de la grille**, environ 800 occurrences. Deux cas :
+
+- un poste que la grille n'a pas (pelle de 15 t à la journée, budget d'un projet type) : pas une
+  contradiction, mais un prix sans source au sens du § 3.1 ;
+- le même poste que la grille, avec d'autres bornes (terrassement « 25 à 55 €/m³ » quand la
+  grille dit 25 à 40 ; piscine 8 × 4 m « 1 800 à 5 000 € » quand la grille dit 2 500 à 5 000) :
+  une contradiction d'une page à l'autre, et désormais dans la page, à côté du bloc généré.
+
+Non corrigé dans cette passe parce que réécrire des prix sur 99 pages demande une règle validée
+par le propriétaire : aligner sur la grille quand le poste y figure ; pour les autres, ajouter la
+ligne à la grille ou retirer le chiffre ; recalculer les exemples chiffrés qui en dépendent.
+À faire famille par famille, en commençant par `location-engins`, `terrassement-piscine` et
+`enrobe` (les plus chargées).
+
+### Restent, mineurs
+
+- 6 pages service dont le premier paragraphe ne donne aucun chiffre (elles ont leur FAQ chiffrée).
+- 25 guides sans aucun titre en forme de question.
+
+## 56e passe (29/11/2026) : un seul prix par poste — toutes les pages alignées sur la grille
+
+Demande du propriétaire : vérifier les prix 2026/2027, audit complet, tout corriger.
+
+### Vérification de la grille
+
+Deux sources, croisées ligne par ligne.
+
+- **Les devis 2026 de l'entreprise** (83 devis, lus dans l'ERP, prix unitaires HT ramenés en TTC) :
+  terrassement au m³, enrobé au m², bordures, décapage, dalle béton, pavés, enrochement et
+  location avec chauffeur tombent dans les fourchettes de la grille.
+- **Le marché** (guides de prix français 2026, niveau national : aucune donnée propre aux
+  Bouches-du-Rhône n'a été trouvée) : 69 lignes sur 85 recoupées, aucune hors d'ordre de grandeur.
+
+Changements de la grille :
+- deux lignes ajoutées, appuyées sur des devis réels : « Mini-pelle 5 t, avec chauffeur »
+  600 – 750 €/jour et « Pelle 15 à 20 t, avec chauffeur (godet ou brise-roche) » 900 – 1 300 €/jour ;
+- phrase de TVA précisée : 10 % pour les travaux rattachés à un logement de plus de deux ans
+  (accès, clôture, assainissement, drainage), 20 % pour le neuf, un terrain nu, les espaces verts.
+
+Points laissés au propriétaire (non modifiés) :
+- **évacuation des déblais** : la grille dit 25 – 35 et 30 – 45 €/m³, le marché le confirme, mais
+  les devis 2026 de l'entreprise sont le plus souvent à 40 – 55 € HT/m³ ;
+- nivellement simple 3 – 8 €/m² : les guides donnent 6 – 14 ; les devis de l'entreprise 2,5 – 7,5 HT ;
+- enrochement : la grille chiffre au ml sans dire la hauteur, le marché et les devis chiffrent au m² ;
+- eau potable (bas de fourchette haut), tractopelle nue (au-dessus des guides), poste de relevage
+  (périmètre à préciser) ;
+- `blog/prix-demolition-mur.html` raisonne en HT sur une ligne que la grille donne TTC.
+- Barème Enedis : 1 903,68 € TTC confirmé (version 8, en vigueur depuis le 28/10/2026), par une
+  source secondaire ; indexation possible en 2027.
+
+### Pages
+
+Avant : 1 317 fourchettes hors grille sur 132 pages service et ville, et des contradictions dans
+33 guides. Après : **0 sur 136 pages** ; dans les guides, chaque poste que la grille chiffre porte
+la fourchette de la grille (les sous-postes de détail restent).
+
+Règles appliquées (`scripts/check-prices.py`, en CI) :
+- chaque fourchette est la ligne de la grille qui chiffre ce poste, dans son unité, en TTC ;
+- pas de prix propre à une commune : l'angle local choisit la ligne (sol rocheux, terrain plat) ;
+- un poste absent de la grille perd son chiffre (« sur devis après visite ») ; plus de tarifs
+  semaine ou mois, plus de budgets calculés hors forfaits de la grille ;
+- les coûts de tiers (PFAC, géomètre, étude de filière, désamiantage, CACES…) sont listés dans
+  `scripts/prix-tiers.json`, seuls restes admis.
+
+Le contrôle ne juge pas le sens : une fourchette de la grille posée sur le mauvais poste passe.
+Une trentaine de cas de ce type ont été corrigés à la main pendant la passe ; d'autres peuvent rester.
+
+`devis-gratuit.html` : les sept « devis types » portaient des montants HT inventés et des totaux
+calculés ; ils donnent maintenant les prix unitaires de la grille et ses forfaits. À relire.
+
+### Candidats à une ligne de grille (chiffres retirés faute de ligne)
+
+Mini-pelle 8 t avec chauffeur ; compacteur, chargeuse ou dumper avec chauffeur ; supplément
+brise-roche à la journée ; terrassement de piscine en sol rocheux (forfait) ; fond de forme au m² ;
+caniveau à grille au ml (devis 2026 : 110 à 180 € HT/ml) ; mur de soutènement par technique ;
+enrochement au m² ; démolition de garage, de hangar ; regard de branchement ; micro-station 8 EH ;
+phyto-épuration ; télécom/fibre en partie privée ; évacuation au-delà de 25 km.
+
+## 57e passe (29/11/2026) : la question en titre, le chiffre dès le premier paragraphe
+
+Les deux points mineurs laissés par la 55e passe.
+
+- **25 guides sans titre en forme de question** : dans chacun, le H2 qui portait la réponse
+  principale est reformulé en question (« Prix du rabotage d'enrobé en 2027 » → « Combien coûte
+  le rabotage d'un enrobé en 2027 ? »). L'identifiant du titre est conservé (ancres et liens
+  entrants intacts) ; le sommaire reprend le nouveau libellé. Plus aucun guide sans question.
+- **11 pages service sans chiffre dans le premier paragraphe** : une phrase de prix y est ajoutée,
+  tirée de la grille et liée à elle (allée carrossable, ANC, drainage, enrochement, fondations,
+  IRVE, goudronnage, mur de soutènement, tout-à-l'égout, piscine, viabilisation).
+  Non traitées : copropriété et lotissement (aucune ligne de grille ne s'y applique), pages
+  d'accueil, de contact et légales.
+
+## 58e passe (29/11/2026) : trois lignes de grille tirées des devis 2026
+
+Postes que les pages chiffraient et que la grille n'avait pas ; ajoutés seulement là où des
+devis réels de l'entreprise donnent le prix (HT ramené en TTC) :
+- « Caniveau à grille, fourni et posé » 120 – 200 €/ml (devis : 110 à 180 € HT/ml) ;
+- « Couche de forme en grave 0/31,5 sur 20 cm, compactée » 18 – 25 €/m² (devis : 18 € HT/m²) ;
+- « Enrochement fourni et posé, au m² de parement » 150 – 250 €/m² (devis : 150 à 200 € HT/m²),
+  ce qui donne enfin l'unité que le marché utilise, à côté des deux lignes au ml.
+
+La grille compte 88 lignes. Restent sans ligne, faute de devis : mini-pelle 8 t avec chauffeur,
+piscine en sol rocheux au forfait, démolition de garage ou de hangar, micro-station 8 EH.
+Pas de page « notre matériel » : le parc d'engins n'est renseigné nulle part (table vide dans l'ERP).
