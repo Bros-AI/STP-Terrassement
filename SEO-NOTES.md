@@ -2612,3 +2612,56 @@ et `srcset`, JSON-LD, balises d'en-tête, plan de site, fichiers machine, 60 lie
 - Faux positifs : « canonical » sur `/index.html` (l'URL testée n'est pas la canonique), Wikipédia
   en 429 (limite de débit du contrôle).
 - Lighthouse 13 ne s'installe pas (dépendance npm introuvable) : utiliser `lighthouse@12.2.1`.
+
+## 52e passe — revue d'experts du 28/11/2026 : ce qui était vrai, ce qui ne l'était pas
+
+Une revue externe (SEO local et moteurs de réponse) a été vérifiée point par point contre le
+dépôt et le site en ligne avant de toucher quoi que ce soit.
+
+### Corrigé
+
+- **Compteurs de la page d'accueil.** Le HTML porte bien « 100% » et « 15+ », mais le script
+  recomptait depuis zéro dès que le bloc était visible : un robot qui exécute le JavaScript sans
+  jamais défiler capturait l'animation en route (« 6% assuré », « 0+ années »). L'animation ne
+  démarre plus qu'après un vrai geste (défilement, toucher, clavier) et jamais avec
+  `prefers-reduced-motion`. Vérifié dans un navigateur : sans défilement, les quatre chiffres
+  restent ceux du HTML.
+- **Défaut trouvé par ce test, antérieur à la revue :** en fin d'animation, « 5,0 » devenait
+  « 50 » et « 24h » devenait « 24 ». Seuls les entiers simples (« 100% », « 15+ ») s'animent, et
+  l'animation finit toujours sur le texte d'origine.
+- **« 15 ans d'expérience ».** La société date de 2025 ; les quinze ans sont ceux de l'équipe
+  (règle § 3.1 de `SPECS-SEO-IA.md`). Le bandeau de confiance de 10 pages et l'étiquette du
+  compteur disent maintenant « de l'équipe ».
+- **Calculateur de cubage et de foisonnement**, dans le guide qui explique la formule
+  (`blog/comment-calculer-volume-terrassement.html`) plutôt que sur une page à part : volume en
+  place, volume foisonné, voyages de camion, budget indicatif. Les coefficients sont ceux du
+  tableau de la page ; les prix sont lus dans `tarifs.json` (`js/cubage.js`), donc jamais
+  recopiés. Sans JavaScript, la formule reste lisible.
+
+### Déjà en place, rien à faire
+
+`llms.txt` et `llms-full.txt` ; `robots.txt` ouvert nommément aux robots des moteurs de
+réponse ; JSON-LD `HomeAndConstructionBusiness` avec `legalName`, `taxID`, adresse,
+`areaServed`, `sameAs`, `hasOfferCatalog` ; date de création (18/11/2025) et « équipe de plus de
+15 ans d'expérience » sur « Qui sommes-nous » ; adresse de Simiane-Collongue dans le pied de
+page de toutes les pages.
+
+### Constats de la revue qui ne se vérifient pas
+
+- « 8 avis sur une page, 3 sur une autre » : les 15 occurrences du dépôt et les pages en ligne
+  disent 8 (`data-review-count`, lu aussi par `build-llms-txt.py`).
+- « Création : 4 décembre 2025 » : la page dit création le 18 novembre 2025, immatriculation au
+  RNE le 4 décembre.
+
+### Non fait, et pourquoi
+
+- **URL `tarifs-terrassement-2026.html`.** Pas de redirection 301 sur GitHub Pages (noté au
+  passage à 2027) : renommer ferait perdre les liens des sites qui citent la grille. À refaire le jour où
+  l'hébergement sait rediriger.
+- **Titre de l'accueil sur Aix-en-Provence.** La cohérence nom-adresse-téléphone porte sur
+  l'adresse, qui est partout celle de Simiane-Collongue ; le titre vise la requête principale.
+- **Adresse e-mail sur le domaine.** Décision du propriétaire : il faut d'abord créer la boîte.
+- **`aggregateRating`.** Règle conservée : pas de note agrégée dans le balisage.
+- **Pages d'affiliation, annuaire de partenaires, réseau de confrères par région.** Contenu
+  propriétaire et décision commerciale ; le réseau par département produirait des pages hors
+  zone, que la règle § 1.3 écarte.

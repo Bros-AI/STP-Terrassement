@@ -638,7 +638,9 @@ document.addEventListener('DOMContentLoaded', () => {
         
         let number = parseFloat(target.replace(/[^\d.]/g, ''));
         
-        if (isNaN(number)) return;
+        // Only a plain whole figure counts up (« 100% », « 15+ »). « 5,0 » ended as « 50 »
+        // and « 24h » as « 24 »: those are left as written.
+        if (isNaN(number) || !/^\d+[%+]?$/.test(target)) return;
         
         let current = 0;
         const increment = number / 50;
@@ -648,7 +650,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const timer = setInterval(() => {
             current += increment;
             if (current >= number) {
-                element.textContent = number + (hasDivider ? '/5' : '') + (isPercentage ? '%' : '') + (hasPlus ? '+' : '');
+                element.textContent = target; // exactly what the page says
                 clearInterval(timer);
             } else {
                 let displayValue = hasDivider && number < 5 ? current.toFixed(1) : Math.floor(current);
@@ -666,7 +668,20 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, { threshold: 0.5 });
 
-    stats.forEach(stat => statsObserver.observe(stat));
+    // The figures are in the HTML (100%, 15+, 5,0, 24h) and stay there. The count-up
+    // only starts once a person has really scrolled, touched or typed: a crawler that
+    // runs the script but never scrolls used to capture the animation half-way and
+    // read « 6% assuré » and « 0+ années » (expert review, 2026-11-28).
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduced && stats.length) {
+        const gestures = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'wheel'];
+        const arm = (e) => {
+            if (!e.isTrusted) return;
+            gestures.forEach(g => window.removeEventListener(g, arm));
+            stats.forEach(stat => statsObserver.observe(stat));
+        };
+        gestures.forEach(g => window.addEventListener(g, arm, { passive: true }));
+    }
 
     // ========================================
     // LAZY LOADING FOR IMAGES
