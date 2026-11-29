@@ -73,7 +73,7 @@ def as_json(year, checked, rows):
         'verification_marche': checked,
         'zone': "Bouches-du-Rhône (pays d'Aix, Marseille)",
         'base': "Prix indicatifs pour un particulier, toutes taxes comprises sauf mention HT "
-                "(TVA 10 % pour des travaux sur un logement de plus de deux ans, 20 % sinon). Ne valent pas devis.",
+                "(TVA 10 % pour les travaux rattachés à un logement de plus de deux ans : accès, clôture, assainissement, drainage ; 20 % pour une construction neuve, un terrain nu ou des espaces verts). Ne valent pas devis.",
         'prestations': rows,
     }
     return json.dumps(data, ensure_ascii=False, indent=1) + '\n'

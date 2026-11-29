@@ -4,7 +4,7 @@
  "annee_tarifaire": 2027,
  "verification_marche": "novembre 2026",
  "zone": "Bouches-du-Rhône (pays d'Aix, Marseille)",
- "base": "Prix indicatifs pour un particulier, toutes taxes comprises sauf mention HT (TVA 10 % pour des travaux sur un logement de plus de deux ans, 20 % sinon). Ne valent pas devis.",
+ "base": "Prix indicatifs pour un particulier, toutes taxes comprises sauf mention HT (TVA 10 % pour les travaux rattachés à un logement de plus de deux ans : accès, clôture, assainissement, drainage ; 20 % pour une construction neuve, un terrain nu ou des espaces verts). Ne valent pas devis.",
  "prestations": [
   {
    "prestation": "Terrassement terrain plat, sol meuble",
@@ -771,6 +771,26 @@
    "famille": "Location d'engins avec ou sans chauffeur",
    "min": 250.0,
    "max": 400.0,
+   "unite": "jour",
+   "devise": "EUR",
+   "tva": "TTC",
+   "guide": "https://stp-terrassement.com/blog/location-minipelle-guide.html"
+  },
+  {
+   "prestation": "Mini-pelle 5 t, avec chauffeur",
+   "famille": "Location d'engins avec ou sans chauffeur",
+   "min": 600.0,
+   "max": 750.0,
+   "unite": "jour",
+   "devise": "EUR",
+   "tva": "TTC",
+   "guide": "https://stp-terrassement.com/blog/location-minipelle-guide.html"
+  },
+  {
+   "prestation": "Pelle 15 à 20 t, avec chauffeur (godet ou brise-roche)",
+   "famille": "Location d'engins avec ou sans chauffeur",
+   "min": 900.0,
+   "max": 1300.0,
    "unite": "jour",
    "devise": "EUR",
    "tva": "TTC",

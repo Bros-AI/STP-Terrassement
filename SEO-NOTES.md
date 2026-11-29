@@ -2844,3 +2844,62 @@ ligne à la grille ou retirer le chiffre ; recalculer les exemples chiffrés qui
 
 - 6 pages service dont le premier paragraphe ne donne aucun chiffre (elles ont leur FAQ chiffrée).
 - 25 guides sans aucun titre en forme de question.
+
+## 56e passe (29/11/2026) : un seul prix par poste — toutes les pages alignées sur la grille
+
+Demande du propriétaire : vérifier les prix 2026/2027, audit complet, tout corriger.
+
+### Vérification de la grille
+
+Deux sources, croisées ligne par ligne.
+
+- **Les devis 2026 de l'entreprise** (83 devis, lus dans l'ERP, prix unitaires HT ramenés en TTC) :
+  terrassement au m³, enrobé au m², bordures, décapage, dalle béton, pavés, enrochement et
+  location avec chauffeur tombent dans les fourchettes de la grille.
+- **Le marché** (guides de prix français 2026, niveau national : aucune donnée propre aux
+  Bouches-du-Rhône n'a été trouvée) : 69 lignes sur 85 recoupées, aucune hors d'ordre de grandeur.
+
+Changements de la grille :
+- deux lignes ajoutées, appuyées sur des devis réels : « Mini-pelle 5 t, avec chauffeur »
+  600 – 750 €/jour et « Pelle 15 à 20 t, avec chauffeur (godet ou brise-roche) » 900 – 1 300 €/jour ;
+- phrase de TVA précisée : 10 % pour les travaux rattachés à un logement de plus de deux ans
+  (accès, clôture, assainissement, drainage), 20 % pour le neuf, un terrain nu, les espaces verts.
+
+Points laissés au propriétaire (non modifiés) :
+- **évacuation des déblais** : la grille dit 25 – 35 et 30 – 45 €/m³, le marché le confirme, mais
+  les devis 2026 de l'entreprise sont le plus souvent à 40 – 55 € HT/m³ ;
+- nivellement simple 3 – 8 €/m² : les guides donnent 6 – 14 ; les devis de l'entreprise 2,5 – 7,5 HT ;
+- enrochement : la grille chiffre au ml sans dire la hauteur, le marché et les devis chiffrent au m² ;
+- eau potable (bas de fourchette haut), tractopelle nue (au-dessus des guides), poste de relevage
+  (périmètre à préciser) ;
+- `blog/prix-demolition-mur.html` raisonne en HT sur une ligne que la grille donne TTC.
+- Barème Enedis : 1 903,68 € TTC confirmé (version 8, en vigueur depuis le 28/10/2026), par une
+  source secondaire ; indexation possible en 2027.
+
+### Pages
+
+Avant : 1 317 fourchettes hors grille sur 132 pages service et ville, et des contradictions dans
+33 guides. Après : **0 sur 136 pages** ; dans les guides, chaque poste que la grille chiffre porte
+la fourchette de la grille (les sous-postes de détail restent).
+
+Règles appliquées (`scripts/check-prices.py`, en CI) :
+- chaque fourchette est la ligne de la grille qui chiffre ce poste, dans son unité, en TTC ;
+- pas de prix propre à une commune : l'angle local choisit la ligne (sol rocheux, terrain plat) ;
+- un poste absent de la grille perd son chiffre (« sur devis après visite ») ; plus de tarifs
+  semaine ou mois, plus de budgets calculés hors forfaits de la grille ;
+- les coûts de tiers (PFAC, géomètre, étude de filière, désamiantage, CACES…) sont listés dans
+  `scripts/prix-tiers.json`, seuls restes admis.
+
+Le contrôle ne juge pas le sens : une fourchette de la grille posée sur le mauvais poste passe.
+Une trentaine de cas de ce type ont été corrigés à la main pendant la passe ; d'autres peuvent rester.
+
+`devis-gratuit.html` : les sept « devis types » portaient des montants HT inventés et des totaux
+calculés ; ils donnent maintenant les prix unitaires de la grille et ses forfaits. À relire.
+
+### Candidats à une ligne de grille (chiffres retirés faute de ligne)
+
+Mini-pelle 8 t avec chauffeur ; compacteur, chargeuse ou dumper avec chauffeur ; supplément
+brise-roche à la journée ; terrassement de piscine en sol rocheux (forfait) ; fond de forme au m² ;
+caniveau à grille au ml (devis 2026 : 110 à 180 € HT/ml) ; mur de soutènement par technique ;
+enrochement au m² ; démolition de garage, de hangar ; regard de branchement ; micro-station 8 EH ;
+phyto-épuration ; télécom/fibre en partie privée ; évacuation au-delà de 25 km.

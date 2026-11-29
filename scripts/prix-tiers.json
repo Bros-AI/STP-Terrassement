@@ -1,0 +1,15 @@
+{
+ "note": "Couts de TIERS cites dans les pages : ce ne sont pas des prix de l'entreprise, ils ne figurent donc pas dans la grille (tarifs.json). check-prices.py les admet. Toute autre fourchette doit etre une ligne de la grille.",
+ "couts": [
+  {"min": 20, "max": 50, "libelle": "Désamiantage par une entreprise certifiée, au m²"},
+  {"min": 300, "max": 800, "libelle": "Formation CACES"},
+  {"min": 400, "max": 800, "libelle": "Étude de filière ANC par un bureau d'études"},
+  {"min": 1500, "max": 4000, "libelle": "Branchement public sous voirie, facturé par l'exploitant du réseau"},
+  {"min": 3000, "max": 4500, "libelle": "PFAC pour 100 à 150 m² de plancher (30 €/m²)"},
+  {"min": 200, "max": 400, "libelle": "Alimentation électrique d'une micro-station par un électricien"},
+  {"min": 800, "max": 2000, "libelle": "Raccordement au gaz (GRDF)"},
+  {"min": 800, "max": 2500, "libelle": "Géomètre-expert : bornage et plan topographique"},
+  {"min": 400, "max": 1200, "libelle": "Relevé topographique par un géomètre"},
+  {"min": 15000, "max": 25000, "libelle": "Plus-value d'un terrain vendu viabilisé (pas une prestation)"}
+ ]
+}
