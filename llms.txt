@@ -4,6 +4,8 @@
 
 Dernière mise à jour : 2026-11-29 · Sitemap : https://stp-terrassement.com/sitemap.xml · Plan du site : https://stp-terrassement.com/plan-du-site.html
 
+Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et la FAQ de chaque guide : https://stp-terrassement.com/llms-full.txt. Tous les prix en données : https://stp-terrassement.com/tarifs.json.
+
 ## Identité
 
 - Raison sociale : SOPHIE TERRASSEMENT PROVENCE (SAS)
@@ -28,93 +30,104 @@ Dernière mise à jour : 2026-11-29 · Sitemap : https://stp-terrassement.com/si
 - Devis gratuit sous 24 h, visite sur place avant chiffrage ferme : https://stp-terrassement.com/devis-gratuit.html
 - Qui sommes-nous (identité, assurance, méthode) : https://stp-terrassement.com/qui-sommes-nous.html
 
+## Où trouver la réponse
+
+- [Combien coûte un terrassement, une tranchée, un enrobé ?](https://stp-terrassement.com/tarifs-terrassement-2026.html) : grille des prix 2027, par prestation et par unité ; mêmes chiffres en JSON dans tarifs.json
+- [Quel volume de terre à évacuer ?](https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html) : formule, coefficients de foisonnement par nature de sol, calculateur de cubage et de budget
+- [Faut-il une autorisation pour terrasser ?](https://stp-terrassement.com/blog/autorisation-terrassement-declaration-prealable.html) : déclaration préalable, permis d'aménager, PPRI, DT-DICT, avec les articles de loi
+- [À quoi ressemble un devis de terrassement ?](https://stp-terrassement.com/devis-gratuit.html) : exemples chiffrés poste par poste, mentions obligatoires, demande de devis
+- [Qui est l'entreprise, est-elle assurée ?](https://stp-terrassement.com/qui-sommes-nous.html) : identité légale, assurance décennale, méthode de travail
+- [Intervient-elle dans ma commune ?](https://stp-terrassement.com/zones-intervention.html) : communes couvertes dans les Bouches-du-Rhône et pages par commune
+- [Que veut dire ce terme de chantier ?](https://stp-terrassement.com/lexique-terrassement.html) : définitions simples : déblai, remblai, foisonnement, fond de forme…
+- [Comment joindre l'entreprise ?](https://stp-terrassement.com/contact.html) : téléphone, WhatsApp, formulaire ; réponse sous 24 h
+
 ## Prix de référence 2027 (grille vérifiée novembre 2026)
 
 Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône. Source : https://stp-terrassement.com/tarifs-terrassement-2026.html — version JSON : https://stp-terrassement.com/tarifs.json
 
-- Terrassement terrain plat, sol meuble : 25 à 40 € (m³, TTC) — https://stp-terrassement.com/blog/prix-terrassement-m2.html
-- Terrassement terrain en pente : 35 à 55 € (m³, TTC) — https://stp-terrassement.com/blog/terrassement-terrain-en-pente.html
-- Terrassement sol rocheux (BRH) : 50 à 90 € (m³, TTC) — https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html
-- Décaissement / mise à niveau : 15 à 30 € (m³, TTC) — https://stp-terrassement.com/blog/prix-nivellement-terrain.html
-- Nivellement simple (réglage de surface) : 3 à 8 € (m², TTC) — https://stp-terrassement.com/blog/prix-nivellement-terrain.html
-- Décapage de terre végétale (15 à 25 cm) : 3 à 6 € (m², TTC) — https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html
-- Remblai en terre saine, fourni-livré : 15 à 35 € (m³, TTC) — https://stp-terrassement.com/blog/prix-remblai-terrain.html
-- Tout-venant 0/80, fourni-livré : 20 à 40 € (m³, TTC) — https://stp-terrassement.com/blog/prix-remblai-terrain.html
-- Semelles filantes de fondation : 100 à 200 € (ml, TTC) — https://stp-terrassement.com/blog/prix-fondations-maison.html
-- Radier (dalle portée) : 120 à 200 € (m², TTC) — https://stp-terrassement.com/blog/prix-fondations-maison.html
-- Micropieux (par micropieu de 6 à 12 m, hors amenée de la foreuse) : 1 000 à 2 000 € (u, TTC) — https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html
-- Étude de sol G1 (étude préalable) : 800 à 1 500 € (forfait, TTC) — https://stp-terrassement.com/blog/etude-sol-g1-g2.html
-- Étude de sol G2 AVP (avant-projet) : 1 200 à 2 500 € (forfait, TTC) — https://stp-terrassement.com/blog/etude-sol-g1-g2.html
-- Étude de sol G2 AVP + PRO (mission complète) : 1 800 à 3 500 € (forfait, TTC) — https://stp-terrassement.com/blog/etude-sol-g1-g2.html
-- Terrassement piscine 6x3 m, sol meuble : 1 500 à 3 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html
-- Terrassement piscine 8x4 m, sol meuble : 2 500 à 5 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html
-- Terrassement piscine 10x5 m, sol meuble : 4 000 à 7 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html
-- Excavation sous-sol, sol meuble : 25 à 35 € (m³, TTC) — https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html
-- Excavation sous-sol, calcaire compact : 50 à 75 € (m³, TTC) — https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html
-- Vide sanitaire (vs dalle sur terre-plein 50 – 90 €/m²) : 90 à 150 € (m², TTC) — https://stp-terrassement.com/blog/prix-vide-sanitaire.html
-- Évacuation de déblais inertes, chargement + transport + ISDI, décharge à moins de 10 km : 25 à 35 € (m³, TTC) — https://stp-terrassement.com/blog/prix-evacuation-gravats.html
-- Évacuation de déblais inertes, décharge à 10 – 25 km : 30 à 45 € (m³, TTC) — https://stp-terrassement.com/blog/prix-evacuation-gravats.html
-- Benne 8 m³ posée et enlevée (Aix / Marseille) : 250 à 400 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-evacuation-gravats.html
-- Tranchée 0,80 m en terre ordinaire : 25 à 35 € (ml, TTC) — https://stp-terrassement.com/blog/prix-tranchee-ml.html
-- Tranchée 0,80 m en sol calcaire / rocheux (BRH) : 40 à 70 € (ml, TTC) — https://stp-terrassement.com/blog/prix-tranchee-ml.html
-- Tranchée commune multi-réseaux : 45 à 80 € (ml, TTC) — https://stp-terrassement.com/blog/prix-tranchee-ml.html
-- Raccordement au tout-à-l'égout, budget complet (partie privée + branchement public + PFAC) : 6 000 à 16 000 € (forfait, TTC) — https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html
-- Raccordement au tout-à-l'égout, partie privée seule : 3 000 à 9 000 € (forfait, TTC) — https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html
-- Poste de relevage individuel, posé : 3 500 à 7 000 € (forfait, TTC) — https://stp-terrassement.com/blog/poste-relevage-prix.html
-- Fosse toutes eaux + épandage (ANC, posé TTC) : 6 000 à 10 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html
-- Filtre compact (ANC, posé TTC) : 8 000 à 12 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html
-- Micro-station 5 EH (ANC, posée TTC) : 7 000 à 11 000 € (forfait, TTC) — https://stp-terrassement.com/blog/micro-station-epuration-guide.html
-- Filtre à sable vertical (ANC, posé TTC) : 6 000 à 12 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html
-- Raccordement eau potable, nouveau branchement (budget complet) : 2 000 à 4 500 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html
-- Raccordement Enedis, moins de 30 m (facture Enedis 1 903,68 € TTC + travaux privés) : 2 200 à 3 500 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-raccordement-enedis.html
-- Raccordement Enedis, 30 à 100 m, sans extension de réseau : 3 500 à 8 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-raccordement-enedis.html
-- Raccordement Enedis avec extension de réseau : 7 000 à 16 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-raccordement-enedis.html
-- Puits perdu busé Ø1 m, 2 à 3 m de profondeur : 1 500 à 3 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-puits-perdu.html
-- Drain périphérique de maison neuve, en fouille ouverte : 40 à 80 € (ml, TTC) — https://stp-terrassement.com/blog/drainage-terrain-guide.html
-- Drain périphérique autour d'une maison existante : 150 à 300 € (ml, TTC) — https://stp-terrassement.com/blog/drainage-terrain-guide.html
-- Cuve de récupération d'eau de pluie 5 000 l, posée : 4 500 à 7 000 € (forfait, TTC) — https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html
-- Viabilisation complète (eau, électricité, assainissement collectif, télécom), hors PFAC : 7 000 à 18 000 € (forfait, TTC) — https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html
-- Enrobé à chaud noir, posé (hors préparation) : 30 à 55 € (m², TTC) — https://stp-terrassement.com/blog/prix-enrobe-m2.html
-- Enrobé coloré, posé : 45 à 75 € (m², TTC) — https://stp-terrassement.com/blog/prix-enrobe-m2.html
-- Enrobé drainant, posé : 50 à 75 € (m², TTC) — https://stp-terrassement.com/blog/enrobe-drainant-prix.html
-- Enrobé à froid (petites surfaces, réparations) : 25 à 40 € (m², TTC) — https://stp-terrassement.com/blog/enrobe-chaud-vs-froid.html
-- Rabotage + réfection en enrobé : 45 à 80 € (m², TTC) — https://stp-terrassement.com/blog/rabotage-enrobe-prix.html
-- Allée de garage 30 m² en enrobé (budget total TTC) : 1 800 à 3 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-enrobe-m2.html
-- Goudronnage bicouche économique : 15 à 30 € (m², TTC) — https://stp-terrassement.com/blog/prix-goudronnage-allee.html
-- Allée goudronnée 100 m² (budget total) : 4 000 à 10 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-goudronnage-allee.html
-- Pavés béton 6 cm, fournis et posés (hors terrassement) : 50 à 90 € (m², TTC) — https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html
-- Pavés béton 8 cm carrossables, fournis et posés : 60 à 110 € (m², TTC) — https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html
-- Béton désactivé, fourni et posé : 80 à 130 € (m², TTC) — https://stp-terrassement.com/blog/plage-piscine-prix-revetement.html
-- Bordures béton P1 / T2, posées : 25 à 50 € (ml, TTC) — https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html
-- Gravier sur géotextile, fourni-posé : 15 à 35 € (m², TTC) — https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html
-- Empierrement concassé compacté : 25 à 45 € (m², TTC) — https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html
-- Gravier stabilisé (dalle nid d'abeille) : 35 à 70 € (m², TTC) — https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html
-- Dalle béton fournie et posée : 55 à 110 € (m², TTC) — https://stp-terrassement.com/blog/prix-dalle-beton-m2.html
-- Enrochement paysager : 80 à 150 € (ml, TTC) — https://stp-terrassement.com/blog/enrochement-paysager-guide.html
-- Enrochement de soutènement : 150 à 400 € (ml, TTC) — https://stp-terrassement.com/blog/enrochement-paysager-guide.html
-- Mur de soutènement (enrochement, gabions, béton banché) : 150 à 450 € (m², TTC) — https://stp-terrassement.com/blog/mur-soutenement-guide.html
-- Maison en parpaings de plain-pied : 80 à 150 € (m², TTC) — https://stp-terrassement.com/blog/cout-demolition-maison.html
-- Maison en pierre : 120 à 220 € (m², TTC) — https://stp-terrassement.com/blog/cout-demolition-maison.html
-- Maison 100 m² (budget total) : 8 000 à 15 000 € (forfait, TTC) — https://stp-terrassement.com/blog/cout-demolition-maison.html
-- Dalle béton non armée 8 à 12 cm : 25 à 40 € (m², TTC) — https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html
-- Dalle béton armée 15 à 20 cm : 50 à 80 € (m², TTC) — https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html
-- Comblement partiel d'une piscine 8x4 m : 4 500 à 6 500 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-comblement-piscine.html
-- Démolition complète d'une piscine 8x4 m + évacuation : 8 500 à 12 000 € (forfait, TTC) — https://stp-terrassement.com/blog/prix-comblement-piscine.html
-- Débroussaillement manuel (OLD), garrigue dense, évacuation ou broyage compris : 0,80 à 2,50 € (m², TTC) — https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html
-- Débroussaillement mécanique (broyeur forestier) : 0,30 à 1 € (m², TTC) — https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html
-- Rognage de souche, Ø 30 à 50 cm : 150 à 300 € (u, TTC) — https://stp-terrassement.com/blog/dessouchage-prix-souche.html
-- Arrachage de souche à la pelle (engin déjà sur place) : 100 à 300 € (u, TTC) — https://stp-terrassement.com/blog/dessouchage-prix-souche.html
-- Repérage amiante avant démolition : 400 à 1 000 € (forfait, TTC) — https://stp-terrassement.com/blog/cout-demolition-maison.html
-- Démolition d'un mur de clôture en parpaing, évacuation comprise : 25 à 50 € (m² de mur, TTC) — https://stp-terrassement.com/blog/prix-demolition-mur.html
-- Mini-pelle 1,5 à 3 t, location nue : 200 à 300 € (jour, TTC) — https://stp-terrassement.com/blog/location-minipelle-guide.html
-- Mini-pelle 1,5 à 3 t, avec chauffeur : 500 à 600 € (jour, TTC) — https://stp-terrassement.com/blog/location-minipelle-guide.html
-- Mini-pelle 3 à 5 t, location nue : 250 à 400 € (jour, TTC) — https://stp-terrassement.com/blog/location-minipelle-guide.html
-- Tractopelle, location nue : 250 à 450 € (jour, TTC) — https://stp-terrassement.com/blog/location-tractopelle-prix.html
-- Tractopelle avec chauffeur : 60 à 90 € (heure, TTC) — https://stp-terrassement.com/blog/location-tractopelle-prix.html
-- Tractopelle équipé BRH, avec chauffeur : 80 à 110 € (heure, TTC) — https://stp-terrassement.com/blog/location-tractopelle-prix.html
-- Chargeuse compacte, location nue : 200 à 320 € (jour, TTC) — https://stp-terrassement.com/blog/location-chargeuse-compacte.html
-- Dumper 1 à 3 t, location nue : 100 à 180 € (jour, TTC) — https://stp-terrassement.com/blog/location-minipelle-guide.html
-- Transport porte-engin aller-retour, engin jusqu'à 5 t (moins de 30 km) : 150 à 300 € (forfait, TTC) — https://stp-terrassement.com/blog/location-minipelle-guide.html
+- [Terrassement terrain plat, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-m2.html) : 25 à 40 € (m³, TTC)
+- [Terrassement terrain en pente](https://stp-terrassement.com/blog/terrassement-terrain-en-pente.html) : 35 à 55 € (m³, TTC)
+- [Terrassement sol rocheux (BRH)](https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html) : 50 à 90 € (m³, TTC)
+- [Décaissement / mise à niveau](https://stp-terrassement.com/blog/prix-nivellement-terrain.html) : 15 à 30 € (m³, TTC)
+- [Nivellement simple (réglage de surface)](https://stp-terrassement.com/blog/prix-nivellement-terrain.html) : 3 à 8 € (m², TTC)
+- [Décapage de terre végétale (15 à 25 cm)](https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html) : 3 à 6 € (m², TTC)
+- [Remblai en terre saine, fourni-livré](https://stp-terrassement.com/blog/prix-remblai-terrain.html) : 15 à 35 € (m³, TTC)
+- [Tout-venant 0/80, fourni-livré](https://stp-terrassement.com/blog/prix-remblai-terrain.html) : 20 à 40 € (m³, TTC)
+- [Semelles filantes de fondation](https://stp-terrassement.com/blog/prix-fondations-maison.html) : 100 à 200 € (ml, TTC)
+- [Radier (dalle portée)](https://stp-terrassement.com/blog/prix-fondations-maison.html) : 120 à 200 € (m², TTC)
+- [Micropieux (par micropieu de 6 à 12 m, hors amenée de la foreuse)](https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html) : 1 000 à 2 000 € (u, TTC)
+- [Étude de sol G1 (étude préalable)](https://stp-terrassement.com/blog/etude-sol-g1-g2.html) : 800 à 1 500 € (forfait, TTC)
+- [Étude de sol G2 AVP (avant-projet)](https://stp-terrassement.com/blog/etude-sol-g1-g2.html) : 1 200 à 2 500 € (forfait, TTC)
+- [Étude de sol G2 AVP + PRO (mission complète)](https://stp-terrassement.com/blog/etude-sol-g1-g2.html) : 1 800 à 3 500 € (forfait, TTC)
+- [Terrassement piscine 6x3 m, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html) : 1 500 à 3 000 € (forfait, TTC)
+- [Terrassement piscine 8x4 m, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html) : 2 500 à 5 000 € (forfait, TTC)
+- [Terrassement piscine 10x5 m, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html) : 4 000 à 7 000 € (forfait, TTC)
+- [Excavation sous-sol, sol meuble](https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html) : 25 à 35 € (m³, TTC)
+- [Excavation sous-sol, calcaire compact](https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html) : 50 à 75 € (m³, TTC)
+- [Vide sanitaire (vs dalle sur terre-plein 50 – 90 €/m²)](https://stp-terrassement.com/blog/prix-vide-sanitaire.html) : 90 à 150 € (m², TTC)
+- [Évacuation de déblais inertes, chargement + transport + ISDI, décharge à moins de 10 km](https://stp-terrassement.com/blog/prix-evacuation-gravats.html) : 25 à 35 € (m³, TTC)
+- [Évacuation de déblais inertes, décharge à 10 – 25 km](https://stp-terrassement.com/blog/prix-evacuation-gravats.html) : 30 à 45 € (m³, TTC)
+- [Benne 8 m³ posée et enlevée (Aix / Marseille)](https://stp-terrassement.com/blog/prix-evacuation-gravats.html) : 250 à 400 € (forfait, TTC)
+- [Tranchée 0,80 m en terre ordinaire](https://stp-terrassement.com/blog/prix-tranchee-ml.html) : 25 à 35 € (ml, TTC)
+- [Tranchée 0,80 m en sol calcaire / rocheux (BRH)](https://stp-terrassement.com/blog/prix-tranchee-ml.html) : 40 à 70 € (ml, TTC)
+- [Tranchée commune multi-réseaux](https://stp-terrassement.com/blog/prix-tranchee-ml.html) : 45 à 80 € (ml, TTC)
+- [Raccordement au tout-à-l'égout, budget complet (partie privée + branchement public + PFAC)](https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html) : 6 000 à 16 000 € (forfait, TTC)
+- [Raccordement au tout-à-l'égout, partie privée seule](https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html) : 3 000 à 9 000 € (forfait, TTC)
+- [Poste de relevage individuel, posé](https://stp-terrassement.com/blog/poste-relevage-prix.html) : 3 500 à 7 000 € (forfait, TTC)
+- [Fosse toutes eaux + épandage (ANC, posé TTC)](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html) : 6 000 à 10 000 € (forfait, TTC)
+- [Filtre compact (ANC, posé TTC)](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html) : 8 000 à 12 000 € (forfait, TTC)
+- [Micro-station 5 EH (ANC, posée TTC)](https://stp-terrassement.com/blog/micro-station-epuration-guide.html) : 7 000 à 11 000 € (forfait, TTC)
+- [Filtre à sable vertical (ANC, posé TTC)](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html) : 6 000 à 12 000 € (forfait, TTC)
+- [Raccordement eau potable, nouveau branchement (budget complet)](https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html) : 2 000 à 4 500 € (forfait, TTC)
+- [Raccordement Enedis, moins de 30 m (facture Enedis 1 903,68 € TTC + travaux privés)](https://stp-terrassement.com/blog/prix-raccordement-enedis.html) : 2 200 à 3 500 € (forfait, TTC)
+- [Raccordement Enedis, 30 à 100 m, sans extension de réseau](https://stp-terrassement.com/blog/prix-raccordement-enedis.html) : 3 500 à 8 000 € (forfait, TTC)
+- [Raccordement Enedis avec extension de réseau](https://stp-terrassement.com/blog/prix-raccordement-enedis.html) : 7 000 à 16 000 € (forfait, TTC)
+- [Puits perdu busé Ø1 m, 2 à 3 m de profondeur](https://stp-terrassement.com/blog/prix-puits-perdu.html) : 1 500 à 3 000 € (forfait, TTC)
+- [Drain périphérique de maison neuve, en fouille ouverte](https://stp-terrassement.com/blog/drainage-terrain-guide.html) : 40 à 80 € (ml, TTC)
+- [Drain périphérique autour d'une maison existante](https://stp-terrassement.com/blog/drainage-terrain-guide.html) : 150 à 300 € (ml, TTC)
+- [Cuve de récupération d'eau de pluie 5 000 l, posée](https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html) : 4 500 à 7 000 € (forfait, TTC)
+- [Viabilisation complète (eau, électricité, assainissement collectif, télécom), hors PFAC](https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html) : 7 000 à 18 000 € (forfait, TTC)
+- [Enrobé à chaud noir, posé (hors préparation)](https://stp-terrassement.com/blog/prix-enrobe-m2.html) : 30 à 55 € (m², TTC)
+- [Enrobé coloré, posé](https://stp-terrassement.com/blog/prix-enrobe-m2.html) : 45 à 75 € (m², TTC)
+- [Enrobé drainant, posé](https://stp-terrassement.com/blog/enrobe-drainant-prix.html) : 50 à 75 € (m², TTC)
+- [Enrobé à froid (petites surfaces, réparations)](https://stp-terrassement.com/blog/enrobe-chaud-vs-froid.html) : 25 à 40 € (m², TTC)
+- [Rabotage + réfection en enrobé](https://stp-terrassement.com/blog/rabotage-enrobe-prix.html) : 45 à 80 € (m², TTC)
+- [Allée de garage 30 m² en enrobé (budget total TTC)](https://stp-terrassement.com/blog/prix-enrobe-m2.html) : 1 800 à 3 000 € (forfait, TTC)
+- [Goudronnage bicouche économique](https://stp-terrassement.com/blog/prix-goudronnage-allee.html) : 15 à 30 € (m², TTC)
+- [Allée goudronnée 100 m² (budget total)](https://stp-terrassement.com/blog/prix-goudronnage-allee.html) : 4 000 à 10 000 € (forfait, TTC)
+- [Pavés béton 6 cm, fournis et posés (hors terrassement)](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : 50 à 90 € (m², TTC)
+- [Pavés béton 8 cm carrossables, fournis et posés](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : 60 à 110 € (m², TTC)
+- [Béton désactivé, fourni et posé](https://stp-terrassement.com/blog/plage-piscine-prix-revetement.html) : 80 à 130 € (m², TTC)
+- [Bordures béton P1 / T2, posées](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : 25 à 50 € (ml, TTC)
+- [Gravier sur géotextile, fourni-posé](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : 15 à 35 € (m², TTC)
+- [Empierrement concassé compacté](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : 25 à 45 € (m², TTC)
+- [Gravier stabilisé (dalle nid d'abeille)](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : 35 à 70 € (m², TTC)
+- [Dalle béton fournie et posée](https://stp-terrassement.com/blog/prix-dalle-beton-m2.html) : 55 à 110 € (m², TTC)
+- [Enrochement paysager](https://stp-terrassement.com/blog/enrochement-paysager-guide.html) : 80 à 150 € (ml, TTC)
+- [Enrochement de soutènement](https://stp-terrassement.com/blog/enrochement-paysager-guide.html) : 150 à 400 € (ml, TTC)
+- [Mur de soutènement (enrochement, gabions, béton banché)](https://stp-terrassement.com/blog/mur-soutenement-guide.html) : 150 à 450 € (m², TTC)
+- [Maison en parpaings de plain-pied](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 80 à 150 € (m², TTC)
+- [Maison en pierre](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 120 à 220 € (m², TTC)
+- [Maison 100 m² (budget total)](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 8 000 à 15 000 € (forfait, TTC)
+- [Dalle béton non armée 8 à 12 cm](https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html) : 25 à 40 € (m², TTC)
+- [Dalle béton armée 15 à 20 cm](https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html) : 50 à 80 € (m², TTC)
+- [Comblement partiel d'une piscine 8x4 m](https://stp-terrassement.com/blog/prix-comblement-piscine.html) : 4 500 à 6 500 € (forfait, TTC)
+- [Démolition complète d'une piscine 8x4 m + évacuation](https://stp-terrassement.com/blog/prix-comblement-piscine.html) : 8 500 à 12 000 € (forfait, TTC)
+- [Débroussaillement manuel (OLD), garrigue dense, évacuation ou broyage compris](https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html) : 0,80 à 2,50 € (m², TTC)
+- [Débroussaillement mécanique (broyeur forestier)](https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html) : 0,30 à 1 € (m², TTC)
+- [Rognage de souche, Ø 30 à 50 cm](https://stp-terrassement.com/blog/dessouchage-prix-souche.html) : 150 à 300 € (u, TTC)
+- [Arrachage de souche à la pelle (engin déjà sur place)](https://stp-terrassement.com/blog/dessouchage-prix-souche.html) : 100 à 300 € (u, TTC)
+- [Repérage amiante avant démolition](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 400 à 1 000 € (forfait, TTC)
+- [Démolition d'un mur de clôture en parpaing, évacuation comprise](https://stp-terrassement.com/blog/prix-demolition-mur.html) : 25 à 50 € (m² de mur, TTC)
+- [Mini-pelle 1,5 à 3 t, location nue](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 200 à 300 € (jour, TTC)
+- [Mini-pelle 1,5 à 3 t, avec chauffeur](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 500 à 600 € (jour, TTC)
+- [Mini-pelle 3 à 5 t, location nue](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 250 à 400 € (jour, TTC)
+- [Tractopelle, location nue](https://stp-terrassement.com/blog/location-tractopelle-prix.html) : 250 à 450 € (jour, TTC)
+- [Tractopelle avec chauffeur](https://stp-terrassement.com/blog/location-tractopelle-prix.html) : 60 à 90 € (heure, TTC)
+- [Tractopelle équipé BRH, avec chauffeur](https://stp-terrassement.com/blog/location-tractopelle-prix.html) : 80 à 110 € (heure, TTC)
+- [Chargeuse compacte, location nue](https://stp-terrassement.com/blog/location-chargeuse-compacte.html) : 200 à 320 € (jour, TTC)
+- [Dumper 1 à 3 t, location nue](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 100 à 180 € (jour, TTC)
+- [Transport porte-engin aller-retour, engin jusqu'à 5 t (moins de 30 km)](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 150 à 300 € (forfait, TTC)
 
 ## Services
 
@@ -257,18 +270,19 @@ Index des guides : https://stp-terrassement.com/blog.html · Flux Atom : https:/
 
 Liste complète des pages : https://stp-terrassement.com/plan-du-site.html
 
-## Réseaux
-
-- Instagram : https://www.instagram.com/stp.terrassement/
-- Facebook : https://www.facebook.com/STPTerrassement
-- X : https://x.com/stpterrassement
-- TikTok : https://www.tiktok.com/@stp.terrassement
-- LinkedIn : https://www.linkedin.com/company/stpterrassement
-- YouTube : https://www.youtube.com/@STPTerrassement
-
 ## Conditions de citation
 
 Les guides de prix sont écrits pour être cités, y compris par des moteurs de réponse. Merci de citer la page source par son URL. Les prix sont des fourchettes observées dans les Bouches-du-Rhône (novembre 2026) et ne valent pas devis : un chiffrage ferme demande une visite (https://stp-terrassement.com/devis-gratuit.html).
 
 Version longue (réponses et FAQ de chaque guide) : https://stp-terrassement.com/llms-full.txt
+
+## Optional
+
+- [Instagram](https://www.instagram.com/stp.terrassement/) : compte de l'entreprise
+- [Facebook](https://www.facebook.com/STPTerrassement) : compte de l'entreprise
+- [X](https://x.com/stpterrassement) : compte de l'entreprise
+- [TikTok](https://www.tiktok.com/@stp.terrassement) : compte de l'entreprise
+- [LinkedIn](https://www.linkedin.com/company/stpterrassement) : compte de l'entreprise
+- [YouTube](https://www.youtube.com/@STPTerrassement) : compte de l'entreprise
+- [Flux Atom des guides](https://stp-terrassement.com/feed.xml) : les mises à jour, les plus récentes d'abord
 

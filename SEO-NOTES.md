@@ -2776,3 +2776,31 @@ Ordre : après `build-price-data`, avant `build-dates`.
   pour les expressions régulières.
 - `build-faq-schema --write` réécrit toutes les pages en LF : `git status` en liste 200, `git diff`
   n'en montre que celles dont le contenu change.
+
+## 54e passe (29/11/2026) : défauts d'affichage de l'accueil, llms.txt au format de la proposition
+
+Relevés par le propriétaire sur captures d'écran.
+
+- **Pictogramme des cartes de service en haut à gauche de son carré** : `.fa-solid`, déclaré plus
+  bas dans la feuille, remettait `display:inline-block` par-dessus le `display:flex` de
+  `.card-icon`. Règle `i.card-icon` (plus précise) ajoutée. Vaut pour toutes les pages à cartes.
+- **Bande grise sous la photo des cartes** : l'image garde son rapport 20/11 (`.u-x65`) dans une
+  case de 220 px, plus haute qu'elle ; le dégradé de la case se voyait dans le vide. La case prend
+  le rapport de l'image (`.card-img:has(> img.u-x65)`).
+- **Bouton « Décrire mon terrain » à cheval sur l'encadré sombre** : `.problems-cta` remonte de
+  20 px ; après un `.cta-box`, il descend de 28 px.
+- Vérifié au navigateur (1280 px et 390 px) : pictogramme en `flex`, 0 px sous la photo, bouton
+  28 px sous l'encadré, aucun débordement.
+
+### llms.txt
+
+Le fichier existait et était complet ; il suit maintenant la proposition llmstxt.org jusqu'au bout :
+
+- section **« Où trouver la réponse »** : huit questions fréquentes, chacune avec la page qui y
+  répond (prix, volume, autorisations, devis, identité et assurance, communes, lexique, contact) ;
+- chaque ligne de prix est un lien `[prestation](guide) : fourchette` au lieu d'une URL nue ;
+- les réseaux sociaux et le flux passent sous **« Optional »**, le titre que la proposition réserve
+  à ce qu'un lecteur pressé peut sauter ;
+- renvoi explicite à `llms-full.txt` et à `tarifs.json` en tête.
+
+Le nom du fichier reste `llms.txt` (avec un s) : c'est celui que les assistants cherchent.

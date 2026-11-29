@@ -2481,3 +2481,14 @@ table caption { caption-side: top; text-align: left; font-size: .9rem; color: va
 .cubage__result dd { margin: 0; font-weight: 700; color: var(--dark); }
 .cubage__budget { margin: 12px 0; font-size: 0.95rem; color: #374151; }
 .cubage__budget strong { font-size: 1.1rem; color: var(--dark); }
+
+/* Cartes de service (défauts relevés le 29/11/2026).
+   1. Bande grise sous la photo : l'image garde son rapport 20/11 (.u-x65) dans une case de
+      220 px de haut, plus haute qu'elle ; le dégradé de la case se voyait dans le vide. La case
+      prend le rapport de l'image.
+   2. Pictogramme en haut à gauche de son carré : .fa-solid, déclaré plus bas, remettait
+      display:inline-block par-dessus le display:flex de .card-icon. */
+.card-img:has(> img.u-x65) { height: auto; aspect-ratio: 20 / 11; }
+i.card-icon { display: flex; align-items: center; justify-content: center; line-height: 1; }
+/* Le bouton « Décrire mon terrain » remontait de 20 px sur l'encadré sombre qui le précède. */
+.cta-box + .problems-cta { margin-top: 28px; }

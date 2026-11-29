@@ -187,6 +187,9 @@ def build():
     L.append(f'Dernière mise à jour : {today} · Sitemap : {D}sitemap.xml · '
              f'Plan du site : {D}plan-du-site.html')
     L.append('')
+    L.append(f'Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et la '
+             f'FAQ de chaque guide : {D}llms-full.txt. Tous les prix en données : {D}tarifs.json.')
+    L.append('')
     L.append('## Identité')
     L.append('')
     for k, v in (('Raison sociale', 'SOPHIE TERRASSEMENT PROVENCE (SAS)'),
@@ -213,13 +216,28 @@ def build():
     L.append(f'- Devis gratuit sous 24 h, visite sur place avant chiffrage ferme : {D}devis-gratuit.html')
     L.append(f'- Qui sommes-nous (identité, assurance, méthode) : {D}qui-sommes-nous.html')
     L.append('')
+    # Une question, une page : ce qu'un assistant cherche le plus souvent, et où c'est écrit.
+    L.append('## Où trouver la réponse')
+    L.append('')
+    for label, page, note in (
+            ('Combien coûte un terrassement, une tranchée, un enrobé ?', 'tarifs-terrassement-2026.html', f'grille des prix {Y}, par prestation et par unité ; mêmes chiffres en JSON dans tarifs.json'),
+            ('Quel volume de terre à évacuer ?', 'blog/comment-calculer-volume-terrassement.html', 'formule, coefficients de foisonnement par nature de sol, calculateur de cubage et de budget'),
+            ('Faut-il une autorisation pour terrasser ?', 'blog/autorisation-terrassement-declaration-prealable.html', 'déclaration préalable, permis d\'aménager, PPRI, DT-DICT, avec les articles de loi'),
+            ('À quoi ressemble un devis de terrassement ?', 'devis-gratuit.html', 'exemples chiffrés poste par poste, mentions obligatoires, demande de devis'),
+            ('Qui est l\'entreprise, est-elle assurée ?', 'qui-sommes-nous.html', 'identité légale, assurance décennale, méthode de travail'),
+            ('Intervient-elle dans ma commune ?', 'zones-intervention.html', 'communes couvertes dans les Bouches-du-Rhône et pages par commune'),
+            ('Que veut dire ce terme de chantier ?', 'lexique-terrassement.html', 'définitions simples : déblai, remblai, foisonnement, fond de forme…'),
+            ('Comment joindre l\'entreprise ?', 'contact.html', 'téléphone, WhatsApp, formulaire ; réponse sous 24 h')):
+        if os.path.exists(page):
+            L.append(f'- [{label}]({D}{page}) : {note}')
+    L.append('')
     L.append(f'## Prix de référence {Y} (grille vérifiée {F["checked"]})')
     L.append('')
     L.append(f'Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône. Source : {D}tarifs-terrassement-2026.html '
              f'— version JSON : {D}tarifs.json')
     L.append('')
     for r in price_rows():
-        L.append(f'- {r["prestation"]} : {fmt_eur(r["min"])} à {fmt_eur(r["max"])} € ({r["unite"]}, {r["tva"]}) — {r["guide"]}')
+        L.append(f'- [{r["prestation"]}]({r["guide"]}) : {fmt_eur(r["min"])} à {fmt_eur(r["max"])} € ({r["unite"]}, {r["tva"]})')
     L.append('')
     L.append('## Services')
     L.append('')
@@ -266,16 +284,6 @@ def build():
     L.append('')
     L.append(f'Liste complète des pages : {D}plan-du-site.html')
     L.append('')
-    L.append('## Réseaux')
-    L.append('')
-    for n, u in (('Instagram', 'https://www.instagram.com/stp.terrassement/'),
-                 ('Facebook', 'https://www.facebook.com/STPTerrassement'),
-                 ('X', 'https://x.com/stpterrassement'),
-                 ('TikTok', 'https://www.tiktok.com/@stp.terrassement'),
-                 ('LinkedIn', 'https://www.linkedin.com/company/stpterrassement'),
-                 ('YouTube', 'https://www.youtube.com/@STPTerrassement')):
-        L.append(f'- {n} : {u}')
-    L.append('')
     L.append('## Conditions de citation')
     L.append('')
     L.append('Les guides de prix sont écrits pour être cités, y compris par des moteurs de '
@@ -284,6 +292,18 @@ def build():
              f'un chiffrage ferme demande une visite ({D}devis-gratuit.html).')
     L.append('')
     L.append(f'Version longue (réponses et FAQ de chaque guide) : {D}llms-full.txt')
+    L.append('')
+    # « Optional » est le titre que la proposition réserve à ce qu'un lecteur pressé peut sauter.
+    L.append('## Optional')
+    L.append('')
+    for n, u in (('Instagram', 'https://www.instagram.com/stp.terrassement/'),
+                 ('Facebook', 'https://www.facebook.com/STPTerrassement'),
+                 ('X', 'https://x.com/stpterrassement'),
+                 ('TikTok', 'https://www.tiktok.com/@stp.terrassement'),
+                 ('LinkedIn', 'https://www.linkedin.com/company/stpterrassement'),
+                 ('YouTube', 'https://www.youtube.com/@STPTerrassement')):
+        L.append(f'- [{n}]({u}) : compte de l\'entreprise')
+    L.append(f'- [Flux Atom des guides]({D}feed.xml) : les mises à jour, les plus récentes d\'abord')
     L.append('')
     return '\n'.join(L) + '\n'
 
