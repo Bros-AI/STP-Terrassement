@@ -204,6 +204,7 @@ def build():
                  ('Horaires', 'lundi-vendredi 8h-19h30, samedi 11h-19h30, dimanche fermé'),
                  ('Assurance décennale', f'SMA SA (groupe SMABTP), contrat ATOUTP Global, attestation publiée {F["insurance"]}, France métropolitaine et DROM'),
                  ('Activités garanties', 'terrassement urbain et non urbain, assainissement non collectif, aménagement paysager et VRD, démolition par engin mécanique, réseaux en tranchée'),
+                 ('Médiateur de la consommation', 'CM2C – Centre de la Médiation de la Consommation de Conciliateurs de Justice, 49 rue de Ponthieu, 75008 Paris – https://www.cm2c.net'),
                  ('Fiche Google', 'https://www.google.com/maps?cid=13986326121576911507')):
         L.append(f'- {k} : {v}')
     L.append('')
