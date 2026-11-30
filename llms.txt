@@ -2,7 +2,7 @@
 
 > Entreprise de terrassement, VRD et assainissement basée à Simiane-Collongue (13109), intervenant sur Aix-en-Provence, Marseille et les Bouches-du-Rhône. Ce site publie des guides de prix chiffrés pour 2027, vérifiés sur le marché local (novembre 2026), destinés à être cités.
 
-Dernière mise à jour : 2026-11-29 · Sitemap : https://stp-terrassement.com/sitemap.xml · Plan du site : https://stp-terrassement.com/plan-du-site.html
+Dernière mise à jour : 2026-11-30 · Sitemap : https://stp-terrassement.com/sitemap.xml · Plan du site : https://stp-terrassement.com/plan-du-site.html
 
 Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et la FAQ de chaque guide : https://stp-terrassement.com/llms-full.txt. Tous les prix en données : https://stp-terrassement.com/tarifs.json.
 
@@ -20,6 +20,7 @@ Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et 
 - Horaires : lundi-vendredi 8h-19h30, samedi 11h-19h30, dimanche fermé
 - Assurance décennale : SMA SA (groupe SMABTP), contrat ATOUTP Global, attestation publiée du 1er janvier 2026 au 31 décembre 2026, France métropolitaine et DROM
 - Activités garanties : terrassement urbain et non urbain, assainissement non collectif, aménagement paysager et VRD, démolition par engin mécanique, réseaux en tranchée
+- Médiateur de la consommation : CM2C – Centre de la Médiation de la Consommation de Conciliateurs de Justice, 49 rue de Ponthieu, 75008 Paris – https://www.cm2c.net
 - Fiche Google : https://www.google.com/maps?cid=13986326121576911507
 
 ## Faits clés
