@@ -1,0 +1,12 @@
+# GitHub Pages (Jekyll) : fichiers internes au dépôt, jamais publiés sur le site.
+# Les pages HTML, images, sitemaps, robots.txt, llms*.txt, tarifs.json, feed.xml et
+# les fichiers de vérification (Google, IndexNow) restent publiés comme avant.
+exclude:
+  - SEO-NOTES.md
+  - SPECS-SEO-IA.md
+  - AUDIT-PAGES-VILLES.md
+  - CLOUDFLARE.md
+  - NETLIFY.md
+  - RECRAWL.md
+  - scripts/
+  - tools/
