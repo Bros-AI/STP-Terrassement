@@ -2930,3 +2930,62 @@ devis réels de l'entreprise donnent le prix (HT ramené en TTC) :
 La grille compte 88 lignes. Restent sans ligne, faute de devis : mini-pelle 8 t avec chauffeur,
 piscine en sol rocheux au forfait, démolition de garage ou de hangar, micro-station 8 EH.
 Pas de page « notre matériel » : le parc d'engins n'est renseigné nulle part (table vide dans l'ERP).
+
+## Favoris Google (déc. 2026)
+
+Depuis le 1er décembre 2026, « Sources préférées » (Recherche) et « Suivre » (Discover) ne font
+plus qu'une fonction : les **favoris Google**. Un lecteur qui met le site en favori voit nos pages
+remonter dans « À la une », Discover et les résumés IA / AI Mode (badge « Favori »). Documentation :
+https://developers.google.com/search/docs/appearance/preferred-sources
+
+### Ce qui est en ligne (3 décembre 2026)
+
+| Emplacement | Pages | Forme | `data-placement` |
+|---|---|---|---|
+| Pied de page, ligne des liens légaux | 209 | lien simple « Ajouter STP Terrassement aux favoris Google » | `footer` |
+| Fin de guide, après la conclusion | 75 (`blog/*.html`) | encadré : une phrase + bouton | `article_end` |
+| Qui sommes-nous | 1 | encadré : une phrase + bouton | `about` |
+| Après l'envoi d'un devis | toutes les pages à formulaire | le formulaire laisse place à une confirmation de même hauteur, avec le bouton et « Envoyer une autre demande » | `post_action` |
+
+- Tous les liens pointent vers `https://www.google.com/preferences/favorites?q=stp-terrassement.com`
+  (`rel="noopener"`, nouvel onglet) et fonctionnent sans JavaScript.
+- **Aucun script Google au chargement.** `js/gfav.js` (module partagé, en cache) n'importe
+  `https://news.google.com/swg/js/v1/publisher.mjs` qu'au clic, appelle
+  `init({theme: 'light', lang: 'fr'})` puis `addPreferredSource()`, qui ouvre la fenêtre officielle
+  de Google. Si le script ne répond pas en 4 s (bloqueur, réseau), le lien profond s'ouvre à la
+  place. Ctrl/Cmd+clic et clic du milieu gardent le comportement d'un lien. C'est la seule
+  exception à « aucun script tiers » (`SPECS-SEO-IA.md` § 4), et elle n'a lieu qu'à la demande du visiteur.
+- **Mesure** : `js/track.js` émet `google_favorite_click` avec `placement` et `page`, comme les
+  autres micro-conversions — rien ne part tant qu'aucun outil (Plausible ou GA4) n'est chargé.
+- **CSP** : `https://news.google.com` ajouté à `script-src` (publisher.mjs) et `frame-src` (iframe
+  de service de Google ; remplace `'none'`) dans la balise `<meta>` des 209 pages, `_headers` et
+  `CLOUDFLARE.md`. `connect-src` inchangé : mesuré inutile (les échanges passent par l'iframe et
+  la fenêtre de Google). Si une violation `connect-src` apparaît un jour dans la console, l'ajouter là.
+- **Générateur** : `scripts/build-google-favorites.py --write` (idempotent, `--check` en CI). Chaque
+  insertion est entre `<!-- gfav:start -->` et `<!-- gfav:end -->` ; un nouveau guide reçoit son
+  encadré à la prochaine exécution. Ordre : après `build-critical-css`, avant `seo-qa`.
+- **Dates honnêtes** : `meaningful()` de `build-sitemap.py` (que `build-dates.py` réutilise) ignore
+  désormais ces blocs et la balise CSP, et normalise les fins de ligne. Ce passage ne change donc
+  ni `lastmod` ni `dateModified` (vérifié : 0 page datée différemment).
+- Contrôlé dans Edge à 390 et 1440 px : CLS 0 sur l'article (défilement complet) et à l'envoi du
+  formulaire (Web3Forms simulé), aucune requête Google avant le clic, aucune violation CSP, la
+  fenêtre Google s'ouvre (connexion au compte, puis ajout). La console affiche deux messages
+  « Cross-Origin-Opener-Policy … window.closed » émis par le script de Google : sans effet.
+  Le site n'a pas de thème sombre. Audit du skill favoris (accueil, contact, qui-sommes-nous,
+  3 guides) : tout passe ; JSON-LD `Article` des 75 guides déjà complet (headline, image
+  1600 × 900, dates, auteur Person avec url, publisher) : rien à ajouter.
+
+### Vérifier
+
+1. Ouvrir https://www.google.com/preferences/favorites?q=stp-terrassement.com (connecté à un
+   compte Google) : le site doit apparaître et pouvoir être ajouté.
+2. Sur un guide, cliquer le bouton en fin d'article : la fenêtre Google s'ouvre ; console propre.
+3. Si un outil de mesure est installé : événement `google_favorite_click` par emplacement.
+
+### Au propriétaire
+
+- **Search Console → Paramètres** : vérifier que le site est inclus dans les **fonctionnalités
+  d'IA générative de la recherche** ; sans cela, pas de badge « Favori » dans les résumés IA / AI Mode.
+  `robots.txt` laisse déjà passer Googlebot et Google-Extended.
+- Google envoie périodiquement par e-mail le nombre de favoris : l'archiver chaque mois (pas
+  d'historique dans la Search Console).

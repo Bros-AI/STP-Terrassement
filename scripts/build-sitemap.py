@@ -37,6 +37,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = 'https://stp-terrassement.com/'
 SKIP = {'404.html', 'avis.html', 'v38cnl93ujw3zgpz916ykx807t2c3v.html'}
 CRITICAL_RE = re.compile(r'<!-- critical:start -->.*?<!-- critical:end -->', re.S)
+# Same reasoning for the Google favorites entry points (scripts/build-google-favorites.py): a
+# footer link and an "add to favorites" box are site chrome, not a content update, and the
+# Content-Security-Policy meta is a security header. Neither may move lastmod or dateModified.
+GFAV_LINE_RE = re.compile(r'^[ \t]*<!-- gfav:start -->.*?<!-- gfav:end -->\n', re.S | re.M)
+GFAV_RE = re.compile(r'<!-- gfav:start -->.*?<!-- gfav:end -->', re.S)
+CSP_RE = re.compile(r'<meta http-equiv="Content-Security-Policy"[^>]*>')
 
 
 def git(*args):
@@ -45,8 +51,10 @@ def git(*args):
 
 
 def meaningful(blob: str) -> str:
-    """The page with its inlined critical CSS removed — what a reader actually gets."""
-    return CRITICAL_RE.sub('', blob)
+    """The page without its inlined critical CSS, favorites chrome and CSP — what a reader actually gets.
+    Line endings are normalised: a CRLF working copy must compare equal to the LF blob git stores."""
+    blob = blob.replace('\r\n', '\n')
+    return CSP_RE.sub('', GFAV_RE.sub('', GFAV_LINE_RE.sub('', CRITICAL_RE.sub('', blob))))
 
 
 def content_dates(pages):

@@ -18,3 +18,4 @@ jobs:
       - run: python scripts/build-service-prices.py --check
       - run: python scripts/check-prices.py --check
       - run: python scripts/build-llms-txt.py --check
+      - run: python scripts/build-google-favorites.py --check
