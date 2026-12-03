@@ -2989,3 +2989,84 @@ https://developers.google.com/search/docs/appearance/preferred-sources
   `robots.txt` laisse déjà passer Googlebot et Google-Extended.
 - Google envoie périodiquement par e-mail le nombre de favoris : l'archiver chaque mois (pas
   d'historique dans la Search Console).
+
+## Passe « white-hat 2026 » (3 décembre 2026)
+
+Passe de conformité aux règles anti-spam de Google, telles qu'elles s'appliquent fin 2026. Le détail
+des pages ville est dans `AUDIT-PAGES-VILLES.md`.
+
+### Pages ville : listes de villes retirées, pages faibles étayées
+
+- Retirés : 11 grilles « villes voisines », les cartes vers d'autres villes, 29 lignes « Quartiers
+  desservis : … », les énumérations « communes voisines : A, B, C, D » (texte et JSON-LD) et les
+  72 liens « service + ville » de l'accueil. À la place : une phrase sobre et un lien vers
+  `zones-intervention.html`. Aucune page orpheline ; la page la moins liée garde 3 liens entrants.
+- Garde-fou dans `seo-qa.py` (CI) contre leur retour.
+- `scripts/audit-city-pages.py` : note de substance locale de chaque page ville. Avant : 1 page
+  faible, mais les listes gonflaient les noms de lieux. Après leur retrait : 7. Après les blocs
+  Géorisques : 0 faible, 37 correctes, 66 solides.
+- `scripts/build-georisques.py` (`--check` en CI) : sur les 7 pages faibles, bloc « Le sol de X
+  d'après les données publiques » (argiles, arrêtés CatNat, risques recensés, sismicité). Données
+  de l'API Géorisques figées dans `scripts/georisques-communes.json` (`--fetch` pour les recharger),
+  lien et date de consultation cités.
+- Fusions proposées au propriétaire (rien de supprimé) : voir `AUDIT-PAGES-VILLES.md`.
+
+### Dates
+
+- `build-dates --check`, `build-sitemap --check` : verts. Contrôle complémentaire sur les 212 pages :
+  aucune date dans le futur, aucun `datePublished` postérieur à `dateModified`, date visible =
+  `dateModified` partout.
+- Les 48 pages dont le contenu a changé dans cette passe portent la date du 3 décembre. C'est le
+  système qui le veut : toute modification hors bloc critique, favoris ou CSP compte. Le guide
+  `plage-piscine-prix-revetement` n'a volontairement **pas** été retouché (sa liste de 6 lieux entre
+  parenthèses est restée), pour ne pas le faire remonter dans le flux et les « mises à jour récentes »
+  pour une retouche mineure.
+- **À arbitrer par le propriétaire** : 101 titres affichent « 2027 » depuis le 29 novembre
+  (`bump-year.py`), avec une grille « vérifiée en novembre 2026 ». C'est défendable si ce sont bien
+  les prix pratiqués en 2027 ; sinon, c'est une fraîcheur annoncée trop tôt.
+
+### E-E-A-T et avis
+
+- Déjà en place et vérifié : identité légale complète (SAS, SIRET, TVA, NAF, RNE, adresse,
+  représentante légale nommée) sur `qui-sommes-nous.html` et dans les mentions légales ; assureur
+  décennale nommé (SMA SA, contrat, adresse) ; SIRET et adresse dans le pied de page ; auteur
+  Person (Sophie Perrimont) avec page.
+- Avis : la source (Google) et le mois des travaux étaient déjà affichés. Ajouté sur l'accueil et
+  « Qui sommes-nous » : les avis sont déposés par les clients sur Google, qui les modère, et sont
+  cités sans modification (art. L111-7-2 et D111-17 du Code de la consommation : dire si et comment
+  les avis sont contrôlés). **Au propriétaire** : confirmer que les trois avis cités sont bien les
+  plus récents, et ne jamais offrir de contrepartie contre un avis.
+
+### Données structurées
+
+- Nœud entreprise de l'accueil et de « Qui sommes-nous » : `areaServed` ramené au cercle de 50 km
+  et au département. L'ancienne liste de 19 communes typait Les Milles et Luynes en `City` alors que
+  ce sont des quartiers d'Aix. Ajout de `vatID` (FR03994240588), que Google cite comme signal de
+  confiance, et de `iso6523Code` (0009 = SIRET).
+- Les pages ville n'ont pas de nœud `LocalBusiness` propre. Le `audit.mjs` du skill le signale ;
+  Google demande l'Organization sur l'accueil ou la page « à propos » seulement : laissé tel quel.
+- Accueil : « Basés à Aix-en-Provence » → « Basés à Simiane-Collongue, dans le pays d'Aix », pour
+  coller à l'adresse.
+
+### Mesures (Lighthouse mobile, local, Edge)
+
+| Page | Performance | Accessibilité | Bonnes pratiques | SEO | LCP | CLS | TBT |
+|---|---|---|---|---|---|---|---|
+| Accueil | 98 | 100 | 100 | 100 | 1,3 s | 0 | 160 ms |
+| `terrassement-gardanne.html` | 94 | 100 | 100 | 100 | 2,2 s | 0,002 | 240 ms |
+| `blog/prix-enrobe-m2.html` | 97 | 97 | 100 | 100 | 1,2 s | 0 | 190 ms |
+
+Le 97 d'accessibilité vient d'un contraste jaune sur jaune pâle d'un `<summary>` stylé en ligne par
+script ; ce défaut existait avant cette passe et n'a pas été corrigé ici.
+
+### Divers
+
+- IndexNow : déjà en place (fichier clé à la racine, `indexnow.yml` à chaque push sur `main`). Il ne
+  signale pas les URL supprimées : à ajouter si des fusions ont lieu.
+- **Au propriétaire** : GitHub Pages fait passer les `.md` de la racine par Jekyll.
+  `https://stp-terrassement.com/SEO-NOTES.html` répond 200, comme bientôt `AUDIT-PAGES-VILLES.html`.
+  Ce sont des notes internes indexables. Un fichier `.nojekyll` (qui sert alors les `.md` en texte
+  brut) ou une sortie de ces notes du dépôt public règlerait le problème ; c'est un choix de
+  déploiement, donc pas fait ici.
+- Fiche Google : vérifier que le nom est exactement « STP Terrassement », sans ville ni mot-clé, et
+  que la zone desservie ne dépasse pas environ 2 h de route.
