@@ -22,6 +22,9 @@
     if (href.indexOf('tel:') === 0) send('appel_telephone', props);
     else if (/wa\.me|api\.whatsapp\.com/.test(href)) send('clic_whatsapp', props);
     else if (href.indexOf('mailto:') === 0) send('clic_email', props);
+    /* Favoris Google (pied de page, fin de guide, qui sommes-nous, apres un devis) : voir js/gfav.js */
+    else if (href.indexOf('google.com/preferences/favorites') !== -1)
+      send('google_favorite_click', { placement: a.getAttribute('data-placement') || zone(a), page: location.pathname });
   }, { passive: true });
   /* Le formulaire emet stp:lead APRES la reponse OK de Web3Forms (voir js/script.js) : une seule conversion par envoi. */
   document.addEventListener('stp:lead', function (e) {
