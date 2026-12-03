@@ -50,6 +50,10 @@ FORBIDDEN = ['43.529742', '5.447427', '43.4302;5.4341', '127 avis', 'Notés 5/5'
 LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 LINK_RE = re.compile(r'(?:href|src)="([^"#]+)')
 IMG_RE = re.compile(r'<img\b[^>]*>')
+# "… communes voisines : A, B, C, D" — four or more place names after a service-area phrase
+_PLACE = r"(?:<strong>)?[A-ZÀ-Ý][\w'’À-ÿ-]*(?:[ -](?:de|du|des|la|le|les|l'|d'|en|sur|sous)?[ -]?[A-ZÀ-Ý][\w'’À-ÿ-]*)*(?:</strong>)?"
+CITY_ENUM_RE = re.compile(r"(?:communes? (?:voisines|limitrophes)|ses environs|pays d'Aubagne|pays salonais|pays d'Aix)"
+                          r"(?:&nbsp;|\s)*[:(]\s*" + _PLACE + r"(?:\s*,\s*" + _PLACE + r"){2,}\s*(?:,\s*|\s+et\s+|\s+ainsi que\s+)" + _PLACE)
 PRELOAD_IMG_RE = re.compile(r'<link rel="preload"[^>]*as="image"[^>]*>')
 PHONE_PATTERN = 'pattern="(?:\\+33|0033|0)\\s?[1-9](?:[\\s.\\-]?[0-9]{2}){4}"'
 HERO_IMAGE = 'images/hero-terrassement-bouc-bel-air.webp'
@@ -458,6 +462,19 @@ def main():
             err(f'{fn}: missing full Content-Security-Policy meta')
         if 'self!==top' not in t:
             err(f'{fn}: missing frame-buster snippet')
+
+        # city lists (Google spam policies: doorway pages "targeted at specific cities", keyword stuffing
+        # "blocks of text that list cities and regions"): no "villes voisines" link grids, no
+        # "Quartiers desservis : a, b, c…" lines, no "communes voisines : a, b, c, d" enumerations.
+        # The service area is described once, on zones-intervention.html.
+        if fn != 'zones-intervention.html':
+            if re.search(r'<h2[^>]*>[^<]*Villes Voisines', t, re.I):
+                err(f'{fn}: "villes voisines" link grid (city list) — link zones-intervention.html instead')
+            if re.search(r'<strong>\s*(?:Quartiers|Communes|Secteurs|Villes)[^<]*desservi[^<]*:?\s*</strong>', t, re.I):
+                err(f'{fn}: "… desservis :" keyword line (city list)')
+            # guides (blog/) may name a few places in passing; the rule targets service and city pages
+            if not fn.startswith('blog') and CITY_ENUM_RE.search(t):
+                err(f'{fn}: enumeration of neighbouring towns: {CITY_ENUM_RE.search(t).group(0)[:80]}')
 
         # hreflang self + x-default (single-language site, documented intent)
         if 'hreflang="fr"' not in t or 'hreflang="x-default"' not in t:

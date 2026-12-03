@@ -2,7 +2,7 @@
 
 > Entreprise de terrassement, VRD et assainissement basée à Simiane-Collongue (13109), intervenant sur Aix-en-Provence, Marseille et les Bouches-du-Rhône. Ce site publie des guides de prix chiffrés pour 2027, vérifiés sur le marché local (novembre 2026), destinés à être cités.
 
-Dernière mise à jour : 2026-11-30 · Sitemap : https://stp-terrassement.com/sitemap.xml · Plan du site : https://stp-terrassement.com/plan-du-site.html
+Dernière mise à jour : 2026-12-03 · Sitemap : https://stp-terrassement.com/sitemap.xml · Plan du site : https://stp-terrassement.com/plan-du-site.html
 
 Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et la FAQ de chaque guide : https://stp-terrassement.com/llms-full.txt. Tous les prix en données : https://stp-terrassement.com/tarifs.json.
 

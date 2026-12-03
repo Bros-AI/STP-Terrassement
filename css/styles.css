@@ -2508,3 +2508,6 @@ a.gfav:hover, .gfav-box a.gfav:hover, .gfav-done a.gfav:hover { background: var(
 .gfav-done-title { font-family: var(--font-head); text-transform: uppercase; font-size: 1.15rem; color: var(--dark) !important; }
 .gfav-again { background: none; border: 0; padding: 6px; font: inherit; font-size: 0.9rem; color: var(--link); text-decoration: underline; cursor: pointer; }
 @media (max-width: 480px) { .gfav-box { padding: 18px 16px; } }
+/* Zone d'intervention : une phrase et un lien vers zones-intervention.html, a la place des anciennes
+   grilles « villes voisines » (scripts/audit-city-pages.py, decembre 2026). */
+.section.zone-link-section { padding: 0 0 60px; }

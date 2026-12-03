@@ -1,0 +1,684 @@
+{
+ "consulte_le": "2026-12-03",
+ "communes": {
+  "13015": {
+   "nom": "Bouc-Bel-Air",
+   "centre": [
+    5.4118,
+    43.4442
+   ],
+   "rga_exposition": "Exposition forte",
+   "sismicite": "3 - MODEREE",
+   "risques": [
+    "Inondation",
+    "Par une crue torrentielle ou à montée rapide de cours d'eau",
+    "Mouvement de terrain",
+    "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+    "Eboulement ou chutes de pierres et de blocs",
+    "Glissement de terrain",
+    "Tassements différentiels",
+    "Séisme",
+    "Feu de forêt",
+    "Transport de marchandises dangereuses",
+    "Affaissement minier",
+    "Effondrements généralisés"
+   ],
+   "catnat": [
+    {
+     "risque": "Sécheresse",
+     "debut": "01/06/1998"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "01/12/2003"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "10/09/2005"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2016"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2017"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "02/11/2019"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2019"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "21/09/2025"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "19/10/2026"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "22/09/1993"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/01/1994"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/1991"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "26/08/1996"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/09/1993"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/05/1989"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2007"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "14/12/2008"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2022"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2023"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Tempête",
+     "debut": "06/11/1982"
+    }
+   ]
+  },
+  "13019": {
+   "nom": "Cabriès",
+   "centre": [
+    5.3467,
+    43.453
+   ],
+   "rga_exposition": "Exposition moyenne",
+   "sismicite": "3 - MODEREE",
+   "risques": [
+    "Inondation",
+    "Par une crue torrentielle ou à montée rapide de cours d'eau",
+    "Mouvement de terrain",
+    "Eboulement ou chutes de pierres et de blocs",
+    "Tassements différentiels",
+    "Séisme",
+    "Feu de forêt",
+    "Transport de marchandises dangereuses",
+    "Affaissement minier",
+    "Effondrements généralisés"
+   ],
+   "catnat": [
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/1998"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/1992"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "01/12/2003"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2002"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "10/09/2005"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "26/10/2012"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2016"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2018"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "02/11/2019"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "21/09/2025"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "19/10/2026"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/05/1989"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "22/09/1993"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "20/10/1994"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "26/08/1996"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "07/09/1998"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2006"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2007"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "14/12/2008"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "18/09/2009"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2022"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2023"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Tempête",
+     "debut": "06/11/1982"
+    }
+   ]
+  },
+  "13041": {
+   "nom": "Gardanne",
+   "centre": [
+    5.4857,
+    43.4585
+   ],
+   "rga_exposition": "Exposition forte",
+   "sismicite": "3 - MODEREE",
+   "risques": [
+    "Mouvement de terrain",
+    "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+    "Eboulement ou chutes de pierres et de blocs",
+    "Glissement de terrain",
+    "Tassements différentiels",
+    "Séisme",
+    "Feu de forêt",
+    "Transport de marchandises dangereuses",
+    "Affaissement minier",
+    "Effondrements généralisés"
+   ],
+   "catnat": [
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "19/09/2000"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "01/12/2003"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2002"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2016"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "04/10/2021"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "21/09/2025"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2023"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "25/09/1991"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/05/1989"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/01/1994"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "22/09/1993"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "26/08/1996"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/1992"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2007"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "14/12/2008"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2022"
+    },
+    {
+     "risque": "Tempête",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Secousse Sismique",
+     "debut": "19/02/1984"
+    }
+   ]
+  },
+  "13054": {
+   "nom": "Marignane",
+   "centre": [
+    5.2178,
+    43.4218
+   ],
+   "rga_exposition": "Exposition forte",
+   "sismicite": "3 - MODEREE",
+   "risques": [
+    "Inondation",
+    "Par une crue torrentielle ou à montée rapide de cours d'eau",
+    "Par submersion marine",
+    "Mouvement de terrain",
+    "Eboulement ou chutes de pierres et de blocs",
+    "Recul du trait de côte et de falaises",
+    "Tassements différentiels",
+    "Séisme",
+    "Feu de forêt",
+    "Transport de marchandises dangereuses"
+   ],
+   "catnat": [
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/1998"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "19/09/2002"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "01/12/2003"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2002"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "10/09/2005"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2016"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2016"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2017"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2018"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "02/11/2019"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "21/09/2025"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "19/10/2026"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "22/09/1993"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/05/1989"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "20/10/1994"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "26/08/1996"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/1992"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "07/09/1998"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2007"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "18/09/2009"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2022"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2023"
+    },
+    {
+     "risque": "Tempête",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/11/1982"
+    }
+   ]
+  },
+  "13113": {
+   "nom": "Venelles",
+   "centre": [
+    5.4991,
+    43.5951
+   ],
+   "rga_exposition": "Exposition moyenne",
+   "sismicite": "4 - MOYENNE",
+   "risques": [
+    "Mouvement de terrain",
+    "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+    "Eboulement ou chutes de pierres et de blocs",
+    "Glissement de terrain",
+    "Tassements différentiels",
+    "Séisme",
+    "Feu de forêt",
+    "Transport de marchandises dangereuses"
+   ],
+   "catnat": [
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "01/12/2003"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "10/09/2005"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2016"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2019"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "03/10/2021"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "21/09/2025"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "19/10/2026"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "16/07/1987"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "22/09/1993"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/01/1994"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/05/1989"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/10/1994"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2005"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2004"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2006"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2022"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2023"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Tempête",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "26/08/1986"
+    }
+   ]
+  },
+  "13117": {
+   "nom": "Vitrolles",
+   "centre": [
+    5.2656,
+    43.4509
+   ],
+   "rga_exposition": "Exposition forte",
+   "sismicite": "3 - MODEREE",
+   "risques": [
+    "Inondation",
+    "Par une crue torrentielle ou à montée rapide de cours d'eau",
+    "Par submersion marine",
+    "Mouvement de terrain",
+    "Eboulement ou chutes de pierres et de blocs",
+    "Glissement de terrain",
+    "Recul du trait de côte et de falaises",
+    "Tassements différentiels",
+    "Séisme",
+    "Feu de forêt",
+    "Transport de marchandises dangereuses"
+   ],
+   "catnat": [
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/1998"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "10/09/2005"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2016"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2017"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "22/10/2019"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "02/11/2019"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2019"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2023"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "21/09/2025"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "19/10/2026"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "22/09/1993"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "26/08/1996"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "07/09/1998"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2006"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/01/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/07/2007"
+    },
+    {
+     "risque": "Sécheresse",
+     "debut": "01/04/2022"
+    },
+    {
+     "risque": "Tempête",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "06/11/1982"
+    },
+    {
+     "risque": "Inondations et/ou Coulées de Boue",
+     "debut": "23/08/1984"
+    },
+    {
+     "risque": "Mouvement de Terrain",
+     "debut": "23/08/1984"
+    }
+   ]
+  }
+ }
+}
