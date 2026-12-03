@@ -44,6 +44,7 @@ PHONE = '+33745142049'
 BUSINESS_NAME = 'STP Terrassement'  # the real-world name; never geo-suffixed
 GEO = '43.42634;5.45900'  # Google Business Profile pin (Plus code CFG5+GJ), read 2026-09-03
 NOINDEX_PAGES = {'404.html', 'avis.html', 'v38cnl93ujw3zgpz916ykx807t2c3v.html'}
+NOINDEX_PAGES |= set(json.load(open(os.path.join(ROOT, 'scripts', 'redirects.json'), encoding='utf-8')))  # pages fusionnées (redirections), voir redirects.json
 FORBIDDEN = ['43.529742', '5.447427', '43.4302;5.4341', '127 avis', 'Notés 5/5', 'Lun-Sam: 7h-19h', 'contact@stp-terrassement.com',
              '4.9/5', '4,9/5', 'aggregateRating']
 
@@ -590,6 +591,26 @@ def main():
         err(f'sitemap.xml: page on disk but not in sitemap: {missing}')
     for ghost in sorted(sm_paths - disk):
         err(f'sitemap.xml: entry without file (or excluded page): {ghost}')
+
+    # merged pages (scripts/redirects.json): each old URL is an instant meta refresh + canonical to its
+    # target, also listed in _redirects for a future Netlify/Cloudflare host; nothing links to it any more
+    redirects = json.load(open(os.path.join(ROOT, 'scripts', 'redirects.json'), encoding='utf-8'))
+    netlify = open(os.path.join(ROOT, '_redirects'), encoding='utf-8').read()
+    for old, new in redirects.items():
+        target = f'{DOMAIN}/{new}'
+        rt = open(old, encoding='utf-8').read() if os.path.exists(old) else ''
+        if f'http-equiv="refresh" content="0; url={target}"' not in rt or f'rel="canonical" href="{target}"' not in rt:
+            err(f'{old}: merged page must be a meta refresh + canonical to {new}')
+        if f'/{old} /{new} 301' not in netlify:
+            err(f'_redirects: missing 301 {old} -> {new}')
+    for f in files:
+        fn = f.replace('\\', '/')
+        if fn in redirects:
+            continue
+        t = open(f, encoding='utf-8').read()
+        for old in redirects:
+            if re.search(r'href="(?:\.\./)?' + re.escape(old) + '"', t):
+                err(f'{fn}: links to merged page {old} (link {redirects[old]} instead)')
 
     # focus indicators must stay visible (a11y)
     css = open('css/styles.css', encoding='utf-8').read()

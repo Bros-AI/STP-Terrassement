@@ -26,6 +26,7 @@ Usage:
   python scripts/build-sitemap.py --check    # CI: non-zero if lastmod or parity drifted
                                              # (needs full history: fetch-depth: 0)
 """
+import json
 import glob
 import os
 import re
@@ -36,6 +37,7 @@ import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = 'https://stp-terrassement.com/'
 SKIP = {'404.html', 'avis.html', 'v38cnl93ujw3zgpz916ykx807t2c3v.html'}
+SKIP |= set(json.load(open(os.path.join(ROOT, 'scripts', 'redirects.json'), encoding='utf-8')))  # pages fusionnées (redirections), voir redirects.json
 CRITICAL_RE = re.compile(r'<!-- critical:start -->.*?<!-- critical:end -->', re.S)
 # Same reasoning for the Google favorites entry points (scripts/build-google-favorites.py): a
 # footer link and an "add to favorites" box are site chrome, not a content update, and the

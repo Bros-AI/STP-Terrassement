@@ -206,3 +206,46 @@ Les autres pages ville gardent un contenu local mesurable (note de 3 ou plus) et
 | `viabilisation-terrain-marseille.html` | 4 | solide | 32 | oui | oui | — | — | — |
 
 103 pages : correcte 37, solide 66
+
+## Vérification des noms de lieux (3 décembre 2026)
+
+Chaque nom propre des pages ville a été cherché dans la commune de la page, dans deux bases
+officielles : la Base adresse nationale (`api-adresse.data.gouv.fr`, voies et lieux-dits, filtre par
+code INSEE) et l'index des toponymes de l'IGN (`data.geopf.fr/geocodage`, lieux-dits, quartiers,
+zones d'activité). Les noms de communes ont été contrôlés avec `geo.api.gouv.fr`.
+
+- **Ce qui a été contrôlé.** Environ 1 380 noms propres ont été extraits des 100 pages ville. 274
+  sont retrouvés dans leur commune. La plupart des autres ne sont pas des lieux (intitulés,
+  matériaux, organismes).
+- **Ce qui a été tranché.** Une soixantaine de noms de lieux introuvables ont été examinés un par
+  un, dans leur phrase, avec une recherche sans filtre de commune pour savoir où ils se trouvent
+  vraiment.
+- **Ce qui a été retiré.** Un nom de lieu absent de la commune de la page a été retiré, ou remplacé
+  par une formule neutre. Les communes voisines citées comme telles sont restées, de même que les
+  repères géographiques extérieurs à la commune mais présentés comme tels (plateau de l'Arbois,
+  Cengle, Lavéra).
+
+| Page(s) | Retiré ou corrigé | Constat dans les données officielles |
+|---|---|---|
+| `terrassement-aix-en-provence` | « Deuxième ville de France… tous les arrondissements… du quartier de la Joliette aux collines de la Treille… terrain marseillais » | Paragraphe recopié de la page de Marseille : la Joliette et la Treille sont des quartiers de Marseille |
+| `goudronnage-aix-en-provence` | « secteur sauvegardé Mazarin-Villeneuve » → « secteur sauvegardé du centre ancien » | « Mazarin-Villeneuve » introuvable |
+| 7 pages d'Aix | Saint-Marc-Jaumegarde présenté comme un quartier d'Aix ; « vallée du Jaumegarde » | C'est une commune distincte ; la « vallée du Jaumegarde » est introuvable |
+| 7 pages de Bouc-Bel-Air | Cadet, Aiguilles, Violesi, Plan de Violesi, Val Saint-André, Diligence, La Millière, La Violette, Les Lauves, Cabot, Baraque, Cadeneau, La Gavotte | Absents de Bouc-Bel-Air. Ailleurs : Val Saint-André et Les Lauves (Aix), La Millière et le Cabot (Marseille), Cadet d'Arnaud (Cabriès), La Gavotte (Les Pennes-Mirabeau). La Salle et Le Plan sont confirmés |
+| `terrassement-cabries` | « zone commerciale des Barnouins » → « de Plan-de-Campagne » | Les Barnouins sont aux Pennes-Mirabeau ; l'avenue du Plan de Campagne est à Cabriès |
+| `terrassement-eguilles` | Granet, La Tour | Absents d'Éguilles (le chemin de Granet est à Aix) ; les Figons sont confirmés |
+| 3 pages de Fuveau | Le Viaduc, Pontès, Les Barres, La Pomme | Absents de Fuveau (Pontès à Aix, la Pomme à Marseille et Belcodène) ; La Barque est confirmée |
+| `fondations-maison-gardanne` | Nautal, Bugeade | Introuvables ; les Molx, Biver et Fontvenelle sont confirmés |
+| `terrassement-luynes` | La Grande Bégude, Pierre Plantée | Absents d'Aix (la Grande Bégude est à Venelles) ; les Granettes sont confirmées |
+| 7 pages de Marignane | Estroublans, Couperigne, Anjoly, « plaines d'Arbois », Pérussier, Tourettes, Les Fabrègues, Les Laurons, La Couronne, « vallée de l'Huveaune » | Estroublans, Couperigne et l'Anjoly sont à Vitrolles ; les Laurons et la Couronne à Martigues ; l'Huveaune coule à Marseille et Aubagne ; les autres sont introuvables |
+| `terrassement-meyreuil` | Le Plan de Meyreuil | Introuvable ; Valbrillant et La Croix sont restés |
+| 3 pages de Pertuis | Pérouré, Les Cabassols, Le Revol, La Roquette | Absents de Pertuis (les Cabassols sont à Venelles, le Revol à La Tour-d'Aigues) |
+| `terrassement-peynier` | Les Molx, Grand Baou | Les Molx sont à Gardanne et Simiane ; le Grand Baou est introuvable à Peynier |
+| `fondations-maison-salon-de-provence` | « massif des Costes » → « reliefs du nord de la commune » | Nom introuvable dans les données officielles |
+| `terrassement-simiane-collongue` | La Gauthière, Les Floralies, La Salette, Les Fraisses | Absents de Simiane-Collongue (la Gauthière est à Aubagne) |
+| 3 pages de Trets | Gaudes, Les Cauvets, Château Grand Boise | Introuvables à Trets ; Kirbon et Saint-Jean sont restés |
+| 5 pages de Vitrolles | Font de Vère, Les Cadestaux, ZAC de la Gavotte, « Domaine de Fontblanche » → Fontblanche, « Le Village » → le vieux village | Les Cadestaux sont à Rognac et la Gavotte aux Pennes-Mirabeau ; Les Pinchinades, Liourat, La Frescoule, Anjoly et Estroublans sont bien à Vitrolles |
+
+Les listes de quartiers déjà supprimées le matin même ne figurent pas ici. Après ce tri, les noms de lieux
+restant sur les pages ville sont confirmés par la BAN ou l'IGN dans la bonne commune, ou ce sont des
+repères présentés comme extérieurs à la commune. Limite : le tri automatique a écarté comme « non-lieux »
+les noms contenant un mot générique (Zone, Mairie, Société…) ; une relecture humaine reste utile.

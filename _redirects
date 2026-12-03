@@ -1,2 +1,8 @@
 # Netlify redirects (inert on GitHub Pages). Canonical host: apex.
 https://www.stp-terrassement.com/* https://stp-terrassement.com/:splat 301!
+
+# Pages fusionnées (décembre 2026), voir scripts/redirects.json. Sur GitHub Pages, chaque ancienne
+# page porte une redirection meta refresh à 0 s et un canonical vers la cible.
+/location-engins-gardanne.html /location-materiel.html 301
+/location-engins-bouc-bel-air.html /location-materiel.html 301
+/location-engins-salon-de-provence.html /location-materiel.html 301
