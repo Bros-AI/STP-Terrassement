@@ -252,7 +252,7 @@ Index des guides : https://stp-terrassement.com/blog.html · Flux Atom : https:/
 
 ## Zones d'intervention
 
-103 pages décrivent une prestation dans une commune précise. Communes couvertes :
+100 pages décrivent une prestation dans une commune précise. Communes couvertes :
 
 - Aix-en-Provence (13080, 13090, 13100)
 - Marseille (13001-13016)

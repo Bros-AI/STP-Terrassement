@@ -3070,3 +3070,68 @@ script ; ce défaut existait avant cette passe et n'a pas été corrigé ici.
   déploiement, donc pas fait ici.
 - Fiche Google : vérifier que le nom est exactement « STP Terrassement », sans ville ni mot-clé, et
   que la zone desservie ne dépasse pas environ 2 h de route.
+
+## Décisions du propriétaire sur les pages ville (3 décembre 2026)
+
+Prises sur 16 mois de Search Console. Le détail des pages est dans `AUDIT-PAGES-VILLES.md`.
+
+### Fusionnées dans `location-materiel.html`
+
+- `location-engins-gardanne`, `-bouc-bel-air` et `-salon-de-provence` (4, 3 et 0 clics en
+  16 mois). Le contenu utile est repris dans la FAQ de `location-materiel.html`, sans liste de
+  villes : quel engin selon le sol (argile, roche, terrain plat), précautions dans l'ancien bassin
+  minier, chantiers agricoles.
+- Chaque ancienne URL est une page de redirection : `meta refresh` à 0 s, que Google traite comme
+  une redirection permanente, un `canonical` vers la cible et un lien visible. Les règles 301
+  équivalentes sont dans `_redirects`, prêtes pour Netlify ou Cloudflare.
+- La liste des redirections tient dans `scripts/redirects.json`. Elle est lue par tous les
+  générateurs, qui sortent ces pages du sitemap, des dates, du fil d'Ariane et de `llms.txt`.
+- `seo-qa.py` vérifie trois choses : chaque redirection est en place, la règle 301 existe, et
+  plus aucune page n'y renvoie. 27 pages ont été relinkées : les cartes « Location d'engins
+  <Ville> » s'appellent désormais « Location d'engins avec chauffeur ».
+- IndexNow : le workflow soumet les pages modifiées au push sur `main`, donc à la fois les
+  anciennes URL et la cible.
+- Pas de cannibalisation : `location-materiel.html` vise maintenant les Bouches-du-Rhône. Son H1
+  « Marseille, Aix & pays d'Aix » devient « Bouches-du-Rhône (13) » et « à Aix-en-Provence »
+  disparaît de ses intertitres. Marseille (51 clics) et Aubagne (18) gardent leurs pages locales.
+
+### Gardées, avec une intention distincte
+
+- Les Milles, Luynes et `decaissement-terrain-marseille` restent en ligne.
+- Goudronnage et enrobé, à Aix, Marseille, Vitrolles et Marignane : deux pages par ville, deux
+  sens distincts.
+  - `goudronnage-<ville>` traite du bicouche (enduit superficiel : émulsion de bitume et
+    gravillons), dès 15 €/m².
+  - `enrobe-<ville>` traite de l'enrobé à chaud (béton bitumineux posé au finisseur), 30 à
+    55 €/m².
+  - Les méta-descriptions sont réécrites dans ce sens. Le H1 d'`enrobe-marseille` ne parle plus
+    de bicouche. Une phrase relie chaque page à sa jumelle.
+
+### « 2027 » dans les titres
+
+`scripts/build-price-basis.py` (`--check` en CI) pose la phrase « Grille vérifiée en novembre
+2026, appliquée à nos devis pour les chantiers 2027. » sur les 96 pages concernées, juste après le
+premier tableau de prix ou le premier paragraphe chiffré, avec un lien vers la grille. Quatre
+guides le disaient déjà avec leurs mots et n'ont pas été touchés. Le mois et l'année viennent de
+`tarifs.json`. Aucun titre n'a changé.
+
+### À faire : photos de chantiers réels
+
+**Photos de chantiers réels : à ajouter dès réception, priorité aux pages villes les plus vues.**
+
+Ordre fondé sur les impressions à 16 mois transmises par le propriétaire. Cette liste ne couvre
+que les pages chiffrées ; la compléter depuis la Search Console.
+
+1. `location-engins-marseille.html` (6 541)
+2. `terrassement-marseille.html` (2 730)
+3. `goudronnage-marseille.html` (2 490)
+4. `location-engins-aubagne.html` (1 368)
+5. `enrobe-marseille.html` (1 257)
+6. `enrobe-aix-en-provence.html` (1 217)
+7. `enrobe-vitrolles.html` (861)
+8. `terrassement-luynes.html` (808)
+9. `terrassement-les-milles.html` (567)
+10. `goudronnage-marignane.html` (557)
+
+Pour chaque photo : commune, mois, ce qui a été fait. Les photos vont dans la page de la commune,
+et dans `realisations.html` le moment venu.

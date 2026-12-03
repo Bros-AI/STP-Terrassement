@@ -22,6 +22,7 @@ Usage :
   python scripts/bump-year.py 2026 2027 --write    # applique
 Puis lancer la chaine des generateurs (voir SEO-NOTES, "L'ordre des generateurs").
 """
+import json
 import glob
 import os
 import re
@@ -30,6 +31,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_FILES = {'404.html', 'avis.html', 'v38cnl93ujw3zgpz916ykx807t2c3v.html', 'mentions-legales.html',
               'politique-confidentialite.html'}
+SKIP_FILES |= set(json.load(open(os.path.join(ROOT, 'scripts', 'redirects.json'), encoding='utf-8')))  # pages fusionnées (redirections), voir redirects.json
 MONTHS = (r'janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre|'
           r'jan|f[ée]v|mar|avr|juil|sept?|oct|nov|d[ée]c')
 # what may come right before a year that must NOT change

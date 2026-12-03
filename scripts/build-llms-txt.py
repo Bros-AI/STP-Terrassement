@@ -18,6 +18,7 @@ Usage :
 """
 import datetime as dt
 import glob
+import json
 import html as H
 import os
 import re
@@ -27,6 +28,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = 'https://stp-terrassement.com/'
 SKIP = {'404.html', 'avis.html', 'v38cnl93ujw3zgpz916ykx807t2c3v.html'}
+SKIP |= set(json.load(open(os.path.join(ROOT, 'scripts', 'redirects.json'), encoding='utf-8')))  # pages fusionnées (redirections), voir redirects.json
 HUBS = ['terrassement.html', 'vrd-assainissement.html', 'amenagement-exterieur.html',
         'demolition.html', 'location-materiel.html', 'enrobe.html', 'enrochement.html',
         'goudronnage.html', 'mur-soutenement.html', 'fondations-maison.html',
