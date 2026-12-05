@@ -45,6 +45,11 @@ CRITICAL_RE = re.compile(r'<!-- critical:start -->.*?<!-- critical:end -->', re.
 GFAV_LINE_RE = re.compile(r'^[ \t]*<!-- gfav:start -->.*?<!-- gfav:end -->\n', re.S | re.M)
 GFAV_RE = re.compile(r'<!-- gfav:start -->.*?<!-- gfav:end -->', re.S)
 CSP_RE = re.compile(r'<meta http-equiv="Content-Security-Policy"[^>]*>')
+# The insurance badge of the header trust bar, hero and footer (« Garantie Décennale », renamed
+# « Assurance décennale SMA » in December 2026 so it matches the attestation) is site chrome on every
+# page: renaming it is not a content update and must not redate 206 pages.
+BADGE_RE = re.compile(r'<span>(?:Garantie Décennale|Garantie<br>Décennale|Assurance décennale SMA|Assurance<br>décennale SMA)</span>'
+                      r'|(<i class="fa-solid fa-shield-halved u-amber"></i> )(?:Garantie Décennale|Assurance décennale SMA)')
 
 
 def git(*args):
@@ -56,6 +61,7 @@ def meaningful(blob: str) -> str:
     """The page without its inlined critical CSS, favorites chrome and CSP — what a reader actually gets.
     Line endings are normalised: a CRLF working copy must compare equal to the LF blob git stores."""
     blob = blob.replace('\r\n', '\n')
+    blob = BADGE_RE.sub('<span>badge</span>', blob)
     return CSP_RE.sub('', GFAV_RE.sub('', GFAV_LINE_RE.sub('', CRITICAL_RE.sub('', blob))))
 
 
