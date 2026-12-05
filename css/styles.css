@@ -1754,7 +1754,6 @@ img[loading="lazy"] {
 .cta-devis .cta-devis__actions, .article-content .cta-devis .cta-devis__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0 0; }
 .cta-devis a.cta-devis__btn { display: inline-flex; background: var(--primary); color: var(--dark); font-weight: 700; padding: 12px 22px; border-radius: 8px; text-decoration: none; }
 .cta-devis a.cta-devis__btn:hover { background: var(--primary-dark); }
-.article-content p a.btn { text-decoration: none; }
 .cta-devis a.cta-devis__link { color: #FFE2A3; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 
 /* a11y: the obfuscated e-mail must be readable, footer text on dark needs 4.5:1 */
