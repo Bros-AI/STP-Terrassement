@@ -1747,6 +1747,15 @@ img[loading="lazy"] {
 }
 .cta-local a.btn:hover { background: var(--primary-dark); }
 
+/* --- CTA DEVIS (encadré de devis dans les guides « comprendre / vérifier un devis ») --- */
+.cta-devis { margin: 34px 0; padding: 22px 26px; border-radius: 12px; background: var(--dark); color: #e5e7eb; }
+.cta-devis p, .article-content .cta-devis p { margin: 0 0 10px; line-height: 1.6; color: #e5e7eb; }
+.cta-devis .cta-devis__title, .article-content .cta-devis .cta-devis__title { font-family: var(--font-head); font-size: 1.25rem; font-weight: 700; text-transform: uppercase; color: #fff; }
+.cta-devis .cta-devis__actions, .article-content .cta-devis .cta-devis__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0 0; }
+.cta-devis a.cta-devis__btn { display: inline-flex; background: var(--primary); color: var(--dark); font-weight: 700; padding: 12px 22px; border-radius: 8px; text-decoration: none; }
+.cta-devis a.cta-devis__btn:hover { background: var(--primary-dark); }
+.cta-devis a.cta-devis__link { color: #FFE2A3; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+
 /* a11y: the obfuscated e-mail must be readable, footer text on dark needs 4.5:1 */
 .email-protect { color: inherit; }
 footer p, .copyright p { color: #9ca3af; }

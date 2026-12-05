@@ -3135,3 +3135,38 @@ que les pages chiffrées ; la compléter depuis la Search Console.
 
 Pour chaque photo : commune, mois, ce qui a été fait. Les photos vont dans la page de la commune,
 et dans `realisations.html` le moment venu.
+
+## Sprint « vérifier un devis » (5 décembre 2026)
+
+Huit pages qui visent « comprendre / lire / vérifier un devis X », jamais « devis X » ni « prix X »
+comme requête principale.
+
+| Page | Angle | Lien principal |
+|---|---|---|
+| `verifier-devis-terrassement.html` | 15 points, mentions obligatoires et textes, comparer 3 devis, alertes, checklist PDF | `devis-gratuit.html`, guides de prix |
+| `blog/comprendre-devis-terrassement.html` | blocs d'un devis, anatomie d'une ligne, vocabulaire, forfait / prix unitaire / régie | `devis-gratuit.html` |
+| `blog/devis-vrd-que-doit-il-contenir.html` | réseau par réseau, entreprise / concessionnaires, exemple commenté | `combien-coute-viabilisation-terrain.html` |
+| `blog/devis-raccordement-tout-egout-pieges.html` | 8 pièges | `raccordement-tout-egout-prix.html` |
+| `blog/verifier-devis-enrobe.html` | 7 points | `prix-enrobe-m2.html` |
+| `blog/devis-demolition-que-verifier.html` | amiante, permis, déchets, réseaux, sol | `cout-demolition-maison.html` |
+| `blog/pourquoi-devis-terrassement-differents.html` | 8 causes d'écart, mise à égalité chiffrée | `prix-terrassement-m2.html` |
+| `blog/devis-mur-soutenement-contenu.html` | ouvrage, étude, fondation, drainage, assurance et hauteur | `mur-soutenement-guide.html` |
+
+- Prix : uniquement des lignes de `tarifs.json` ou de `prix-tiers.json` (`check-prices.py` : 0 hors
+  grille sur les huit pages). Les exemples de devis sont « construits pour l'explication », dit en clair.
+- Encadré `aside.cta-devis` (nouveau composant, `css/styles.css`) et emplacement
+  `<!-- exemple-devis:NOM -->` pour l'image d'un devis exemple (commentaire HTML, ignoré par la CI).
+- Checklist : `exemples-devis/checklist-verifier-devis-terrassement.pdf` (A4, texte, métadonnées
+  Title/Author) et son aperçu WebP 1200 px, générés par `tools/checklist-devis/` (Edge + playwright-core
+  + sharp, puis pypdf). Pied de page : identité légale des mentions légales.
+- `verifier-devis-terrassement.html` est une page fixe (sitemap « services », `FIXED` de
+  `build-sitemap.py` et `build-llms-txt.py`), pas une page ville.
+- Sources vérifiées le 5 décembre 2026 : Service-Public F31144 (arrêté du 24 janvier 2017, qui ne cite
+  pas le terrassement), F33338 (médiateur, L111-1, L616-1, R616-1), F2034 (décennale), A18088 (mention
+  TVA depuis 2025), F17669 (permis de démolir), F23224 (démarchage), F23491 (DT-DICT) ; FNTP (mention
+  déchets, L541-21-2-3, décret 2020-1817). R1334-19 CSP (amiante avant 1997), L1331-1 et L1331-5 CSP,
+  L216-1 Code conso, loi 71-584 (retenue de 5 %) : cités par leur numéro, texte non relu sur Légifrance.
+- **Cannibalisation à surveiller** : `blog/devis-terrassement-guide.html` (« le lire ligne par ligne
+  et le comparer ») recouvre en partie la page E et `comprendre-devis-terrassement`. Angles séparés
+  (exemple chiffré de plateforme / checklist et textes / vocabulaire), liens croisés ; à arbitrer
+  sur la Search Console après 8 semaines.
