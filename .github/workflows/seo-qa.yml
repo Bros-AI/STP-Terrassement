@@ -21,3 +21,4 @@ jobs:
       - run: python scripts/build-google-favorites.py --check
       - run: python scripts/build-georisques.py --check
       - run: python scripts/build-price-basis.py --check
+      - run: python scripts/build-exemples-devis.py --check
