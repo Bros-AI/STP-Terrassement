@@ -82,6 +82,19 @@ def unify_cards(blob: str) -> str:
     return CARD_CTA_LINK_RE.sub(r'\1"', blob)
 
 
+# Typography only (December 2026): the H1s were typed in capitals (the CSS already sets them in capitals)
+# and their two lines ran together for text readers (« AUBAGNEENROBÉ »). Writing them in sentence case
+# with a space before the <br> changes nothing a reader sees, so H1 case and that space are folded.
+# Same for the label of the second « Demander un devis » box, renamed so the two boxes differ for screen readers.
+H1_RE = re.compile(r'(<h1[^>]*>)(.*?)(</h1>)', re.S)
+ASIDE_LABEL_RE = re.compile(r'aria-label="Demander un devis, en fin de guide"')
+
+
+def unify_typography(blob: str) -> str:
+    blob = H1_RE.sub(lambda m: m.group(1) + re.sub(r'\s+<br>', '<br>', m.group(2)).lower() + m.group(3), blob)
+    return ASIDE_LABEL_RE.sub('aria-label="Demander un devis"', blob)
+
+
 def git(*args):
     return subprocess.run(['git'] + list(args), cwd=ROOT, capture_output=True,
                           text=True, encoding='utf-8', errors='replace').stdout
@@ -93,6 +106,7 @@ def meaningful(blob: str) -> str:
     blob = blob.replace('\r\n', '\n')
     blob = BADGE_RE.sub('<span>badge</span>', blob)
     blob = unify_cards(blob)
+    blob = unify_typography(blob)
     blob = NAVBAR_RE.sub('<nav class="navbar"></nav>', blob)
     blob = FOOTER_RE.sub('<footer></footer>', blob)
     blob = ZONE_BADGE_RE.sub('>zone</a></span>', blob)
