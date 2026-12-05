@@ -2563,7 +2563,7 @@ règles par type de page, ce qui dépend du propriétaire).
 
 ## 48e passe (27/11/2026) : signature, anciennes pages, annuaires IA
 
-- Guides signés Sophie Perrimont (auteur `Person` dans le JSON-LD, signature visible, section
+- Guides signés Sophie Perrimond (auteur `Person` dans le JSON-LD, signature visible, section
   « Qui signe ces pages ») ; mentions légales : représentante légale et directrice de la publication.
 - Bloc « En bref » sous l'en-tête de 125 pages villes et service, tiré de leur FAQ.
 - « Désamiantage certifié SS4 » et « entreprise certifiée » reformulés (8 pages) ; enrobé drainant
@@ -3030,7 +3030,7 @@ des pages ville est dans `AUDIT-PAGES-VILLES.md`.
 - Déjà en place et vérifié : identité légale complète (SAS, SIRET, TVA, NAF, RNE, adresse,
   représentante légale nommée) sur `qui-sommes-nous.html` et dans les mentions légales ; assureur
   décennale nommé (SMA SA, contrat, adresse) ; SIRET et adresse dans le pied de page ; auteur
-  Person (Sophie Perrimont) avec page.
+  Person (Sophie Perrimond) avec page.
 - Avis : la source (Google) et le mois des travaux étaient déjà affichés. Ajouté sur l'accueil et
   « Qui sommes-nous » : les avis sont déposés par les clients sur Google, qui les modère, et sont
   cités sans modification (art. L111-7-2 et D111-17 du Code de la consommation : dire si et comment
