@@ -196,6 +196,22 @@ def main():
             _l = [c for c in re.sub(r'<[^>]+>|&\w+;', '', _h) if c.isalpha()]
             if len(_l) > 8 and sum(c.isupper() for c in _l) / len(_l) > 0.8:
                 err(f'{fn}: H1 typed in capitals, write it in sentence case (the CSS already shows capitals)')
+        # headings and bold (December 2026, on-page review): a heading text used twice on a page reads as
+        # duplicate content to SEO checkers and to screen-reader users jumping between headings
+        _heads = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))).strip().lower()
+                  for h in re.findall(r'<h[1-6]\b[^>]*>(.*?)</h[1-6]>', t, re.S)]
+        for _d in sorted({h for h in _heads if h and _heads.count(h) > 1}):
+            err(f'{fn}: heading used twice on the page: « {_d} »')
+        _body = re.sub(r'<(nav|footer|table|head)\b.*?</\1>', '', t, flags=re.S)
+        # a field label (« Bicouche : 15 à 30 €/m² », « Avantages : ») is structure, not emphasis
+        _bold = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', m.group(2)))).strip().lower()
+                 for m in re.finditer(r'<(strong|b)\b[^>]*>(.*?)</\1>(?!\s*(?:&nbsp;| )?:)', _body, re.S)]
+        _bold = [b for b in _bold if b and not b.endswith(':')]
+        _rep = sorted({b for b in _bold if _bold.count(b) > 1})
+        if _rep:
+            warn(f'{fn}: same phrase in bold more than once: {", ".join(_rep[:5])}')
+        if len(_bold) > 40:
+            warn(f'{fn}: {len(_bold)} bold phrases, keep bold for what really matters (≤ 40)')
         _labels = re.findall(r'<(?:aside|nav|section)\b[^>]*aria-label="([^"]+)"', t)
         for _dup in sorted({x for x in _labels if _labels.count(x) > 1}):
             err(f'{fn}: two landmarks share aria-label "{_dup}", screen readers cannot tell them apart')

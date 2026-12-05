@@ -95,15 +95,42 @@ def unify_typography(blob: str) -> str:
     return ASIDE_LABEL_RE.sub('aria-label="Demander un devis"', blob)
 
 
+# On-page cleanup (December 2026), none of it new for a reader, so none of it redates a page:
+#  - bold: <strong>/<b> marks emphasis, not content — the words stay, the tags are folded away;
+#  - text for screen readers only (class visually-hidden: « Lire l'exemple » + its subject, a city
+#    link + its city) is not something a reader sees;
+#  - « Télécharger l'exemple en PDF (sujet) »: the subject is the one already in the caption above;
+#  - small rewordings of a link or a duplicated heading, listed page by page in scripts/minor-edits.json
+#    as [new, old]: folded back to the old text. A real edit to the same sentence still counts.
+BOLD_TAG_RE = re.compile(r'</?(?:strong|b)\b[^>]*>')
+HIDDEN_RE = re.compile(r'<span class="visually-hidden">[^<]*</span>')
+PDF_SUBJECT_RE = re.compile(r"(Télécharger l'exemple en PDF) \([^)<]*\)")
+try:
+    with open(os.path.join(ROOT, 'scripts', 'minor-edits.json'), encoding='utf-8') as _fh:
+        MINOR_EDITS = {k: [(n.replace('\r\n', '\n'), o.replace('\r\n', '\n')) for n, o in v]
+                       for k, v in json.load(_fh).items()}
+except FileNotFoundError:
+    MINOR_EDITS = {}
+
+
+def unify_onpage(blob: str, page=None) -> str:
+    for new, old in MINOR_EDITS.get(page, ()):
+        blob = blob.replace(new, old)
+    blob = HIDDEN_RE.sub('', blob)
+    blob = PDF_SUBJECT_RE.sub(r'\1', blob)
+    return BOLD_TAG_RE.sub('', blob)
+
+
 def git(*args):
     return subprocess.run(['git'] + list(args), cwd=ROOT, capture_output=True,
                           text=True, encoding='utf-8', errors='replace').stdout
 
 
-def meaningful(blob: str) -> str:
+def meaningful(blob: str, page=None) -> str:
     """The page without its inlined critical CSS, header menu, footer, favorites chrome and CSP — what a reader actually gets.
     Line endings are normalised: a CRLF working copy must compare equal to the LF blob git stores."""
     blob = blob.replace('\r\n', '\n')
+    blob = unify_onpage(blob, page)
     blob = BADGE_RE.sub('<span>badge</span>', blob)
     blob = unify_cards(blob)
     blob = unify_typography(blob)
@@ -140,7 +167,7 @@ def content_dates(pages):
         except Exception:
             changed_now.add(f)
             continue
-        if meaningful(work) != meaningful(head):
+        if meaningful(work, f) != meaningful(head, f):
             changed_now.add(f)
     for sha, date, files in commits:
         if not pending:
@@ -155,7 +182,7 @@ def content_dates(pages):
                 continue
             if not now:
                 continue
-            if meaningful(now) != meaningful(before):
+            if meaningful(now, f) != meaningful(before, f):
                 dates[f] = date
                 pending.discard(f)
     # Un fichier modifie dans l'arbre de travail date d'aujourd'hui, pas du dernier commit :
