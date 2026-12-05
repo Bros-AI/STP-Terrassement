@@ -2587,7 +2587,7 @@ a.gfav:hover, .gfav-box a.gfav:hover, .gfav-done a.gfav:hover { background: var(
 @media (max-width: 1280px) { :root { --nav-h: 82px; } }
 @media (max-width: 1100px) { :root { --nav-h: 70px; } }
 main > nav[aria-label="Fil d'Ariane"] { margin-top: var(--nav-h); }
-main > nav[aria-label="Fil d'Ariane"] + .hero { padding-top: 40px; }
+main > nav[aria-label="Fil d'Ariane"] + .hero { padding-top: 40px; align-items: flex-start; }  /* centred content moved when the fonts landed (CLS 0.28) */
 main > nav[aria-label="Fil d'Ariane"] + .section { padding-top: 28px; }
 main > nav[aria-label="Fil d'Ariane"] + .page-hero { display: flex; align-items: center; padding: 40px 0 70px; position: relative; }
 
@@ -2610,3 +2610,7 @@ main > nav[aria-label="Fil d'Ariane"] + .page-hero { display: flex; align-items:
    font: it wrapped with Inter and not with the fallback (or the reverse), and the block grew 38-46 px after
    the font swap (CLS 0.11 on five guides). --- */
 .cta-local-top span { flex-basis: 100%; }
+
+/* --- AUDIT QA 2026-12: « Sophie Perrimond , STP Terrassement » — the comma after the byline link is a separate flex
+   item of .article-meta span (gap 6px), hence the space before it. --- */
+.article-meta span > a[href*="qui-sommes-nous"] { margin-right: -6px; }

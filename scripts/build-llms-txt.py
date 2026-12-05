@@ -326,8 +326,9 @@ def note(path, stamp, ask=True):
 
 
 def devis_line(e):
+    de = "d'" if e["date"][:1].lower() in 'aeiouéh' else 'de '  # « chantier d'octobre », pas « de octobre »
     return (f'- [Devis type : {e["objet"]}, {e["commune"]} (PDF)]({e["pdf"]}): {e["ht"]} € HT, '
-            f'{e["ttc"]} € TTC (TVA {e["tva"]} %), chantier de {e["date"]} ; détail commenté : {D}{e["guide"]}')
+            f'{e["ttc"]} € TTC (TVA {e["tva"]} %), chantier {de}{e["date"]} ; détail commenté : {D}{e["guide"]}')
 
 
 def preamble(F, today):

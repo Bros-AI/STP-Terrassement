@@ -54,6 +54,14 @@ NAVBAR_RE = re.compile(r'<nav [^>]*class="navbar"[^>]*>.*?</nav>', re.S)
 # page: renaming it is not a content update and must not redate 206 pages.
 BADGE_RE = re.compile(r'<span>(?:Garantie Décennale|Garantie<br>Décennale|Assurance décennale SMA|Assurance<br>décennale SMA)</span>'
                       r'|(<i class="fa-solid fa-shield-halved u-amber"></i> )(?:Garantie Décennale|Assurance décennale SMA)')
+# Footer and hero zone badge (audit QA, December 2026): the footer is one template written by
+# scripts/build-footer.py, and unifying five hand-copied variants rewrote it on 216 pages; the hero badge
+# « Toute la PACA » became « Bouches-du-Rhône » on 60. Site chrome again, not a content update: neither may
+# move lastmod, dateModified or « Page mise à jour le ».
+FOOTER_RE = re.compile(r'<footer\b[^>]*>.*?</footer>', re.S)
+ZONE_BADGE_RE = re.compile(r'>(?:Toute la<br>PACA|Bouches-<br>du-Rhône)</a></span>')
+
+
 # Card chrome (December 2026): the card title became the only link, stretched over the card, and the
 # generic button (« Lire l'article », « En savoir plus », « Découvrir ») became a visual span whose label
 # depends on the card type. Same cards, same targets, same text a reader looks for: the old and new markup
@@ -80,12 +88,14 @@ def git(*args):
 
 
 def meaningful(blob: str) -> str:
-    """The page without its inlined critical CSS, header menu, favorites chrome and CSP — what a reader actually gets.
+    """The page without its inlined critical CSS, header menu, footer, favorites chrome and CSP — what a reader actually gets.
     Line endings are normalised: a CRLF working copy must compare equal to the LF blob git stores."""
     blob = blob.replace('\r\n', '\n')
     blob = BADGE_RE.sub('<span>badge</span>', blob)
     blob = unify_cards(blob)
     blob = NAVBAR_RE.sub('<nav class="navbar"></nav>', blob)
+    blob = FOOTER_RE.sub('<footer></footer>', blob)
+    blob = ZONE_BADGE_RE.sub('>zone</a></span>', blob)
     return CSP_RE.sub('', GFAV_RE.sub('', GFAV_LINE_RE.sub('', CRITICAL_RE.sub('', blob))))
 
 

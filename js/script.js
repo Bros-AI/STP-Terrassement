@@ -178,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             details[open]:not(.toc) > summary {
                 background: rgba(255, 180, 0, 0.15) !important;
-                color: var(--primary) !important;
+                color: var(--link) !important;  /* amber text on the amber tint was 1.6:1; --link is the site's AA-safe amber ink */
                 padding-left: 35px !important;
                 border-bottom: 2px solid var(--primary);
             }
