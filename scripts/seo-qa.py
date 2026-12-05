@@ -188,6 +188,17 @@ def main():
             err(f'{fn}: word glued to itself (garbled text): …{_txt[max(0, m.start() - 20):m.end() + 20]}')
         if BASED_IN_AIX_RE.search(t):
             err(f"{fn}: « basés à Aix » is false, the head office is in Simiane-Collongue (« basés à Simiane-Collongue, dans le pays d'Aix »)")
+        # H1 (December 2026): written in sentence case (the CSS sets the capitals), and a space before
+        # the <br> so text readers do not glue the two lines (« AUBAGNEENROBÉ »).
+        for _h in re.findall(r'<h1[^>]*>(.*?)</h1>', t, re.S):
+            if re.search(r'\S<br>', _h):
+                err(f'{fn}: H1 line break without a space before <br>, the two lines read as one word')
+            _l = [c for c in re.sub(r'<[^>]+>|&\w+;', '', _h) if c.isalpha()]
+            if len(_l) > 8 and sum(c.isupper() for c in _l) / len(_l) > 0.8:
+                err(f'{fn}: H1 typed in capitals, write it in sentence case (the CSS already shows capitals)')
+        _labels = re.findall(r'<(?:aside|nav|section)\b[^>]*aria-label="([^"]+)"', t)
+        for _dup in sorted({x for x in _labels if _labels.count(x) > 1}):
+            err(f'{fn}: two landmarks share aria-label "{_dup}", screen readers cannot tell them apart')
 
         # broken internal links — everywhere
         for href in LINK_RE.findall(t):

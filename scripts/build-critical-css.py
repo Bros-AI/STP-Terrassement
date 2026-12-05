@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOKENS = ['skip-link', 'navbar', 'nav-container', 'logo', 'brand-', 'nav-links',
           'btn', 'mobile-toggle', 'mobile-menu', 'hero', 'badge', 'trust-',
           'wave-bottom', 'container', 'form', 'highlight',
-          'fa-', 'float-wa', 'grid-', 'align-center', 'rounded-img', 'feature-list', 'service-list', 'focus-visible', 'callbar', 'u-', 'post-figure', 'lead-', 'plan-',
+          'fa-', 'float-wa', 'grid-', 'align-center', 'rounded-img', 'feature-list', 'service-list', 'focus-visible', 'callbar', 'u-', 'post-figure', 'lead-', 'plan-', 'section-header',
           # the meta line sits in the first viewport on every article: its .875rem size lives in a grouped
           # selector (`small, .meta, figcaption, .article-meta`) that no other token matches, and without it
           # the line renders at 16px, wraps onto an extra row and shifts the whole page (measured 0.19 CLS
