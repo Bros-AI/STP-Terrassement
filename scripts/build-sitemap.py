@@ -45,6 +45,10 @@ CRITICAL_RE = re.compile(r'<!-- critical:start -->.*?<!-- critical:end -->', re.
 GFAV_LINE_RE = re.compile(r'^[ \t]*<!-- gfav:start -->.*?<!-- gfav:end -->\n', re.S | re.M)
 GFAV_RE = re.compile(r'<!-- gfav:start -->.*?<!-- gfav:end -->', re.S)
 CSP_RE = re.compile(r'<meta http-equiv="Content-Security-Policy"[^>]*>')
+# The site header (<nav class="navbar">: top menu, « Services » sub-menu, mobile menu) is the same chrome on
+# every page. Turning « Services » into a button (December 2026) rewrote it on 214 pages: a menu change is not
+# a content update and must not move lastmod, dateModified or « Page mise à jour le ».
+NAVBAR_RE = re.compile(r'<nav [^>]*class="navbar"[^>]*>.*?</nav>', re.S)
 # The insurance badge of the header trust bar, hero and footer (« Garantie Décennale », renamed
 # « Assurance décennale SMA » in December 2026 so it matches the attestation) is site chrome on every
 # page: renaming it is not a content update and must not redate 206 pages.
@@ -76,11 +80,12 @@ def git(*args):
 
 
 def meaningful(blob: str) -> str:
-    """The page without its inlined critical CSS, favorites chrome and CSP — what a reader actually gets.
+    """The page without its inlined critical CSS, header menu, favorites chrome and CSP — what a reader actually gets.
     Line endings are normalised: a CRLF working copy must compare equal to the LF blob git stores."""
     blob = blob.replace('\r\n', '\n')
     blob = BADGE_RE.sub('<span>badge</span>', blob)
     blob = unify_cards(blob)
+    blob = NAVBAR_RE.sub('<nav class="navbar"></nav>', blob)
     return CSP_RE.sub('', GFAV_RE.sub('', GFAV_LINE_RE.sub('', CRITICAL_RE.sub('', blob))))
 
 

@@ -63,7 +63,8 @@ def page_block(block, html):
 
 # classes that JS adds at runtime (never in the HTML) - their rules must survive pruning
 DYNAMIC = {'active', 'scrolled', 'open', 'show', 'visible', 'hidden', 'loaded', 'revealed', 'is-visible', 'error',
-           'success', 'notification', 'lightbox', 'lightbox-close', 'lightbox-caption', 'lightbox-img', 'sticky', 'fixed'}
+           'success', 'notification', 'lightbox', 'lightbox-close', 'lightbox-caption', 'lightbox-img', 'sticky', 'fixed',
+           'nav-js'}  # nav-js: set by js/script.js on the « Services » menu once it drives the dropdown itself
 CLASS_RE = re.compile(r'\.([A-Za-z_][\w-]*)')
 
 
