@@ -48,6 +48,13 @@ NOINDEX_PAGES |= set(json.load(open(os.path.join(ROOT, 'scripts', 'redirects.jso
 FORBIDDEN = ['43.529742', '5.447427', '43.4302;5.4341', '127 avis', 'Notés 5/5', 'Lun-Sam: 7h-19h', 'contact@stp-terrassement.com',
              '4.9/5', '4,9/5', 'aggregateRating']
 
+# Garbled text (audit QA, December 2026): a failed search-and-replace on the home page cut "&eacute;" and
+# "&agrave;" in two and pasted the sentence three times — « BasBasés à Aix-en-Provence, … Rhôneeacute;s … ».
+# An entity name without its "&", or a capitalised word glued to itself, is never intended.
+BROKEN_ENTITY_RE = re.compile(r'(?<!&)(?:eacute|egrave|agrave|ocirc|ecirc|icirc|ucirc|ccedil|rsquo|laquo|raquo|nbsp);')
+DOUBLED_WORD_RE = re.compile(r'\b([A-ZÀ-Ý][a-zà-ÿ]{2,})\1')
+# The head office is in Simiane-Collongue (mentions légales, Google Business Profile): « basés à Aix » is false.
+BASED_IN_AIX_RE = re.compile(r'[Bb]as(?:é|&eacute;)e?s? (?:à|&agrave;) (?:<strong>)?Aix')
 LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 LINK_RE = re.compile(r'(?:href|src)="([^"#]+)')
 IMG_RE = re.compile(r'<img\b[^>]*>')
@@ -174,6 +181,13 @@ def main():
         for p in FORBIDDEN:
             if p in t:
                 err(f'{fn}: forbidden value "{p}"')
+        for m in BROKEN_ENTITY_RE.finditer(t):
+            err(f'{fn}: entity without "&" (garbled text): …{t[max(0, m.start() - 30):m.end()]}')
+        _txt = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style)\b.*?</\1>', '', t, flags=re.S)))
+        for m in DOUBLED_WORD_RE.finditer(_txt):
+            err(f'{fn}: word glued to itself (garbled text): …{_txt[max(0, m.start() - 20):m.end() + 20]}')
+        if BASED_IN_AIX_RE.search(t):
+            err(f"{fn}: « basés à Aix » is false, the head office is in Simiane-Collongue (« basés à Simiane-Collongue, dans le pays d'Aix »)")
 
         # broken internal links — everywhere
         for href in LINK_RE.findall(t):

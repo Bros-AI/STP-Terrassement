@@ -48,6 +48,19 @@ document.addEventListener('DOMContentLoaded', () => {
                 document.body.style.overflow = '';
             }
         });
+
+        // Escape closes the menu and gives the focus back to its button (keyboard users were stuck in it)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+                mobileMenu.classList.remove('active');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+                const icon = mobileBtn.querySelector('i');
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+                document.body.style.overflow = '';
+                mobileBtn.focus();
+            }
+        });
     }
 
     // ========================================
@@ -159,20 +172,20 @@ document.addEventListener('DOMContentLoaded', () => {
             details summary::-webkit-details-marker {
                 display: none;
             }
-            details summary:hover {
+            details:not(.toc) > summary:hover {
                 background: rgba(255, 180, 0, 0.1) !important;
                 padding-left: 35px !important;
             }
-            details[open] summary {
+            details[open]:not(.toc) > summary {
                 background: rgba(255, 180, 0, 0.15) !important;
-                color: var(--primary) !important;
+                color: var(--link) !important;  /* amber text on the amber tint was 1.6:1; --link is the site's AA-safe amber ink */
                 padding-left: 35px !important;
                 border-bottom: 2px solid var(--primary);
             }
             details summary i {
                 transition: transform 0.3s ease;
             }
-            details[open] > summary::after {
+            details[open]:not(.toc) > summary::after {
                 content: '';
                 position: absolute;
                 left: 0;

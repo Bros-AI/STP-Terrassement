@@ -119,14 +119,14 @@ Faits clés :
 
 ## Exemples de devis
 
-- [Devis type : allée en enrobé (25 m²) et cour en bicouche (40 m²), Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-allee-goudronnee.pdf): 3 212,50 € HT, 3 533,75 € TTC (TVA 10 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-goudronnage-allee.html
-- [Devis type : démolition d'un chalet préfabriqué hors sol, Gréasque (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-demolition-maison.pdf): 27 190,00 € HT, 32 628,00 € TTC (TVA 20 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/cout-demolition-maison.html
+- [Devis type : allée en enrobé (25 m²) et cour en bicouche (40 m²), Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-allee-goudronnee.pdf): 3 212,50 € HT, 3 533,75 € TTC (TVA 10 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-goudronnage-allee.html
+- [Devis type : démolition d'un chalet préfabriqué hors sol, Gréasque (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-demolition-maison.pdf): 27 190,00 € HT, 32 628,00 € TTC (TVA 20 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/cout-demolition-maison.html
 - [Devis type : enrobé à chaud sur environ 245 m² avec décaissement, Marseille (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-enrobe-allee.pdf): 22 334 € HT, 26 800,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-enrobe-m2.html
 - [Devis type : réfection de 3 places de parking en copropriété, Marseille (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-enrobe-cour.pdf): 8 035 € HT, 8 838,50 € TTC (TVA 10 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-enrobe-m2.html
 - [Devis type : raccordement eau potable sur 42 m, Peynier (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-eau.pdf): 3 419,00 € HT, 4 102,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html
-- [Devis type : raccordement au tout-à-l'égout sur 140 m, Allauch (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-tout-a-legout.pdf): 34 670,00 € HT, 38 137,00 € TTC (TVA 10 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html
+- [Devis type : raccordement au tout-à-l'égout sur 140 m, Allauch (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-tout-a-legout.pdf): 34 670,00 € HT, 38 137,00 € TTC (TVA 10 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html
 - [Devis type : terrassement d'une piscine coque 4,2 × 10 m, Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-terrassement-piscine.pdf): 6 574 € HT, 7 888,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/terrassement-piscine-guide.html
-- [Devis type : viabilisation d'une parcelle (accès et réseaux), Aix-en-Provence (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-viabilisation-terrain.pdf): 4 847,00 € HT, 5 816,40 € TTC (TVA 20 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html
+- [Devis type : viabilisation d'une parcelle (accès et réseaux), Aix-en-Provence (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-viabilisation-terrain.pdf): 4 847,00 € HT, 5 816,40 € TTC (TVA 20 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html
 
 ## Services
 
@@ -149,7 +149,7 @@ URL : https://stp-terrassement.com/terrassement.html · mise à jour : 2026-12-0
 
 **Quelle est la meilleure période pour terrasser ?** La meilleure période pour terrasser est le printemps (mars à juin) et l'automne (septembre-octobre), quand le sol est sec mais pas trop dur. En région PACA, le climat permet de terrasser presque toute l'année sauf en cas de pluies prolongées. Évitez les périodes de gel en hiver et les grosses chaleurs d'été qui durcissent les sols argileux.
 
-**Pourquoi Choisir STP Terrassement ?** Implantée dans le bassin aixois, notre entreprise de terrassement intervient sur Aix-en-Provence, les Bouches-du-Rhône (13) et toute la région PACA. Parc matériel complet (minipelle 1,5T à pelle mécanique 20T, brise-roche hydraulique), respect des délais et assurance décennale. De l'étude de sol G2 au compactage final, nous assurons la réussite de votre projet avec un devis gratuit sous 24h. Voir nos réalisations sur le Pays d'Aix.
+**Pourquoi Choisir STP Terrassement ?** Implantée dans le bassin aixois, notre entreprise de terrassement intervient sur Aix-en-Provence, les Bouches-du-Rhône (13). Parc matériel complet (minipelle 1,5T à pelle mécanique 20T, brise-roche hydraulique), respect des délais et assurance décennale. De l'étude de sol G2 au compactage final, nous assurons la réussite de votre projet avec un devis gratuit sous 24h. Voir nos réalisations sur le Pays d'Aix.
 
 ### VRD et assainissement (13) : raccordements, réseaux, prix
 URL : https://stp-terrassement.com/vrd-assainissement.html · mise à jour : 2026-12-05
@@ -170,7 +170,7 @@ URL : https://stp-terrassement.com/vrd-assainissement.html · mise à jour : 202
 
 **Délai pour un raccordement VRD ?** Comptez 2 à 4 mois au total : 2-6 semaines pour les autorisations administratives, 3-7 jours pour les travaux de tranchées et pose, puis 2-8 semaines pour les branchements finaux par les concessionnaires (Enedis, Veolia, Orange). STP Terrassement accélère le processus en coordonnant tous les intervenants. Contactez-nous.
 
-**Pourquoi Choisir STP Terrassement pour Vos Travaux VRD à Aix-en-Provence ?** Spécialiste du VRD à Aix-en-Provence, nous intervenons sur tout le bassin aixois, les Bouches-du-Rhône (13) et la région PACA. Assurance décennale, devis gratuit sous 24h, travaux conformes aux normes NF DTU avec attestation de conformité. Du raccordement tout-à-l'égout à la viabilisation terrain complète, en passant par l'installation de micro-station d'épuration avec conformité SPANC, nous gérons tout en coordination avec tous les intervenants (mairie, Enedis, Veolia, Orange...). Voir nos réalisations sur nos zones d'intervention autour d'Aix-en-Provence.
+**Pourquoi Choisir STP Terrassement pour Vos Travaux VRD à Aix-en-Provence ?** Spécialiste du VRD à Aix-en-Provence, nous intervenons sur tout le bassin aixois, les Bouches-du-Rhône (13). Assurance décennale, devis gratuit sous 24h, travaux conformes aux normes NF DTU avec attestation de conformité. Du raccordement tout-à-l'égout à la viabilisation terrain complète, en passant par l'installation de micro-station d'épuration avec conformité SPANC, nous gérons tout en coordination avec tous les intervenants (mairie, Enedis, Veolia, Orange...). Voir nos réalisations sur nos zones d'intervention autour d'Aix-en-Provence.
 
 ### Aménagement extérieur : allée, cour, pavés, prix 2027 (13)
 URL : https://stp-terrassement.com/amenagement-exterieur.html · mise à jour : 2026-12-05
@@ -191,7 +191,7 @@ URL : https://stp-terrassement.com/amenagement-exterieur.html · mise à jour : 
 
 **Enrobé ou béton désactivé ?** L'enrobé (30-55€/m²) est plus économique, rapide à poser et idéal pour les allées de garage. Le béton désactivé (80-130€/m²) offre un rendu plus esthétique avec des graviers apparents, parfait pour les terrasses et cours. Le béton désactivé est plus durable (30+ ans) mais nécessite un délai de séchage de 7 jours. Demandez conseil.
 
-**Pourquoi Choisir STP Terrassement pour Votre Aménagement Extérieur à Aix-en-Provence ?** Spécialiste de l'aménagement extérieur à Aix-en-Provence, nous intervenons sur tout le bassin aixois, les Bouches-du-Rhône (13) et la région PACA. Assurance décennale, devis gratuit sous 24h. Enrobé à chaud, pavés autobloquants, bordures T2, gabions, murs de soutènement : nous couvrons tous vos besoins. Après le terrassement et les raccordements VRD, nous finalisons vos allées carrossables, cours et espaces extérieurs. Plus de 200 aménagements réussis sur le Pays d'Aix et la PACA.
+**Pourquoi Choisir STP Terrassement pour Votre Aménagement Extérieur à Aix-en-Provence ?** Spécialiste de l'aménagement extérieur à Aix-en-Provence, nous intervenons sur tout le bassin aixois, les Bouches-du-Rhône (13). Assurance décennale, devis gratuit sous 24h. Enrobé à chaud, pavés autobloquants, bordures T2, gabions, murs de soutènement : nous couvrons tous vos besoins. Après le terrassement et les raccordements VRD, nous finalisons vos allées carrossables, cours et espaces extérieurs. Plus de 200 aménagements réussis sur le Pays d'Aix et la PACA.
 
 ### Démolition Bouches-du-Rhône : prix 2027, devis gratuit 24 h
 URL : https://stp-terrassement.com/demolition.html · mise à jour : 2026-12-05
@@ -212,7 +212,7 @@ URL : https://stp-terrassement.com/demolition.html · mise à jour : 2026-12-05
 
 **Qui paie la démolition ?** La démolition est à la charge du propriétaire du bien. En cas de vente avec clause de démolition, l'acheteur peut la prendre en charge. Pour une démolition ordonnée par la mairie (arrêté de péril), c'est le propriétaire qui paie. Des aides existent pour les logements insalubres via l'ANAH. Demandez un devis détaillé.
 
-**Pourquoi Choisir STP Terrassement pour Votre Démolition à Aix-en-Provence ?** Spécialiste et démolisseur expert de la démolition à Aix-en-Provence, nous intervenons sur tout le département des Bouches-du-Rhône (13) et la région PACA. Assurance décennale, devis gratuit sous 24h, tri sélectif des déchets et recyclage matériaux vers des centres de tri agréés. Du diagnostic avant démolition au curage, en passant par le désamiantage et l'évacuation gravats, nous gérons tout. Après démolition, nous réalisons le terrassement et la viabilisation. Plus de 50 démolitions réussies sur le Pays d'Aix et la PACA.
+**Pourquoi Choisir STP Terrassement pour Votre Démolition à Aix-en-Provence ?** Spécialiste et démolisseur expert de la démolition à Aix-en-Provence, nous intervenons sur tout le département des Bouches-du-Rhône (13). Assurance décennale, devis gratuit sous 24h, tri sélectif des déchets et recyclage matériaux vers des centres de tri agréés. Du diagnostic avant démolition au curage, en passant par le désamiantage et l'évacuation gravats, nous gérons tout. Après démolition, nous réalisons le terrassement et la viabilisation. Plus de 50 démolitions réussies sur le Pays d'Aix et la PACA.
 
 ### Location engins TP avec chauffeur (13) : tarifs 2027
 URL : https://stp-terrassement.com/location-materiel.html · mise à jour : 2026-12-05
@@ -233,9 +233,9 @@ URL : https://stp-terrassement.com/location-materiel.html · mise à jour : 2026
 
 **Louez-vous des engins pour un chantier agricole (bassin, canalisation, piste) ?** Oui : creusement de bassins d'irrigation, pose de canalisations, arrachage d'anciennes vignes, création ou reprise de pistes. Les tarifs journaliers sont les mêmes qu'en chantier résidentiel ; pour un chantier de plusieurs jours, le tarif à la semaine est dégressif, sur devis.
 
-**Pourquoi Choisir STP Terrassement pour Votre Location de Matériel ?** Implantés à Simiane-Collongue, dans le pays d'Aix, nous proposons la location avec chauffeur de minipelle 1.5T à 8T, pelle mécanique 15-20T, chargeuse, dumper, compacteur et accessoires (marteau hydraulique, godet de curage, BRH). Assurance décennale, devis gratuit sous 24h, location à la journée ou à la semaine avec livraison sur chantier sur tout le bassin aixois, les Bouches-du-Rhône (13) et la région PACA. Du mini-engin aux pelles lourdes, nous avons l'équipement adapté à tous vos projets de terrassement, VRD et démolition.
+**Pourquoi Choisir STP Terrassement pour Votre Location de Matériel ?** Implantés à Simiane-Collongue, dans le pays d'Aix, nous proposons la location avec chauffeur de minipelle 1.5T à 8T, pelle mécanique 15-20T, chargeuse, dumper, compacteur et accessoires (marteau hydraulique, godet de curage, BRH). Assurance décennale, devis gratuit sous 24h, location à la journée ou à la semaine avec livraison sur chantier sur tout le bassin aixois, les Bouches-du-Rhône (13). Du mini-engin aux pelles lourdes, nous avons l'équipement adapté à tous vos projets de terrassement, VRD et démolition.
 
-### Enrobé : pose, prix au m² et réfection en PACA
+### Enrobé : pose, prix au m² et réfection (Bouches-du-Rhône)
 URL : https://stp-terrassement.com/enrobe.html · mise à jour : 2026-12-05
 
 **Quel est le prix d'un enrobé au m² ?** De 30 à 55 €/m² fourni-posé pour un enrobé noir à chaud sur fondation existante, et de 45 à 75 €/m² pour un enrobé coloré, beige compris. Si la structure est à refaire, ajoutez 25 à 45 €/m² pour un fond de forme en concassé compacté.
@@ -246,7 +246,7 @@ URL : https://stp-terrassement.com/enrobe.html · mise à jour : 2026-12-05
 
 **Combien de temps avant de rouler dessus ?** 24 à 48 heures pour une circulation normale. Évitez de braquer à l'arrêt et de stationner au même endroit pendant la première semaine, le temps que le liant durcisse complètement.
 
-### Enrochement : prix au m², pose et drainage en PACA
+### Enrochement : prix au m², pose, drainage (Bouches-du-Rhône)
 URL : https://stp-terrassement.com/enrochement.html · mise à jour : 2026-12-05
 
 **Quel est le prix d'un enrochement au m² ?** L'enrochement se chiffre au mètre linéaire : 80 à 150 € par mètre linéaire pour un enrochement paysager et 150 à 400 € par mètre linéaire pour un enrochement de soutènement, pose comprise, pour un chantier accessible en PACA. Le transport des blocs depuis la carrière et la difficulté d'accès font varier ce prix plus que la pierre elle-même.
@@ -257,8 +257,8 @@ URL : https://stp-terrassement.com/enrochement.html · mise à jour : 2026-12-05
 
 **Peut-on planter dans un enrochement ?** Oui. Nous garnissons les interstices de terre végétale pour y installer des plantes de rocaille — romarin, lavande, sedum, graminées — qui stabilisent la surface et adoucissent l'ouvrage en quelques saisons.
 
-### Goudronnage : prix au m², bicouche et enrobé en PACA
-URL : https://stp-terrassement.com/goudronnage.html · mise à jour : 2026-11-29
+### Goudronnage : prix au m², bicouche (Bouches-du-Rhône)
+URL : https://stp-terrassement.com/goudronnage.html · mise à jour : 2026-12-05
 
 **Quel est le prix du goudronnage au m² ?** De 15 à 30 €/m² en bicouche gravillonné et de 30 à 55 €/m² en enrobé à chaud, hors décaissement. Si la structure est à refaire, ajoutez 25 à 45 €/m² pour un fond de forme en concassé compacté.
 
@@ -268,7 +268,7 @@ URL : https://stp-terrassement.com/goudronnage.html · mise à jour : 2026-11-29
 
 **Quelle pente prévoir ?** 2 % au minimum en travers, jamais dirigés vers la maison. Sans pente, l'eau stagne, gèle et fissure le revêtement en quelques hivers.
 
-### Mur de soutènement : prix, techniques et pose en PACA
+### Mur de soutènement : prix et pose (Bouches-du-Rhône)
 URL : https://stp-terrassement.com/mur-soutenement.html · mise à jour : 2026-12-05
 
 **Quel est le prix d'un mur de soutènement au m² ?** De 150 à 450 €/m² de parement, pose et drainage compris : l'enrochement se situe en bas de fourchette, le gabion et les parpaings banchés au milieu, le béton banché en haut.
@@ -290,8 +290,8 @@ URL : https://stp-terrassement.com/fondations-maison.html · mise à jour : 2026
 
 **Combien de temps pour couler des fondations ?** Trois à cinq jours pour une maison individuelle : implantation et fouilles, béton de propreté, ferraillage et coffrage, coulage. Il faut ensuite compter une semaine de séchage avant de monter les murs.
 
-### Terrassement piscine : prix, étapes et délais en PACA
-URL : https://stp-terrassement.com/terrassement-piscine.html · mise à jour : 2026-11-29
+### Terrassement piscine : prix et délais (Bouches-du-Rhône)
+URL : https://stp-terrassement.com/terrassement-piscine.html · mise à jour : 2026-12-05
 
 **Combien coûte le terrassement d'une piscine 8 × 4 ?** De 2 500 à 5 000 € pour l'excavation, sur un terrain accessible et en sol meuble. L'évacuation des terres s'ajoute, à 25 à 35 €/m³ vers une décharge à moins de 10 km.
 
@@ -755,7 +755,7 @@ URL : https://stp-terrassement.com/blog/enrobe-chaud-vs-froid.html · mise à jo
 
 **L'enrobé à chaud pollue-t-il plus que le froid ?** Le chaud consomme plus d'énergie à la fabrication, mais sa longévité compense largement sur le cycle de vie complet.
 
-### Enrobé beige, rouge ou noir : prix au m² en 2027
+### Enrobé coloré : rouge, pigmenté ou porphyre, prix au m² 2027
 URL : https://stp-terrassement.com/blog/enrobe-colore-prix.html · mise à jour : 2026-12-05
 
 **Quel est le prix d'un enrobé beige au m² ?** 45 à 75 €/m² fourni-posé en 2027, contre 30 à 55 €/m² pour un enrobé noir. L'écart vient du liant de synthèse clair, nettement plus cher que le bitume routier, et des granulats clairs.
@@ -985,7 +985,7 @@ URL : https://stp-terrassement.com/blog/location-dumper-prix.html · mise à jou
 ### Location Mini-Pelle : Prix, Conseils & Guide Pratique
 URL : https://stp-terrassement.com/blog/location-minipelle-guide.html · mise à jour : 2026-12-05
 
-**Combien coûte la location d'une mini-pelle en 2027 ?** De 150 à 300 €/jour selon la taille (1 à 3 t), hors transport (150-300 € A/R dans un rayon de 30 km) et hors carburant. Tarifs dégressifs à la semaine.
+**Combien coûte la location d'une mini-pelle en 2027 ?** De 200 à 300 €/jour pour une machine de 1,5 à 3 t (250 à 400 € de 3 à 5 t), hors transport (150-300 € A/R dans un rayon de 30 km) et hors carburant. Tarifs dégressifs à la semaine.
 
 **Faut-il un permis pour conduire une mini-pelle ?** Pour les engins < 6 tonnes, aucun permis obligatoire pour un particulier. Au-delà, CACES R482 catégorie B1 obligatoire.
 
@@ -1067,7 +1067,7 @@ URL : https://stp-terrassement.com/blog/mur-soutenement-guide.html · mise à jo
 
 **Qu'est-ce qu'une barbacane ?** Un tube qui traverse le mur en pied pour laisser sortir l'eau accumulée derrière, en général tous les 2 à 3 m ; sans barbacanes ni drain, la poussée de l'eau s'ajoute à celle des terres.
 
-### Mise aux normes assainissement 2027 : fosse septique, SPANC
+### Normes de l'assainissement individuel 2027 : arrêtés, SPANC
 URL : https://stp-terrassement.com/blog/normes-assainissement-2026.html · mise à jour : 2026-12-05
 
 **Qu'est-ce que le SPANC ?** Le SPANC (Service Public d'Assainissement Non Collectif) contrôle les installations d'assainissement individuel. Il vérifie la conception, la réalisation et le fonctionnement des dispositifs. Son contrôle est obligatoire et payant.
@@ -1131,13 +1131,13 @@ URL : https://stp-terrassement.com/blog/permis-demolir-guide.html · mise à jou
 ### Plage de piscine : refaire, revêtements et prix au m² 2027
 URL : https://stp-terrassement.com/blog/plage-piscine-prix-revetement.html · mise à jour : 2026-12-05
 
-**Quel est le prix pour refaire une plage de piscine ?** Comptez 185 à 315 €/m² tout compris en 2027 (dépose, support, dalle et revêtement), selon le revêtement et l'état du support, soit 8 850 à 16 200 € pour une plage de 40 m² refaite entièrement en béton désactivé avec ses 24 ml de margelles. Si le support est sain et que seul le revêtement est à changer, le budget tombe à 60 à 180 €/m² selon le matériau.
+**Quel est le prix pour refaire une plage de piscine ?** Comptez 185 à 330 €/m² tout compris en 2027 (dépose, support, dalle et revêtement), selon le revêtement et l'état du support, soit 8 850 à 16 800 € pour une plage de 40 m² refaite entièrement en béton désactivé avec ses 24 ml de margelles. Si le support est sain et que seul le revêtement est à changer, le budget tombe à 60 à 180 €/m² selon le matériau.
 
 **Quel revêtement choisir pour une plage de piscine en Provence ?** Le béton désactivé (80 à 130 €/m²) et la résine drainante (80 à 140 €/m²) ne glissent pas et chauffent moins qu'une pierre sombre ; la pierre naturelle claire (90 à 160 €/m²) offre le rendu provençal et se répare dalle par dalle. Évitez les pierres sombres et les carrelages lisses, brûlants et glissants mouillés.
 
 **Quelle pente pour une plage de piscine ?** 1,5 à 2 % vers l'extérieur du bassin, c'est-à-dire 1,5 à 2 cm par mètre. L'eau de pluie et les éclaboussures ne doivent jamais retourner vers le bassin ni stagner au pied des margelles. La pente se donne au fond de forme, pas en rattrapant l'épaisseur du revêtement.
 
-**Faut-il une dalle béton sous une plage de piscine ?** Oui pour un dallage collé, un béton désactivé ou une résine drainante : une dalle de 12 cm ferraillée (55 à 95 €/m²) sur grave compactée. Les dalles sur plots ou sur lit de gravier s'en passent, à condition d'un support parfaitement réglé et d'un remblai qui a fini de tasser.
+**Faut-il une dalle béton sous une plage de piscine ?** Oui pour un dallage collé, un béton désactivé ou une résine drainante : une dalle de 12 cm ferraillée (55 à 110 €/m²) sur grave compactée. Les dalles sur plots ou sur lit de gravier s'en passent, à condition d'un support parfaitement réglé et d'un remblai qui a fini de tasser.
 
 **Combien de temps après la construction du bassin peut-on faire la plage ?** Le remblai périphérique tasse pendant un à deux ans s'il a été rebouché en vrac. Soit on attend, soit on le purge et on le remplace par une grave compactée par couches de 20 cm, ce qui permet de poser la plage dans la foulée du bassin. La seconde solution coûte 25 à 50 €/m² de plage et supprime le risque.
 
@@ -1269,7 +1269,7 @@ URL : https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html · mis
 
 **Quelle différence entre terre végétale et déblais de terrassement ?** La terre végétale est la couche superficielle fertile, brune et riche en humus, réutilisable pour les espaces verts. Les déblais de terrassement correspondent aux matériaux plus profonds (argile, marne, cailloux, roche) extraits ensuite lors des fouilles. Ces deux types de matériaux doivent être séparés et stockés distinctement.
 
-**Le prix du décapage inclut-il l'évacuation de la terre ?** Non. Le décapage simple (2 à 6 €/m²) ne comprend que le retrait et la mise de côté de la terre. L'évacuation se facture en supplément au m³ (25 à 60 €/m³ selon la distance, chargement, camion et taxe de décharge compris), et il faut tenir compte du foisonnement (volume augmenté de 20 à 30 % après extraction).
+**Le prix du décapage inclut-il l'évacuation de la terre ?** Non. Le décapage simple (2 à 6 €/m²) ne comprend que le retrait et la mise de côté de la terre. L'évacuation se facture en supplément au m³ (25 à 45 €/m³ selon la distance, chargement, camion et taxe de décharge compris), et il faut tenir compte du foisonnement (volume augmenté de 20 à 30 % après extraction).
 
 **Quels engins sont utilisés pour le décapage de terre végétale ?** Pour les surfaces courantes, on utilise une pelle mécanique ou une mini-pelle équipée d'un godet de curage. Pour les grandes surfaces (plus de 2000 m²), une chargeuse ou un bulldozer décape rapidement de larges bandes. Le choix de l'engin dépend de la surface, de l'accessibilité et de la nature du sol.
 
@@ -1682,7 +1682,7 @@ URL : https://stp-terrassement.com/blog/revetement-allee-carrossable.html · mis
 
 **Peut-on rouler sur une allée en pavés autobloquants ?** Oui, à condition de choisir des pavés de 6 à 8 cm d'épaisseur posés sur lit de sable et fondation compactée. Les pavés de 4 cm sont réservés aux cheminements piétons.
 
-**Votre allée carrossable, chiffrée gratuitement** STP Terrassement prépare le terrain et pose votre allée carrossable à Aix-en-Provence, Marseille et dans toute la région PACA. Décaissement, fondation, revêtement : un seul interlocuteur.
+**Votre allée carrossable, chiffrée gratuitement** STP Terrassement prépare le terrain et pose votre allée carrossable à Aix-en-Provence, Marseille et dans les Bouches-du-Rhône. Décaissement, fondation, revêtement : un seul interlocuteur.
 
 ### Blindage de tranchée : obligatoire au-delà de 1,30 m, règles
 URL : https://stp-terrassement.com/blog/securite-tranchee-blindage-talus.html · mise à jour : 2026-12-05
@@ -1853,21 +1853,21 @@ URL : https://stp-terrassement.com/blog/viabilisation-terrain-constructible.html
 
 ## Pages de référence
 
-### Tarifs terrassement 2027 : grille de prix complète PACA
-URL : https://stp-terrassement.com/tarifs-terrassement-2026.html · mise à jour : 2026-11-29
+### Tarifs terrassement 2027 : grille de prix, Bouches-du-Rhône
+URL : https://stp-terrassement.com/tarifs-terrassement-2026.html · mise à jour : 2026-12-05
 
 **Les prix de cette grille sont-ils HT ou TTC ?** Toutes taxes comprises pour un particulier, sauf mention HT dans la ligne. La TVA est de 20 % sur le terrassement d'une construction neuve et de 10 % sur certains travaux d'amélioration d'un logement de plus de deux ans : le devis précise toujours le taux applicable.
 
 **Pourquoi un terrassier demande-t-il une visite avant de chiffrer ?** Parce que deux terrains de même surface peuvent coûter du simple au triple selon le sol, la pente et l'accès. La visite permet un sondage à la pelle, la mesure des accès et le repérage des réseaux existants, trois éléments que ni un plan ni une photo ne montrent.
 
-**Le prix au m³ inclut-il l'évacuation des terres ?** Non, sauf indication contraire. L'évacuation est un poste séparé (25 à 60 €/m³ chargement, transport et décharge compris, selon la distance) qui dépend du foisonnement et de la possibilité de réutiliser les déblais sur place en remblai.
+**Le prix au m³ inclut-il l'évacuation des terres ?** Non, sauf indication contraire. L'évacuation est un poste séparé (25 à 45 €/m³ chargement, transport et décharge compris, selon la distance) qui dépend du foisonnement et de la possibilité de réutiliser les déblais sur place en remblai.
 
 **Faut-il un acompte et quel délai pour un devis ?** STP Terrassement répond sous 24 h à toute demande de devis et se déplace gratuitement dans les Bouches-du-Rhône. Le devis détaille chaque poste, l'acompte et le planning sont fixés à la signature.
 
-**Ces tarifs sont-ils valables pour toute la région PACA ?** Ils reflètent le marché des Bouches-du-Rhône, en particulier le pays d'Aix et Marseille. Le Var et le Vaucluse présentent des sols et des coûts de décharge proches. Les écarts viennent surtout de la géologie locale et de la distance de transport.
+**Ces tarifs valent-ils hors des Bouches-du-Rhône ?** Ils reflètent le marché des Bouches-du-Rhône, en particulier le pays d'Aix et Marseille. Ailleurs, les écarts viennent surtout de la géologie locale, des coûts de décharge et de la distance de transport.
 
 ### Lexique du terrassement : 45 termes de chantier expliqués
-URL : https://stp-terrassement.com/lexique-terrassement.html · mise à jour : 2026-11-29
+URL : https://stp-terrassement.com/lexique-terrassement.html · mise à jour : 2026-12-05
 
 **Quelle est la différence entre déblai et remblai ?** Le déblai est la terre que l'on retire, le remblai est le matériau que l'on rapporte et compacte. Un bon terrassement cherche l'équilibre déblai-remblai sur la parcelle pour limiter les rotations de camions, ce qui fait baisser le devis.
 
@@ -1876,7 +1876,7 @@ URL : https://stp-terrassement.com/lexique-terrassement.html · mise à jour : 2
 **Pourquoi le devis mentionne-t-il un prix différent pour la roche ?** Parce que le calcaire compact exige un brise-roche hydraulique, dont le rendement est trois à cinq fois plus faible que celui d'un godet en terre meuble. Le terrassier prévoit donc une ligne séparée, souvent déclenchée seulement si la roche est rencontrée.
 
 ### Réalisations : chantiers de terrassement et VRD (13)
-URL : https://stp-terrassement.com/realisations.html · mise à jour : 2026-11-29
+URL : https://stp-terrassement.com/realisations.html · mise à jour : 2026-12-05
 
 ### Zones d'intervention : Aix, Marseille, Bouches-du-Rhône
 URL : https://stp-terrassement.com/zones-intervention.html · mise à jour : 2026-12-05
@@ -1903,7 +1903,7 @@ URL : https://stp-terrassement.com/contact.html · mise à jour : 2026-12-05
 
 **Le devis est-il vraiment gratuit et sans engagement ?** Oui, absolument ! L'établissement du devis est 100% gratuit et sans aucun engagement de votre part. Nous nous déplaçons également gratuitement pour la visite technique préalable. Vous êtes libre d'accepter ou de refuser notre proposition sans frais ni pression commerciale. Nous fournissons un devis détaillé ligne par ligne pour une transparence totale.
 
-**Intervenez-vous dans ma commune ?** Nous intervenons principalement sur Aix-en-Provence et ses environs ainsi que dans toutes les Bouches-du-Rhône (13) et la région PACA. Pour les projets importants, nous pouvons nous déplacer plus loin. Consultez notre page zones d'intervention pour la liste complète ou contactez-nous directement pour vérifier votre éligibilité.
+**Intervenez-vous dans ma commune ?** Nous intervenons principalement sur Aix-en-Provence et ses environs ainsi que dans toutes les Bouches-du-Rhône (13). Au-delà, écrivez-nous : nous vous dirons franchement si le déplacement est raisonnable. Consultez notre page zones d'intervention pour la liste complète ou contactez-nous directement pour vérifier votre éligibilité.
 
 **Quels documents dois-je préparer pour ma demande ?** Pour une première prise de contact, aucun document n'est nécessaire. Lors de la visite technique, il est utile d'avoir : le plan de masse de votre terrain, le permis de construire si applicable, les plans de l'architecte pour les fondations, et toute étude de sol existante. Mais ne vous inquiétez pas, nous pouvons vous conseiller même sans ces documents initialement.
 

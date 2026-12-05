@@ -54,14 +54,14 @@ Faits clés :
 
 ## Exemples de devis
 
-- [Devis type : allée en enrobé (25 m²) et cour en bicouche (40 m²), Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-allee-goudronnee.pdf): 3 212,50 € HT, 3 533,75 € TTC (TVA 10 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-goudronnage-allee.html
-- [Devis type : démolition d'un chalet préfabriqué hors sol, Gréasque (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-demolition-maison.pdf): 27 190,00 € HT, 32 628,00 € TTC (TVA 20 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/cout-demolition-maison.html
+- [Devis type : allée en enrobé (25 m²) et cour en bicouche (40 m²), Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-allee-goudronnee.pdf): 3 212,50 € HT, 3 533,75 € TTC (TVA 10 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-goudronnage-allee.html
+- [Devis type : démolition d'un chalet préfabriqué hors sol, Gréasque (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-demolition-maison.pdf): 27 190,00 € HT, 32 628,00 € TTC (TVA 20 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/cout-demolition-maison.html
 - [Devis type : enrobé à chaud sur environ 245 m² avec décaissement, Marseille (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-enrobe-allee.pdf): 22 334 € HT, 26 800,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-enrobe-m2.html
 - [Devis type : réfection de 3 places de parking en copropriété, Marseille (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-enrobe-cour.pdf): 8 035 € HT, 8 838,50 € TTC (TVA 10 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-enrobe-m2.html
 - [Devis type : raccordement eau potable sur 42 m, Peynier (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-eau.pdf): 3 419,00 € HT, 4 102,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html
-- [Devis type : raccordement au tout-à-l'égout sur 140 m, Allauch (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-tout-a-legout.pdf): 34 670,00 € HT, 38 137,00 € TTC (TVA 10 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html
+- [Devis type : raccordement au tout-à-l'égout sur 140 m, Allauch (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-tout-a-legout.pdf): 34 670,00 € HT, 38 137,00 € TTC (TVA 10 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html
 - [Devis type : terrassement d'une piscine coque 4,2 × 10 m, Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-terrassement-piscine.pdf): 6 574 € HT, 7 888,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/terrassement-piscine-guide.html
-- [Devis type : viabilisation d'une parcelle (accès et réseaux), Aix-en-Provence (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-viabilisation-terrain.pdf): 4 847,00 € HT, 5 816,40 € TTC (TVA 20 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html
+- [Devis type : viabilisation d'une parcelle (accès et réseaux), Aix-en-Provence (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-viabilisation-terrain.pdf): 4 847,00 € HT, 5 816,40 € TTC (TVA 20 %), chantier d'octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html
 
 ## Comprendre et vérifier un devis
 
@@ -100,7 +100,7 @@ Faits clés :
 
 ## Optional
 
-- [Mise aux normes assainissement 2027 : fosse septique, SPANC](https://stp-terrassement.com/blog/normes-assainissement-2026.html): Le SPANC (Service Public d'Assainissement Non Collectif) contrôle les installations d'assainissement individuel.
+- [Normes de l'assainissement individuel 2027 : arrêtés, SPANC](https://stp-terrassement.com/blog/normes-assainissement-2026.html): Le SPANC (Service Public d'Assainissement Non Collectif) contrôle les installations d'assainissement individuel.
 - [Blindage de tranchée : obligatoire au-delà de 1,30 m, règles](https://stp-terrassement.com/blog/securite-tranchee-blindage-talus.html): À partir de quelle profondeur le blindage d'une tranchée est-il obligatoire ? Au-delà de 1,30 m de profondeur, quand la largeur ne dépasse pas les deux tiers de la profondeur et que les parois sont verticales ou presque (article R. 4534-24 du Code du travail).
 - [Pente d'une canalisation d'évacuation : calcul, 1 à 3 cm/m](https://stp-terrassement.com/blog/pente-canalisation-evacuation-calcul.html): Quelle est la pente minimale d'une canalisation d'eaux usées ? 1 cm par mètre pour un collecteur enterré, selon le NF DTU 60.11.
 - [Permis de démolir 2027 : Cerfa 13405, démarches et délais](https://stp-terrassement.com/blog/permis-demolir-guide.html): Le permis de démolir est-il obligatoire ? Pas partout. Il est obligatoire dans les communes ayant instauré cette procédure, dans les secteurs sauvegardés, ZPPAUP, AVAP, et pour certains bâtiments protégés.
@@ -134,7 +134,7 @@ Faits clés :
 - [Enrobé à chaud : prix à la tonne et au m², pose et rendement](https://stp-terrassement.com/blog/enrobe-a-chaud-prix-tonne.html)
 - [Enrobé beige : prix au m² 2027, 45 à 75 € posé](https://stp-terrassement.com/blog/enrobe-beige-prix.html)
 - [Enrobé à froid ou à chaud : lequel choisir en 2027](https://stp-terrassement.com/blog/enrobe-chaud-vs-froid.html)
-- [Enrobé beige, rouge ou noir : prix au m² en 2027](https://stp-terrassement.com/blog/enrobe-colore-prix.html)
+- [Enrobé coloré : rouge, pigmenté ou porphyre, prix au m² 2027](https://stp-terrassement.com/blog/enrobe-colore-prix.html)
 - [Enrobé drainant : prix au m², pose et limites réelles](https://stp-terrassement.com/blog/enrobe-drainant-prix.html)
 - [Enrochement cyclopéen : définition, usages et prix 2027](https://stp-terrassement.com/blog/enrochement-cyclopeen.html)
 - [Enrochement paysager : prix 2027, 150 à 250 €/m² posé](https://stp-terrassement.com/blog/enrochement-paysager-guide.html)
