@@ -84,6 +84,18 @@
     });
     document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) set(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { set(false); fab.focus(); } });
+
+    // Le formulaire de devis en tete de page est deja a l'ecran : le bouton s'efface tant qu'il l'est.
+    // Sur un portable de 1024 a 1366 px, il recouvrait « Recevoir mon devis » (audit QA, decembre 2026).
+    var heroForm = document.querySelector('.hero-form');
+    if (heroForm && 'IntersectionObserver' in window) {
+      wrap.setAttribute('data-away', '');
+      new IntersectionObserver(function (entries) {
+        var visible = entries[0].isIntersecting;
+        if (visible) { set(false); wrap.setAttribute('data-away', ''); } else wrap.removeAttribute('data-away');
+      }).observe(heroForm);
+    }
+    wrap.setAttribute('data-ready', '');
   }
 
   /* ---------- 2. bouton « Devis » dans la barre mobile ---------- */
