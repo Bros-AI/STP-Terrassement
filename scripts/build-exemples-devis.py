@@ -98,7 +98,7 @@ def pdf_html(page, nom):
         return ''
     p = prefix(page) + DIR + '/exemple-devis-' + nom
     # several examples sit side by side (devis-gratuit.html): the subject tells the PDFs apart for screen readers
-    return f' · <a href="{p}.pdf" download>exemple en PDF<span class="visually-hidden"> : {NOMS[nom]}</span></a>'
+    return f' · <a href="{p}.pdf" download>exemple en PDF</a>'
 
 
 LONE_RE = re.compile(r'<!-- (exemple-devis(?:-pdf)?):([a-z0-9-]+) -->')
