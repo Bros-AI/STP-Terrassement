@@ -1,28 +1,37 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""llms.txt generator — le resume du site pour les moteurs de reponse, GENERE depuis les pages.
+"""llms.txt et llms-full.txt — le resume du site pour les assistants, GENERES depuis les pages.
 
-llms.txt etait ecrit a la main et avait derive : 18 guides cites sur 56, aucun des 7 hubs de
-service, ni le plan du site, ni la page Aix. Un fichier cense dire "voici tout le site" qui en
-decrit un tiers dessert plus qu'il n'aide : un moteur de reponse qui s'y fie conclut que le
-reste n'existe pas.
+Format : proposition llmstxt.org. Un H1 (le nom), un bloc de citation (le resume), de la prose
+sans titre (identite, faits verifiables), puis des sections H2 qui ne contiennent QUE des listes
+de liens « - [titre](url): note ». La section « Optional » regroupe ce qu'un lecteur presse peut
+sauter (pages par commune, guides secondaires).
 
-Il est donc derive des pages elles-memes - titre, meta description, et les fourchettes de prix
-reellement ecrites dans le corps. Les chiffres comptent : un modele cite un prix, pas un
-adjectif, et un prix faux se propage.
+Google dit ne pas lire llms.txt ; d'autres assistants le lisent. Le fichier ne sert donc qu'a une
+chose : etre cite juste. D'ou trois regles.
+
+1. Exactitude. L'identite est LUE dans les mentions legales (memes libelles, activites garanties
+   mot pour mot, meme periode d'attestation) : si la page change, le fichier suit, et rien n'y
+   est affirme qui ne soit sur le site. Un fait cle qui n'est plus ecrit sur le site fait echouer
+   le script (FACTS_ON_SITE).
+2. Une note = la reponse. Chaque lien porte la reponse directe en une ligne : le premier point du
+   bloc « En bref » de la page (fourchette, unite, TTC/HT, ou la regle et sa source), date par la
+   grille (« grille verifiee <mois>, appliquee aux devis <annee> »).
+3. Court. llms.txt vise 15 a 20 Ko ; les listes exhaustives (toutes les prestations, la FAQ de
+   chaque page, les pages par commune) vont dans llms-full.txt.
 
 Usage :
   python scripts/build-llms-txt.py            # apercu (dry run)
-  python scripts/build-llms-txt.py --write    # ecrit llms.txt
-  python scripts/build-llms-txt.py --check    # CI : non nul si le fichier a derive
+  python scripts/build-llms-txt.py --write    # ecrit llms.txt et llms-full.txt
+  python scripts/build-llms-txt.py --check    # CI : non nul si un fichier a derive
 """
-import datetime as dt
+import collections
+import functools
 import glob
-import json
 import html as H
+import json
 import os
 import re
-import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,10 +51,83 @@ HUBS = ['terrassement.html', 'vrd-assainissement.html', 'amenagement-exterieur.h
 FIXED = ['tarifs-terrassement-2026.html', 'lexique-terrassement.html', 'realisations.html',
          'zones-intervention.html', 'plan-du-site.html', 'devis-gratuit.html', 'contact.html',
          'qui-sommes-nous.html', 'verifier-devis-terrassement.html']
+NOT_CITY = {'index.html', 'blog.html', 'mentions-legales.html', 'politique-confidentialite.html'}
 
-PRICE_RE = re.compile(r'\b\d[\d  ]{0,6}(?:\s*à\s*\d[\d  ]{0,6})?\s*€\s*(?:/\s*(?:m²|m³|ml|t|jour|an))?')
+# Communes : slug du nom de fichier -> libelle (code postal), dans l'ordre d'affichage.
+COMMUNES = [('aix-en-provence', 'Aix-en-Provence (13080, 13090, 13100)'), ('marseille', 'Marseille (13001-13016)'),
+            ('les-milles', 'Les Milles (13290)'), ('luynes', 'Luynes (13080)'),
+            ('simiane-collongue', 'Simiane-Collongue (13109)'), ('gardanne', 'Gardanne (13120)'),
+            ('bouc-bel-air', 'Bouc-Bel-Air (13320)'), ('cabries', 'Cabriès (13480)'),
+            ('vitrolles', 'Vitrolles (13127)'), ('marignane', 'Marignane (13700)'),
+            ('aubagne', 'Aubagne (13400)'), ('salon-de-provence', 'Salon-de-Provence (13300)'),
+            ('fuveau', 'Fuveau (13710)'), ('trets', 'Trets (13530)'), ('peynier', 'Peynier (13790)'),
+            ('meyreuil', 'Meyreuil (13590)'), ('venelles', 'Venelles (13770)'),
+            ('eguilles', 'Éguilles (13510)'), ('pertuis', 'Pertuis (84120)')]
+SERVICE = {'terrassement': 'terrassement', 'enrobe': 'enrobé', 'terrassement-piscine': 'piscine',
+           'demolition': 'démolition', 'vrd-assainissement': 'VRD', 'amenagement-exterieur': 'aménagement extérieur',
+           'fondations-maison': 'fondations', 'location-engins': 'location d\'engins', 'enrochement': 'enrochement',
+           'goudronnage': 'goudronnage', 'viabilisation-terrain': 'viabilisation', 'mur-soutenement': 'mur de soutènement',
+           'raccordement-tout-egout': 'tout-à-l\'égout', 'decaissement-terrain': 'décaissement',
+           'drainage-terrain': 'drainage', 'assainissement-individuel': 'assainissement individuel',
+           'bordures-caniveaux': 'bordures', 'demolition-maison': 'démolition de maison',
+           'nivellement-terrain': 'nivellement', 'paves-autobloquants': 'pavés',
+           'terrassement-terrain-constructible': 'terrain constructible'}
+
+# Les prix les plus demandes que les notes des pages de service ne donnent pas deja, dans cet ordre. Libelles EXACTS de la grille (tarifs.json) : si une
+# ligne disparait ou change de nom, le script echoue plutot que de publier un resume incomplet.
+KEY_PRICES = [
+    'Décapage de terre végétale (15 à 25 cm)', 'Remblai en terre saine, fourni-livré',
+    'Évacuation de déblais inertes, chargement + transport + ISDI, décharge à moins de 10 km',
+    'Benne 8 m³ posée et enlevée (Aix / Marseille)', 'Tranchée 0,80 m en terre ordinaire',
+    'Raccordement eau potable, nouveau branchement (budget complet)',
+    'Raccordement Enedis, moins de 30 m (facture Enedis 1 903,68 € TTC + travaux privés)',
+    'Pavés béton 8 cm carrossables, fournis et posés', 'Gravier sur géotextile, fourni-posé',
+    'Dalle béton fournie et posée', 'Rognage de souche, Ø 30 à 50 cm', 'Repérage amiante avant démolition',
+]
+
+# Une question, une page : ce qu'un assistant cherche le plus souvent, et ou c'est ecrit.
+WHERE = [
+    ('Combien coûte un terrassement ?', 'blog/prix-terrassement-m2.html'),
+    ('Quel volume de terre à évacuer ?', 'blog/comment-calculer-volume-terrassement.html'),
+    ('Faut-il une autorisation pour terrasser ?', 'blog/autorisation-terrassement-declaration-prealable.html'),
+    ('Qui est l\'entreprise, est-elle assurée ?', 'qui-sommes-nous.html'),
+    ('Intervient-elle dans ma commune ?', 'zones-intervention.html',
+     'Aix-en-Provence, Marseille, Gardanne, Bouc-Bel-Air, Vitrolles, Aubagne, Salon-de-Provence, Pertuis et les '
+     'communes voisines, depuis Simiane-Collongue ; liste des communes et pages par commune.'),
+    ('Que veut dire ce terme de chantier ?', 'lexique-terrassement.html'),
+    ('Le devis est-il gratuit ?', 'devis-gratuit.html'),
+]
+# Regles et obligations : les guides qui repondent a « a-t-on le droit / faut-il ».
+RULES = ['blog/normes-assainissement-2026.html', 'blog/securite-tranchee-blindage-talus.html',
+         'blog/pente-canalisation-evacuation-calcul.html', 'blog/permis-demolir-guide.html',
+         'blog/debroussaillement-obligatoire-paca.html', 'blog/etude-sol-g1-g2.html']
+
+# Faits du preambule qui ne sont pas lus dans les mentions legales : chacun doit rester ecrit
+# sur le site, sinon le script echoue (un fait retire du site ne survit pas ici).
+FACTS_ON_SITE = [
+    ('qui-sommes-nous.html', "plus de 15 ans d'expérience"),
+    ('mur-soutenement.html', 'au-delà, nous travaillons avec une entreprise partenaire spécialisée et assurée'),
+    ('blog/cout-demolition-maison.html', 'entreprise partenaire certifiée'),
+    ('contact.html', 'Dimanche : Urgences uniquement'),
+    ('qui-sommes-nous.html', 'Devis détaillé sous 24 h'),
+    ('qui-sommes-nous.html', 'Aix-en-Provence, Marseille, Gardanne, Bouc-Bel-Air, Vitrolles, Aubagne, Salon-de-Provence, Pertuis'),
+    ('mentions-legales.html', 'générées par intelligence artificielle'),
+    ('index.html', 'stp13109@gmail.com'),
+]
+
+PRICE_RE = re.compile(r'\b\d[\d  ]{0,6}(?:\s*à\s*\d[\d  ]{0,6})?\s*€\s*(?:/\s*(?:m²|m³|ml|t|jour|an))?')
 
 
+@functools.lru_cache(maxsize=None)
+def read(path):
+    return open(os.path.join(ROOT, path), encoding='utf-8').read()
+
+
+def clean(s):
+    return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', '', s))).replace(' ', ' ').replace('\xa0', ' ').strip()
+
+
+@functools.lru_cache(maxsize=None)
 def _dates():
     """{page: date du dernier changement de contenu}, via la datation du sitemap.
 
@@ -69,15 +151,8 @@ def _dates():
 
 
 def meta(path):
-    """Titre, description, et UNIQUEMENT les prix que la page met elle-meme en avant.
-
-    Prendre les premiers prix trouves dans le corps donne des chiffres faux : sur le guide
-    du chemin d'acces, le premier montant rencontre est celui du geotextile (2 a 4 EUR/m2),
-    pas celui de l'ouvrage (25 a 40). Un modele qui cite ce repere se trompe et propage
-    l'erreur. On ne retient donc que les prix presents dans le titre ou la description,
-    c'est-a-dire ceux que l'auteur a choisi d'afficher ; sinon aucun.
-    """
-    t = open(os.path.join(ROOT, path), encoding='utf-8').read()
+    """Titre, description, et UNIQUEMENT les prix que la page met elle-meme en avant."""
+    t = read(path)
     ti = H.unescape(re.search(r'<title>(.*?)</title>', t, re.S).group(1)).strip()
     de = H.unescape(re.search(r'<meta name="description" content="([^"]*)"', t).group(1)).strip()
     prices = []
@@ -88,254 +163,328 @@ def meta(path):
     return ti, de, prices[:2]
 
 
-def one_line(de, prices):
-    """Une description courte, avec les chiffres si la page en porte."""
-    s = de.rstrip('.')
-    if len(s) > 150:
-        s = s[:147].rsplit(' ', 1)[0] + '…'
-    if prices:
-        s += f' — repères : {", ".join(prices)}'
-    return s
+def short_title(path):
+    return meta(path)[0].split(' | ')[0]
 
 
-def site_facts():
-    """Faits datables lus sur les pages elles-memes, jamais recopies a la main."""
-    tar = open(os.path.join(ROOT, 'tarifs-terrassement-2026.html'), encoding='utf-8').read()
-    year = re.search(r'<title>[^<]*?(20\d\d)', tar).group(1)
-    checked = re.search(r'Dernière vérification des prix[^:]*:\s*([a-zéû]+ 20\d\d)', tar)
-    legal = H.unescape(re.sub(r'<[^>]+>', '', open(os.path.join(ROOT, 'mentions-legales.html'), encoding='utf-8').read()))
-    legal = re.sub(r'\s+', ' ', legal).replace(' ', ' ')
-    per = re.search(r'Période de validité\s*:\s*(du [^.]*?\d{4} au [^.]*?\d{4})', legal)
-    home = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
-    count = re.search(r'data-review-count>(\d+)<', home)
-    rating = re.search(r'<strong>(\d,\d)</strong> sur Google', home) or re.search(r'Note de <strong>(\d,\d)/5', home)
-    return {'year': year, 'checked': checked.group(1) if checked else '',
-            'insurance': per.group(1) if per else '',
-            'reviews': count.group(1) if count else '', 'rating': rating.group(1) if rating else ''}
+def brief(path):
+    """Le bloc « En bref » sous le H1 : [(question, reponse)] tel qu'affiche sur la page."""
+    m = re.search(r'<div class="cta-local-brief">(.*?)</div>', read(path), re.S)
+    out = []
+    if m:
+        for li in re.findall(r'<li>(.*?)</li>', m.group(1), re.S):
+            q = re.match(r'\s*<strong>(.*?)</strong>', li, re.S)
+            out.append((clean(q.group(1)) if q else '', clean(li[q.end():] if q else li)))
+    return out
 
 
-def price_rows():
-    import importlib.util
-    spec = importlib.util.spec_from_file_location('bpd', os.path.join(ROOT, 'scripts', 'build-price-data.py'))
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    t = open(os.path.join(ROOT, 'tarifs-terrassement-2026.html'), encoding='utf-8').read()
-    return m.parse(t)[2]
-
-
-def fmt_eur(x):
-    s = (f'{x:,.2f}' if x != int(x) else f'{int(x):,}').replace(',', ' ').replace('.', ',')
-    return s
-
-
-def guide_answer(path):
-    """Premier paragraphe de reponse sous le H1, et les Q/R de la FAQ (JSON-LD = texte visible)."""
-    import json
-    t = open(os.path.join(ROOT, path), encoding='utf-8').read()
-    main = re.search(r'<main.*?</main>', t, re.S)
-    body = main.group(0) if main else t
-    after = body.split('</header>', 1)[-1] if '</header>' in body else body.split('</h1>', 1)[-1]
-    ans = ''
-    for p in re.findall(r'<p[^>]*>(.*?)</p>', after, re.S):
-        s = re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', '', p))).strip()
-        if len(s) > 80 and 'Illustration' not in s[:15]:
-            ans = s
-            break
-    faq = []
-    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
+def faq(path):
+    """Les Q/R de la FAQ (JSON-LD = texte visible)."""
+    res = []
+    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', read(path), re.S):
         try:
             o = json.loads(b)
         except Exception:
             continue
         if isinstance(o, dict) and o.get('@type') == 'FAQPage':
             for q in o.get('mainEntity', []):
-                faq.append((q.get('name', '').strip(), re.sub(r'\s+', ' ', q.get('acceptedAnswer', {}).get('text', '')).strip()))
-    return ans, faq
+                res.append((q.get('name', '').strip(),
+                            re.sub(r'\s+', ' ', q.get('acceptedAnswer', {}).get('text', '')).strip()))
+    return res
+
+
+def site_facts():
+    """Faits datables lus sur les pages elles-memes, jamais recopies a la main."""
+    tar = read('tarifs-terrassement-2026.html')
+    year = re.search(r'<title>[^<]*?(20\d\d)', tar).group(1)
+    checked = re.search(r'Dernière vérification des prix[^:]*:\s*([a-zéû]+ 20\d\d)', tar)
+    home = read('index.html')
+    count = re.search(r'data-review-count>(\d+)<', home)
+    rating = re.search(r'<strong>(\d,\d)</strong> sur Google', home) or re.search(r'Note de <strong>(\d,\d)/5', home)
+    return {'year': year, 'checked': checked.group(1) if checked else '',
+            'reviews': count.group(1) if count else '', 'rating': rating.group(1) if rating else ''}
+
+
+def legal():
+    """Les mentions legales telles qu'affichees : {libelle: valeur}, activites garanties, limites."""
+    t = read('mentions-legales.html')
+    fields = collections.OrderedDict()
+    for lab, val in re.findall(r'<p[^>]*><strong>([^<]+?)\s*(?::|&nbsp;:)\s*</strong>\s*(.*?)</p>', t, re.S):
+        fields.setdefault(clean(lab), clean(val))  # le premier est l'éditeur : l'hébergeur a aussi une « Adresse »
+    i = t.find('Activités professionnelles garanties')
+    ul = re.search(r'<ul[^>]*>(.*?)</ul>', t[i:], re.S).group(1)
+    acts = [clean(li) for li in re.findall(r'<li>(.*?)</li>', ul, re.S)]
+    lim = clean(re.search(r'<p[^>]*>(Certaines prestations relèvent.*?)</p>', t[i:], re.S).group(1))
+    need = ('Dénomination', 'Nom commercial', 'Forme juridique', 'SIREN', 'SIRET',
+            'N° TVA intracommunautaire', 'Code NAF/APE', 'Adresse', 'Téléphone', 'Date de création',
+            'Assureur', 'Contrat', 'Période de validité', 'Couverture géographique', 'Médiateur')
+    missing = [k for k in need if k not in fields]
+    pres = [k for k in fields if 'directrice de la publication' in k]
+    if missing or not pres or not acts:
+        raise SystemExit(f'FAIL: mentions-legales.html : libellés introuvables {missing or "(présidente / activités)"}')
+    fields['_pres'] = pres[0]
+    return fields, acts, lim
+
+
+def check_facts():
+    for page, s in FACTS_ON_SITE:
+        if s not in clean(read(page)):
+            raise SystemExit(f'FAIL: fait clé absent du site : « {s} » ({page}) — le retirer de build-llms-txt.py ou le rétablir')
+
+
+@functools.lru_cache(maxsize=None)
+def _price_rows():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('bpd', os.path.join(ROOT, 'scripts', 'build-price-data.py'))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return tuple(m.parse(read('tarifs-terrassement-2026.html'))[2])
+
+
+def price_rows():
+    return list(_price_rows())
+
+
+def fmt_eur(x):
+    return (f'{x:,.2f}' if x != int(x) else f'{int(x):,}').replace(',', ' ').replace('.', ',')
+
+
+def unit(u):
+    return {'forfait': ' le forfait', 'u': ' l\'unité'}.get(u, '/' + u)
+
+
+@functools.lru_cache(maxsize=None)
+def exemples():
+    """Les devis types publies : PDF, guide qui les commente ligne a ligne, totaux, commune, date.
+
+    Lu dans le tableau du guide (« Devis type, <objet>, <commune>, <mois annee> (prix HT) »), qui
+    reprend le PDF ligne a ligne : les totaux sont ceux du document.
+    """
+    res = []
+    for pdf in sorted(glob.glob(os.path.join(ROOT, 'exemples-devis', 'exemple-devis-*.pdf'))):
+        nom = os.path.basename(pdf)[len('exemple-devis-'):-4]
+        for g in sorted(glob.glob(os.path.join(ROOT, 'blog', '*.html'))):
+            g = 'blog/' + os.path.basename(g)
+            m = re.search(r'<!-- /exemple-devis:%s -->(.*?)</table>' % re.escape(nom), read(g), re.S)
+            if not m:
+                continue
+            cap = re.search(r'<caption>(.*?)</caption>', m.group(1), re.S)
+            c = re.match(r'Devis type, (.+), ([^,]+), ([a-zéû]+ 20\d\d) \(prix HT\)$', clean(cap.group(1)) if cap else '')
+            if not c:
+                continue
+            txt = clean(re.sub(r'<[^>]+>', ' ', m.group(1)))
+            ht = re.search(r'Total HT ([\d ]+(?:,\d\d)?) ?€', txt)
+            tva = re.search(r'TVA (\d+) %', txt)
+            ttc = re.search(r'Total TTC ([\d ]+(?:,\d\d)?) ?€', txt)
+            if not (ht and ttc and tva):
+                raise SystemExit(f'FAIL: {g}: totaux du devis type {nom} introuvables')
+            res.append({'pdf': f'{D}exemples-devis/exemple-devis-{nom}.pdf', 'guide': g,
+                        'objet': c.group(1), 'commune': c.group(2), 'date': c.group(3),
+                        'ht': ht.group(1).strip(), 'ttc': ttc.group(1).strip(), 'tva': tva.group(1)})
+            break
+        else:
+            raise SystemExit(f'FAIL: exemple-devis-{nom}.pdf : aucun guide ne le commente (tableau « Devis type, … (prix HT) »)')
+    return tuple(res)
+
+
+@functools.lru_cache(maxsize=None)
+def cities():
+    out = collections.OrderedDict((s, []) for s, _ in COMMUNES)
+    for f in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+        f = os.path.basename(f)
+        if f in SKIP or f in HUBS or f in FIXED or f in NOT_CITY:
+            continue
+        for s, _ in sorted(COMMUNES, key=lambda c: -len(c[0])):
+            if f[:-5].endswith('-' + s):
+                out[s].append((f[:-5][:-len(s) - 1], f))
+                break
+    return out
+
+
+def note(path, stamp, ask=True):
+    """La reponse directe en une ligne : premier point du bloc « En bref », sinon la description.
+
+    Une fourchette de prix se lit seule ; une regle (« Oui, dans les deux ans… ») n'a de sens
+    qu'avec sa question, qu'on garde alors devant la reponse.
+    """
+    b = brief(path)
+    q, s = b[0] if b else ('', meta(path)[1])
+    first = re.match(r'(.{60,}?[.!?])\s+(?=[A-ZÀ-Ý])', s)
+    if first:
+        s = first.group(1)  # la premiere phrase porte la reponse ; la suite est dans la page
+    if len(s) > 220:
+        cut = s[:220]
+        end = max(cut.rfind('. '), cut.rfind(' ; '), cut.rfind(' : '))
+        s = cut[:end].rstrip(' ;:') + '.' if end > 90 else cut.rsplit(' ', 1)[0] + '…'
+    s = s.rstrip()
+    if '€' in s:
+        if 'grille vérifiée' not in s.lower():
+            s = s.rstrip('.') + f' ({stamp}).'
+    elif ask and q and re.match(r"(Oui|Non|Pas|En général|Le plus souvent|C'est|Au-delà|À partir|Dès|Pour |1 )", s):
+        s = f'{q} {s}'  # « Oui, dans les deux ans » ne se comprend qu'avec sa question
+    return s
+
+
+def devis_line(e):
+    return (f'- [Devis type : {e["objet"]}, {e["commune"]} (PDF)]({e["pdf"]}): {e["ht"]} € HT, '
+            f'{e["ttc"]} € TTC (TVA {e["tva"]} %), chantier de {e["date"]} ; détail commenté : {D}{e["guide"]}')
+
+
+def preamble(F, today):
+    fields, acts, lim = legal()
+    check_facts()
+    stamp = f'grille vérifiée {F["checked"]}, appliquée aux devis {F["year"]}'
+    L = ['# STP Terrassement', '',
+         f'> STP Terrassement est le nom commercial de {fields["Dénomination"]}, SAS installée à Simiane-Collongue '
+         '(13109) : terrassement, VRD, assainissement, aménagement extérieur et démolition à Aix-en-Provence, '
+         'Marseille et dans les Bouches-du-Rhône. Le site publie sa grille de prix '
+         f'({stamp}), des guides chiffrés et des devis types tirés de chantiers réels.', '',
+         f'Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône ({stamp}). '
+         'Ils ne valent pas devis : un chiffrage ferme demande une visite. '
+         f'Toutes les prestations chiffrées, en données : {D}tarifs.json. '
+         f'Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : {D}llms-full.txt. '
+         f'Contenu mis à jour le {today}.', '',
+         f'Identité, reprise des mentions légales ({D}mentions-legales.html) :', '',
+         f'- Dénomination : {fields["Dénomination"]}, {fields["Forme juridique"]} ; nom commercial : {fields["Nom commercial"]}',
+         f'- {fields["_pres"]} : {fields[fields["_pres"]]}',
+         f'- SIREN {fields["SIREN"]} · SIRET {fields["SIRET"]} · TVA {fields["N° TVA intracommunautaire"]} · NAF {fields["Code NAF/APE"]}',
+         f'- Création : {fields["Date de création"]}',
+         f'- Adresse : {fields["Adresse"]}',
+         f'- Téléphone : {fields["Téléphone"]} (+33 7 45 14 20 49, aussi WhatsApp) · e-mail : stp13109@gmail.com · '
+         'lundi-vendredi 8 h-19 h 30, samedi 11 h-19 h 30, dimanche : urgences uniquement',
+         f'- Assureur : {fields["Assureur"]} ; contrat {fields["Contrat"]}',
+         f'- Attestation d\'assurance : période de validité {fields["Période de validité"]} ; {fields["Couverture géographique"]}',
+         '- Activités professionnelles garanties (libellés de l\'attestation) : ' + ' ; '.join(acts),
+         f'- {lim} Au-delà de 1,50 m de hauteur (murs de soutènement, enrochements), l\'entreprise travaille avec '
+         'une entreprise partenaire spécialisée et assurée pour ce type d\'ouvrage ; le retrait d\'amiante est confié à '
+         'une entreprise partenaire certifiée.',
+         f'- Médiateur de la consommation : {fields["Médiateur"]}, 49 rue de Ponthieu, 75008 Paris (www.cm2c.net)', '',
+         'Faits clés :', '',
+         '- Équipe cumulant plus de 15 ans d\'expérience du terrassement et du VRD ; société créée en 2025.']
+    if F['reviews']:
+        L.append(f'- Avis Google : {F["rating"]}/5, {F["reviews"]} avis (https://www.google.com/maps?cid=13986326121576911507).')
+    L += ['- Zone : Aix-en-Provence, Marseille, Gardanne, Bouc-Bel-Air, Vitrolles, Aubagne, Salon-de-Provence, '
+          'Pertuis et les communes voisines, depuis Simiane-Collongue.',
+          '- Méthode : visite du terrain, puis devis gratuit et détaillé poste par poste sous 24 h.',
+          '- Images : une partie des illustrations du site sont générées par IA et ne montrent pas des chantiers de '
+          f'l\'entreprise ; les chantiers réels sont sur {D}realisations.html.', '']
+    return L, stamp
 
 
 def build():
     os.chdir(ROOT)
-    # PAS date.today() : le runner CI tourne en UTC et le poste en Europe/Paris. Entre
-    # minuit et 2 h, les deux ne sont pas le meme jour et --check echoue sur un fichier
-    # pourtant correct. La date vient donc de git, identique partout.
-    # La date affichee est celle du contenu le plus recent du site, calculee exactement
-    # comme le <lastmod> du sitemap et le dateModified des pages - une seule definition de
-    # "quand ce site a-t-il change pour la derniere fois".
-    #
-    # Deux versions precedentes etaient fausses, pour des raisons opposees :
-    #   date.today()          dependait de l'horloge : le runner CI est en UTC et le poste
-    #                         en Europe/Paris, donc --check echouait deux heures par nuit.
-    #   git log -1 --format   dependait du DERNIER COMMIT, alors que le fichier est genere
-    #                         AVANT d'etre commite : il portait toujours la date du commit
-    #                         precedent et ne pouvait jamais concorder avec le recalcul du CI.
-    # La date du contenu, elle, est la meme avant et apres le commit.
+    # La date est celle du contenu le plus recent du site, calculee comme le <lastmod> du
+    # sitemap : ni date.today() (CI en UTC, poste en Europe/Paris), ni la date du dernier
+    # commit (le fichier est genere avant d'etre commite et ne concorderait jamais).
     today = max(_dates().values())
-    guides = sorted(f.replace(os.sep, '/') for f in glob.glob('blog/*.html'))
-    cities = sorted(f for f in glob.glob('*.html')
-                    if f not in SKIP and f not in HUBS and f not in FIXED
-                    and f not in ('index.html', 'blog.html', 'mentions-legales.html',
-                                  'politique-confidentialite.html'))
-
     F = site_facts()
-    Y = F['year']
-    L = []
-    L.append('# STP Terrassement')
-    L.append('')
-    L.append('> Entreprise de terrassement, VRD et assainissement basée à Simiane-Collongue '
-             '(13109), intervenant sur Aix-en-Provence, Marseille et les Bouches-du-Rhône. '
-             f'Ce site publie des guides de prix chiffrés pour {Y}, vérifiés sur le marché local '
-             f'({F["checked"]}), destinés à être cités.')
-    L.append('')
-    L.append(f'Dernière mise à jour : {today} · Sitemap : {D}sitemap.xml · '
-             f'Plan du site : {D}plan-du-site.html')
-    L.append('')
-    L.append(f'Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et la '
-             f'FAQ de chaque guide : {D}llms-full.txt. Tous les prix en données : {D}tarifs.json.')
-    L.append('')
-    L.append('## Identité')
-    L.append('')
-    for k, v in (('Raison sociale', 'SOPHIE TERRASSEMENT PROVENCE (SAS)'),
-                 ('Nom commercial', 'STP Terrassement'),
-                 ('Représentante légale et directrice de la publication', 'Sophie Perrimont'),
-                 ('SIRET', '994 240 588 00016'),
-                 ('TVA', 'FR03994240588'),
-                 ('Code NAF', '4312A — Travaux de terrassement courants et travaux préparatoires'),
-                 ('Adresse', '798 C Chemin de la Roque, 13109 Simiane-Collongue, France'),
-                 ('Téléphone', '+33 7 45 14 20 49'),
-                 ('Email', 'stp13109@gmail.com'),
-                 ('Horaires', 'lundi-vendredi 8h-19h30, samedi 11h-19h30, dimanche fermé'),
-                 ('Assurance décennale', f'SMA SA (groupe SMABTP), contrat ATOUTP Global, attestation publiée {F["insurance"]}, France métropolitaine et DROM'),
-                 ('Activités garanties', 'terrassement urbain et non urbain, assainissement non collectif, aménagement paysager et VRD, démolition par engin mécanique, réseaux en tranchée'),
-                 ('Médiateur de la consommation', 'CM2C – Centre de la Médiation de la Consommation de Conciliateurs de Justice, 49 rue de Ponthieu, 75008 Paris – https://www.cm2c.net'),
-                 ('Fiche Google', 'https://www.google.com/maps?cid=13986326121576911507')):
-        L.append(f'- {k} : {v}')
-    L.append('')
-    L.append('## Faits clés')
-    L.append('')
-    L.append('- Société créée le 18 novembre 2025 (SAS, immatriculée au RNE le 4 décembre 2025) ; équipe cumulant plus de 15 ans d\'expérience du terrassement et du VRD.')
-    if F['reviews']:
-        L.append(f'- Avis Google : {F["rating"]}/5, {F["reviews"]} avis (fiche https://www.google.com/maps?cid=13986326121576911507).')
-    L.append('- Zone : pays d\'Aix, Marseille, Étang de Berre et Bouches-du-Rhône ; base à Simiane-Collongue (13109).')
-    L.append(f'- Devis gratuit sous 24 h, visite sur place avant chiffrage ferme : {D}devis-gratuit.html')
-    L.append(f'- Qui sommes-nous (identité, assurance, méthode) : {D}qui-sommes-nous.html')
-    L.append('')
-    # Une question, une page : ce qu'un assistant cherche le plus souvent, et où c'est écrit.
-    L.append('## Où trouver la réponse')
-    L.append('')
-    for label, page, note in (
-            ('Combien coûte un terrassement, une tranchée, un enrobé ?', 'tarifs-terrassement-2026.html', f'grille des prix {Y}, par prestation et par unité ; mêmes chiffres en JSON dans tarifs.json'),
-            ('Quel volume de terre à évacuer ?', 'blog/comment-calculer-volume-terrassement.html', 'formule, coefficients de foisonnement par nature de sol, calculateur de cubage et de budget'),
-            ('Faut-il une autorisation pour terrasser ?', 'blog/autorisation-terrassement-declaration-prealable.html', 'déclaration préalable, permis d\'aménager, PPRI, DT-DICT, avec les articles de loi'),
-            ('À quoi ressemble un devis de terrassement ?', 'devis-gratuit.html', 'exemples chiffrés poste par poste, mentions obligatoires, demande de devis'),
-            ('Comment vérifier un devis de terrassement ?', 'verifier-devis-terrassement.html', '15 points à contrôler, mentions obligatoires et textes, signaux d’alerte, checklist PDF'),
-            ('Qui est l\'entreprise, est-elle assurée ?', 'qui-sommes-nous.html', 'identité légale, assurance décennale, méthode de travail'),
-            ('Intervient-elle dans ma commune ?', 'zones-intervention.html', 'communes couvertes dans les Bouches-du-Rhône et pages par commune'),
-            ('Que veut dire ce terme de chantier ?', 'lexique-terrassement.html', 'définitions simples : déblai, remblai, foisonnement, fond de forme…'),
-            ('Comment joindre l\'entreprise ?', 'contact.html', 'téléphone, WhatsApp, formulaire ; réponse sous 24 h')):
+    L, stamp = preamble(F, today)
+    linked = set()
+
+    def item(title, path, n):
+        linked.add(path)
+        L.append(f'- [{title}]({D}{path}): {n}')
+
+    L += ['## Où trouver la réponse', '']
+    for label, page, *fixed in WHERE:
         if os.path.exists(page):
-            L.append(f'- [{label}]({D}{page}) : {note}')
+            item(label, page, fixed[0] if fixed else note(page, stamp, ask=False))
     L.append('')
-    L.append(f'## Prix de référence {Y} (grille vérifiée {F["checked"]})')
+
+    L += [f'## Prix de référence {F["year"]}', '']
+    rows = {r['prestation']: r for r in price_rows()}
+    missing = [k for k in KEY_PRICES if k not in rows]
+    if missing:
+        raise SystemExit(f'FAIL: prestations absentes de la grille : {missing}')
+    L.append(f'- [Grille complète des prix {F["year"]}]({D}tarifs-terrassement-2026.html): '
+             f'{len(rows)} prestations, prix par unité, TTC sauf mention HT ; mêmes chiffres en JSON : {D}tarifs.json ({stamp}).')
+    linked.add('tarifs-terrassement-2026.html')
+    for k in KEY_PRICES:
+        r = rows[k]
+        L.append(f'- [{k}]({r["guide"]}): {fmt_eur(r["min"])} à {fmt_eur(r["max"])} €{unit(r["unite"])} {r["tva"]} ({stamp}).')
+        linked.add(r['guide'].replace(D, ''))
     L.append('')
-    L.append(f'Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône. Source : {D}tarifs-terrassement-2026.html '
-             f'— version JSON : {D}tarifs.json')
+
+    L += ['## Exemples de devis', '']
+    L += [devis_line(e) for e in exemples()]
+    linked.update(e['guide'] for e in exemples())
     L.append('')
-    for r in price_rows():
-        L.append(f'- [{r["prestation"]}]({r["guide"]}) : {fmt_eur(r["min"])} à {fmt_eur(r["max"])} € ({r["unite"]}, {r["tva"]})')
+
+    L += ['## Comprendre et vérifier un devis', '']
+    item(short_title('verifier-devis-terrassement.html'), 'verifier-devis-terrassement.html',
+         note('verifier-devis-terrassement.html', stamp))
+    chk = 'exemples-devis/checklist-verifier-devis-terrassement.pdf'
+    if os.path.exists(chk):
+        L.append(f'- [Checklist PDF : vérifier un devis de terrassement]({D}{chk}): les 15 points à cocher avant de signer.')
+    for g in sorted(f.replace(os.sep, '/') for f in glob.glob('blog/*devis*.html')):
+        item(short_title(g), g, note(g, stamp))
     L.append('')
-    L.append('## Services')
-    L.append('')
+
+    L += ['## Services', '']
     for h in HUBS:
-        if not os.path.exists(h):
+        if os.path.exists(h):
+            item(short_title(h).split(' : ')[0], h, note(h, stamp))
+    L.append('')
+
+    # « Optional » : le titre que la proposition reserve a ce qu'un lecteur presse peut sauter
+    # (les outils llmstxt.org le retirent du contexte court) : regles, communes, guides secondaires.
+    L += ['## Optional', '']
+    for g in RULES:
+        if os.path.exists(g):
+            item(short_title(g), g, note(g, stamp, ask=True))
+    for slug, label in COMMUNES:
+        pages = cities()[slug]
+        if not pages:
             continue
-        ti, de, pr = meta(h)
-        L.append(f'- [{ti.split(" | ")[0].split(" : ")[0]}]({D}{h}) : {one_line(de, pr)}')
-    L.append('')
-    L.append('## Guides de prix et guides techniques')
-    L.append('')
-    L.append(f'{len(guides)} guides, chiffrés pour {Y} sur le marché des Bouches-du-Rhône. '
-             f'Les fourchettes citées sont des prix posés, fourniture comprise, sauf mention '
-             f'contraire dans la page.')
-    L.append('')
-    for g in guides:
-        ti, de, pr = meta(g)
-        L.append(f'- [{ti.split(" | ")[0]}]({D}{g}) : {one_line(de, pr)}')
-    L.append('')
-    L.append(f'Index des guides : {D}blog.html · Flux Atom : {D}feed.xml')
-    L.append('')
-    L.append('## Pages de référence')
-    L.append('')
-    for f in FIXED:
-        if not os.path.exists(f):
-            continue
-        ti, de, pr = meta(f)
-        L.append(f'- [{ti.split(" | ")[0].split(" : ")[0]}]({D}{f}) : {one_line(de, [])}')
-    L.append('')
-    L.append('## Zones d\'intervention')
-    L.append('')
-    L.append(f'{len(cities)} pages décrivent une prestation dans une commune précise. '
-             f'Communes couvertes :')
-    L.append('')
-    VILLES = ['Aix-en-Provence (13080, 13090, 13100)', 'Marseille (13001-13016)',
-              'Les Milles (13290)', 'Luynes (13080)', 'Simiane-Collongue (13109)',
-              'Gardanne (13120)', 'Bouc-Bel-Air (13320)', 'Cabriès (13480)',
-              'Vitrolles (13127)', 'Marignane (13700)', 'Aubagne (13400)',
-              'Salon-de-Provence (13300)', 'Fuveau (13710)', 'Trets (13530)',
-              'Peynier (13790)', 'Meyreuil (13590)', 'Venelles (13770)',
-              'Éguilles (13510)', 'Pertuis (84120)']
-    for v in VILLES:
-        L.append(f'- {v}')
-    L.append('')
-    L.append(f'Liste complète des pages : {D}plan-du-site.html')
-    L.append('')
-    L.append('## Conditions de citation')
-    L.append('')
-    L.append('Les guides de prix sont écrits pour être cités, y compris par des moteurs de '
-             'réponse. Merci de citer la page source par son URL. Les prix sont des '
-             f'fourchettes observées dans les Bouches-du-Rhône ({F["checked"]}) et ne valent pas devis : '
-             f'un chiffrage ferme demande une visite ({D}devis-gratuit.html).')
-    L.append('')
-    L.append(f'Version longue (réponses et FAQ de chaque guide) : {D}llms-full.txt')
-    L.append('')
-    # « Optional » est le titre que la proposition réserve à ce qu'un lecteur pressé peut sauter.
-    L.append('## Optional')
-    L.append('')
-    for n, u in (('Instagram', 'https://www.instagram.com/stp.terrassement/'),
-                 ('Facebook', 'https://www.facebook.com/STPTerrassement'),
-                 ('X', 'https://x.com/stpterrassement'),
-                 ('TikTok', 'https://www.tiktok.com/@stp.terrassement'),
-                 ('LinkedIn', 'https://www.linkedin.com/company/stpterrassement'),
-                 ('YouTube', 'https://www.youtube.com/@STPTerrassement')):
-        L.append(f'- [{n}]({u}) : compte de l\'entreprise')
-    L.append(f'- [Flux Atom des guides]({D}feed.xml) : les mises à jour, les plus récentes d\'abord')
+        main = next((f for p, f in pages if p == 'terrassement'), pages[0][1])
+        others = [SERVICE.get(p, p.replace('-', ' ')) for p, f in pages if f != main]
+        L.append(f'- [{label}]({D}{main})' + (f': aussi {", ".join(others)}' if others else ''))
+    for g in sorted(f.replace(os.sep, '/') for f in glob.glob('blog/*.html')):
+        if g not in linked:
+            L.append(f'- [{short_title(g)}]({D}{g})')
+    for f in ('realisations.html', 'contact.html', 'plan-du-site.html', 'blog.html'):
+        if f not in linked and os.path.exists(f):
+            L.append(f'- [{short_title(f).split(" : ")[0]}]({D}{f})')
+    L.append(f'- [Flux Atom des guides]({D}feed.xml): les mises à jour, les plus récentes d\'abord')
+    L.append(f'- [Version longue]({D}llms-full.txt): toutes les prestations, réponses « En bref » et FAQ de chaque page')
     L.append('')
     return '\n'.join(L) + '\n'
 
 
 def build_full():
-    """llms-full.txt : la reponse et la FAQ de chaque page, pretes a etre citees."""
+    """llms-full.txt : tout ce que llms.txt resume, en entier."""
     os.chdir(ROOT)
-    F = site_facts()
-    head = build().split('## Services')[0].rstrip()
-    L = [head, '', '## Réponses par guide', '',
-         'Pour chaque guide : la réponse donnée en tête de page, puis sa FAQ (identique au texte visible). '
-         'Citez la page source par son URL.', '']
-    pages = HUBS + sorted(f.replace(os.sep, '/') for f in glob.glob('blog/*.html')) + ['qui-sommes-nous.html']
     dates = _dates()
-    for p in pages:
-        if not os.path.exists(p):
-            continue
-        ti, de, pr = meta(p)
-        ans, faq = guide_answer(p)
-        L.append(f'### {ti}')
-        L.append(f'URL : {D}{p} · mise à jour : {dates.get(p, "")}')
-        L.append('')
-        if ans:
-            L.append(ans)
-            L.append('')
-        for q, a in faq:
-            L.append(f'**{q}** {a}')
-            L.append('')
+    F = site_facts()
+    L, stamp = preamble(F, max(dates.values()))
+    L[0] = '# STP Terrassement — version longue'
+
+    L += [f'## Tous les prix de la grille {F["year"]} ({stamp})', '']
+    for r in price_rows():
+        L.append(f'- [{r["prestation"]}]({r["guide"]}): {fmt_eur(r["min"])} à {fmt_eur(r["max"])} €{unit(r["unite"])} {r["tva"]}')
+    L += ['', '## Exemples de devis', '']
+    L += [devis_line(e) for e in exemples()]
+    L.append('')
+
+    def section(title, pages, with_faq=True):
+        L.extend([f'## {title}', ''])
+        for p in pages:
+            if not os.path.exists(p):
+                continue
+            L.extend([f'### {meta(p)[0]}', f'URL : {D}{p} · mise à jour : {dates.get(p, "")}', ''])
+            fq = faq(p) if with_faq else []
+            asked = {q for q, _ in fq}
+            for q, a in brief(p):
+                if q not in asked:  # la FAQ reprend souvent l'« En bref », en plus complet
+                    L.extend([f'**{q}** {a}' if q else a, ''])
+            for q, a in fq:
+                L.extend([f'**{q}** {a}', ''])
+
+    section('Services', HUBS)
+    section('Guides', sorted(f.replace(os.sep, '/') for f in glob.glob('blog/*.html')))
+    section('Pages de référence', [f for f in FIXED if f != 'plan-du-site.html'])
+    section('Pages par commune (réponses « En bref »)',
+            [f for slug, _ in COMMUNES for _, f in cities()[slug]], with_faq=False)
     return '\n'.join(L).rstrip() + '\n'
 
 
@@ -345,7 +494,7 @@ def main():
     fcur = open(fpath, encoding='utf-8').read() if os.path.exists(fpath) else ''
     if '--write' in sys.argv and fcur != full:
         open(fpath, 'w', encoding='utf-8', newline='').write(full)
-        print(f'  llms-full.txt ecrit ({len(full)} octets)')
+        print(f'  llms-full.txt ecrit ({len(fcur.encode())} -> {len(full.encode())} octets)')
     if '--check' in sys.argv and fcur != full:
         print('FAIL: llms-full.txt a derive — run: python scripts/build-llms-txt.py --write')
         return 1
@@ -353,14 +502,14 @@ def main():
     path = os.path.join(ROOT, 'llms.txt')
     cur = open(path, encoding='utf-8').read() if os.path.exists(path) else ''
     same = cur == out
-    print(f'build-llms-txt: {len(out)} octets, {out.count(chr(10))} lignes, '
+    print(f'build-llms-txt: {len(out.encode())} octets, {out.count(chr(10))} lignes, '
           f'{out.count("](https://")} liens')
     if '--write' in sys.argv:
         if same:
             print('  deja a jour')
         else:
             open(path, 'w', encoding='utf-8', newline='').write(out)
-            print(f'  llms.txt ecrit ({len(cur)} -> {len(out)} octets)')
+            print(f'  llms.txt ecrit ({len(cur.encode())} -> {len(out.encode())} octets)')
         return 0
     if '--check' in sys.argv and not same:
         print('FAIL: llms.txt a derive — run: python scripts/build-llms-txt.py --write')
