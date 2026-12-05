@@ -475,8 +475,10 @@ def build_full():
             L.extend([f'### {meta(p)[0]}', f'URL : {D}{p} · mise à jour : {dates.get(p, "")}', ''])
             fq = faq(p) if with_faq else []
             asked = {q for q, _ in fq}
+            answered = {a for _, a in fq}
             for q, a in brief(p):
-                if q not in asked:  # la FAQ reprend souvent l'« En bref », en plus complet
+                # la FAQ reprend souvent l'« En bref », en plus complet, parfois sous une autre question
+                if q not in asked and not any(a and a in fa for fa in answered):
                     L.extend([f'**{q}** {a}' if q else a, ''])
             for q, a in fq:
                 L.extend([f'**{q}** {a}', ''])

@@ -43,8 +43,10 @@ def clean(fragment: str) -> str:
     """Visible text of an HTML fragment: tags stripped, entities unescaped,
     whitespace collapsed. Inline formatting tags are removed without injecting
     a space (so <strong> inside a word does not split it); block-level tags
-    become a space."""
-    text = INLINE_TAG_RE.sub('', fragment)
+    become a space. Text for screen readers only (class visually-hidden: the city
+    of a link, the subject of a « Lire l'exemple ») is not visible text."""
+    text = re.sub(r'<span class="visually-hidden">[^<]*</span>', '', fragment)
+    text = INLINE_TAG_RE.sub('', text)
     text = TAG_RE.sub(' ', text)
     text = htmllib.unescape(text)
     return re.sub(r'\s+', ' ', text).strip()

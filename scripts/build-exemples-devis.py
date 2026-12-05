@@ -89,7 +89,7 @@ def block_html(page, nom):
             f'<img src="{p}.webp" alt="Exemple de devis : {sujet}, devis type basé sur un chantier réel" '
             f'width="{w}" height="{h}" loading="lazy" decoding="async">'
             f'<figcaption>Devis type basé sur un chantier réel ({sujet}), noms et adresse retirés.</figcaption></figure>\n'
-            f'<p><a class="exemple-devis-pdf" href="{p}.pdf" download>Télécharger l\'exemple en PDF</a></p>\n')
+            f'<p><a class="exemple-devis-pdf" href="{p}.pdf" download>Télécharger l\'exemple en PDF ({sujet})</a></p>\n')
 
 
 def pdf_html(page, nom):
@@ -97,7 +97,8 @@ def pdf_html(page, nom):
     if not pdf:
         return ''
     p = prefix(page) + DIR + '/exemple-devis-' + nom
-    return f' · <a href="{p}.pdf" download>exemple en PDF</a>'
+    # several examples sit side by side (devis-gratuit.html): the subject tells the PDFs apart for screen readers
+    return f' · <a href="{p}.pdf" download>exemple en PDF<span class="visually-hidden"> : {NOMS[nom]}</span></a>'
 
 
 LONE_RE = re.compile(r'<!-- (exemple-devis(?:-pdf)?):([a-z0-9-]+) -->')
