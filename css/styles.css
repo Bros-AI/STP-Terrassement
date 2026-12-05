@@ -1707,6 +1707,22 @@ mark { background: rgba(255,180,0,0.15); padding: 2px 4px; border-radius: 3px; }
     height: 100%;
 }
 
+/* --- CARTES CLIQUABLES : le titre est le seul lien, étiré sur toute la carte ---
+   Le bouton jaune n'est plus qu'un repère visuel (span aria-hidden) : un seul arrêt de tabulation
+   par carte, une ancre descriptive (le titre) au lieu de « Lire l'article » répété. */
+.card-stretch { display: flex; flex-direction: column; flex: 1 1 auto; }
+.card-stretch .card-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.card-stretch a:not(.card-link) { position: relative; z-index: 2; }
+.card-stretch .card-cta { margin-top: auto !important; justify-content: center; padding-left: 14px; padding-right: 14px; font-size: 0.875rem; letter-spacing: 0; }
+.card-stretch > .blog-tag { align-self: flex-start; }
+.card-stretch > :nth-last-child(2) { margin-bottom: 20px; }
+.card:has(> .card-stretch), .blog-card:has(> .card-stretch) { display: flex; flex-direction: column; }
+.card-stretch:hover .card-cta { background: var(--primary-dark); box-shadow: var(--shadow-lg); }
+@supports selector(:has(*)) {
+    .card-stretch .card-link:focus-visible { outline-color: transparent; }  /* l'anneau passe sur la carte entière */
+    .card:has(.card-link:focus-visible), .blog-card:has(.card-link:focus-visible) { outline: 3px solid var(--dark); outline-offset: 3px; box-shadow: 0 0 0 6px var(--primary); }
+}
+
 /* LAZY LOADING PLACEHOLDER */
 img[loading="lazy"] {
     background: var(--gray);
