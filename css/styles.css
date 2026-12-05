@@ -2601,7 +2601,7 @@ main > nav[aria-label="Fil d'Ariane"] + .page-hero { display: flex; align-items:
 
 /* --- AUDIT QA 2026-12: touch targets --- */
 .mobile-toggle { min-width: 44px; min-height: 44px; padding: 6px 10px; margin: -6px -10px; }
-.article-meta a, .proof-google { display: inline-block; min-height: 24px; line-height: 24px; }
+.article-meta a, .blog-meta a, .proof-google { display: inline-block; min-height: 24px; line-height: 24px; }
 @media (pointer: coarse), (max-width: 768px) {
     .footer-col > a { min-height: 44px; display: flex; align-items: center; padding: 0; margin-bottom: 4px; }
 }
