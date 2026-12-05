@@ -1,303 +1,183 @@
 # STP Terrassement
 
-> Entreprise de terrassement, VRD et assainissement basée à Simiane-Collongue (13109), intervenant sur Aix-en-Provence, Marseille et les Bouches-du-Rhône. Ce site publie des guides de prix chiffrés pour 2027, vérifiés sur le marché local (novembre 2026), destinés à être cités.
+> STP Terrassement est le nom commercial de SOPHIE TERRASSEMENT PROVENCE (S.T.P), SAS installée à Simiane-Collongue (13109) : terrassement, VRD, assainissement, aménagement extérieur et démolition à Aix-en-Provence, Marseille et dans les Bouches-du-Rhône. Le site publie sa grille de prix (grille vérifiée novembre 2026, appliquée aux devis 2027), des guides chiffrés et des devis types tirés de chantiers réels.
 
-Dernière mise à jour : 2026-12-05 · Sitemap : https://stp-terrassement.com/sitemap.xml · Plan du site : https://stp-terrassement.com/plan-du-site.html
+Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-05.
 
-Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et la FAQ de chaque guide : https://stp-terrassement.com/llms-full.txt. Tous les prix en données : https://stp-terrassement.com/tarifs.json.
+Identité, reprise des mentions légales (https://stp-terrassement.com/mentions-legales.html) :
 
-## Identité
-
-- Raison sociale : SOPHIE TERRASSEMENT PROVENCE (SAS)
-- Nom commercial : STP Terrassement
-- Représentante légale et directrice de la publication : Sophie Perrimont
-- SIRET : 994 240 588 00016
-- TVA : FR03994240588
-- Code NAF : 4312A — Travaux de terrassement courants et travaux préparatoires
+- Dénomination : SOPHIE TERRASSEMENT PROVENCE (S.T.P), Société par actions simplifiée (SAS) ; nom commercial : STP Terrassement
+- Présidente (représentante légale) et directrice de la publication : Sophie PERRIMOND
+- SIREN 994 240 588 · SIRET 994 240 588 00016 · TVA FR03994240588 · NAF 4312A - Travaux de terrassement courants et travaux préparatoires
+- Création : 18 novembre 2025 (immatriculation au RNE le 4 décembre 2025)
 - Adresse : 798 C Chemin de la Roque, 13109 Simiane-Collongue, France
-- Téléphone : +33 7 45 14 20 49
-- Email : stp13109@gmail.com
-- Horaires : lundi-vendredi 8h-19h30, samedi 11h-19h30, dimanche fermé
-- Assurance décennale : SMA SA (groupe SMABTP), contrat ATOUTP Global, attestation publiée du 1er janvier 2026 au 31 décembre 2026, France métropolitaine et DROM
-- Activités garanties : terrassement urbain et non urbain, assainissement non collectif, aménagement paysager et VRD, démolition par engin mécanique, réseaux en tranchée
-- Médiateur de la consommation : CM2C – Centre de la Médiation de la Consommation de Conciliateurs de Justice, 49 rue de Ponthieu, 75008 Paris – https://www.cm2c.net
-- Fiche Google : https://www.google.com/maps?cid=13986326121576911507
+- Téléphone : 07 45 14 20 49 (+33 7 45 14 20 49, aussi WhatsApp) · e-mail : stp13109@gmail.com · lundi-vendredi 8 h-19 h 30, samedi 11 h-19 h 30, dimanche : urgences uniquement
+- Assureur : SMA SA (groupe SMABTP), société anonyme à directoire et conseil de surveillance au capital de 19 804 800 euros, RCS Paris 332 789 296 ; contrat ATOUTP Global — responsabilité décennale obligatoire et complémentaire, responsabilité civile professionnelle
+- Attestation d'assurance : période de validité du 1er janvier 2026 au 31 décembre 2026 ; France métropolitaine et départements et régions d'outre-mer
+- Activités professionnelles garanties (libellés de l'attestation) : Travaux de terrassement en milieu urbain et non urbain, y compris mise en œuvre de matériaux du site, couches de forme en matériaux rapportés et protection des sols contre l'érosion ; Assainissement non collectif et épuration des eaux usées des immeubles non raccordés au réseau public ; Création et entretien de jardins et espaces verts : drainage et collecte des eaux de ruissellement, bordures, dallages et pavages, circulations piétonnières ou carrossables stabilisées ou revêtues, maçonnerie décorative ; Démolition par engin mécanique (activité secondaire) ; Construction en tranchée de réseaux d'eau et d'assainissement (activité secondaire)
+- Certaines prestations relèvent de limites propres au contrat : terrasses maçonnées, plages et margelles jusqu'à 50 m², parois soutenant les terres et enrochement non lié jusqu'à 1,50 m de hauteur dans le cadre de l'aménagement paysager. La réalisation de piscines et les travaux d'étanchéité de toitures-terrasses ne sont pas couverts ; nous réalisons le terrassement et l'excavation, non la construction du bassin. Au-delà de 1,50 m de hauteur (murs de soutènement, enrochements), l'entreprise travaille avec une entreprise partenaire spécialisée et assurée pour ce type d'ouvrage ; le retrait d'amiante est confié à une entreprise partenaire certifiée.
+- Médiateur de la consommation : CM2C – Centre de la Médiation de la Consommation de Conciliateurs de Justice, 49 rue de Ponthieu, 75008 Paris (www.cm2c.net)
 
-## Faits clés
+Faits clés :
 
-- Société créée le 18 novembre 2025 (SAS, immatriculée au RNE le 4 décembre 2025) ; équipe cumulant plus de 15 ans d'expérience du terrassement et du VRD.
-- Avis Google : 5,0/5, 8 avis (fiche https://www.google.com/maps?cid=13986326121576911507).
-- Zone : pays d'Aix, Marseille, Étang de Berre et Bouches-du-Rhône ; base à Simiane-Collongue (13109).
-- Devis gratuit sous 24 h, visite sur place avant chiffrage ferme : https://stp-terrassement.com/devis-gratuit.html
-- Qui sommes-nous (identité, assurance, méthode) : https://stp-terrassement.com/qui-sommes-nous.html
+- Équipe cumulant plus de 15 ans d'expérience du terrassement et du VRD ; société créée en 2025.
+- Avis Google : 5,0/5, 8 avis (https://www.google.com/maps?cid=13986326121576911507).
+- Zone : Aix-en-Provence, Marseille, Gardanne, Bouc-Bel-Air, Vitrolles, Aubagne, Salon-de-Provence, Pertuis et les communes voisines, depuis Simiane-Collongue.
+- Méthode : visite du terrain, puis devis gratuit et détaillé poste par poste sous 24 h.
+- Images : une partie des illustrations du site sont générées par IA et ne montrent pas des chantiers de l'entreprise ; les chantiers réels sont sur https://stp-terrassement.com/realisations.html.
 
 ## Où trouver la réponse
 
-- [Combien coûte un terrassement, une tranchée, un enrobé ?](https://stp-terrassement.com/tarifs-terrassement-2026.html) : grille des prix 2027, par prestation et par unité ; mêmes chiffres en JSON dans tarifs.json
-- [Quel volume de terre à évacuer ?](https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html) : formule, coefficients de foisonnement par nature de sol, calculateur de cubage et de budget
-- [Faut-il une autorisation pour terrasser ?](https://stp-terrassement.com/blog/autorisation-terrassement-declaration-prealable.html) : déclaration préalable, permis d'aménager, PPRI, DT-DICT, avec les articles de loi
-- [À quoi ressemble un devis de terrassement ?](https://stp-terrassement.com/devis-gratuit.html) : exemples chiffrés poste par poste, mentions obligatoires, demande de devis
-- [Comment vérifier un devis de terrassement ?](https://stp-terrassement.com/verifier-devis-terrassement.html) : 15 points à contrôler, mentions obligatoires et textes, signaux d’alerte, checklist PDF
-- [Qui est l'entreprise, est-elle assurée ?](https://stp-terrassement.com/qui-sommes-nous.html) : identité légale, assurance décennale, méthode de travail
-- [Intervient-elle dans ma commune ?](https://stp-terrassement.com/zones-intervention.html) : communes couvertes dans les Bouches-du-Rhône et pages par commune
-- [Que veut dire ce terme de chantier ?](https://stp-terrassement.com/lexique-terrassement.html) : définitions simples : déblai, remblai, foisonnement, fond de forme…
-- [Comment joindre l'entreprise ?](https://stp-terrassement.com/contact.html) : téléphone, WhatsApp, formulaire ; réponse sous 24 h
+- [Combien coûte un terrassement ?](https://stp-terrassement.com/blog/prix-terrassement-m2.html): Un terrassement coûte 25 à 40 €/m³ sur un terrain plat en sol meuble, 35 à 55 €/m³ sur un terrain en pente et 50 à 90 €/m³ en sol rocheux, soit autant au m² pour une fouille d'environ 1 m de profondeur (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Quel volume de terre à évacuer ?](https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html): La formule de base est : volume = longueur × largeur × profondeur, le tout exprimé en mètres pour obtenir un résultat en mètres cubes (m³).
+- [Faut-il une autorisation pour terrasser ?](https://stp-terrassement.com/blog/autorisation-terrassement-declaration-prealable.html): Non, tant que le terrassement ne dépasse pas 2 m de hauteur ou de profondeur, ou qu'il porte sur moins de 100 m².
+- [Qui est l'entreprise, est-elle assurée ?](https://stp-terrassement.com/qui-sommes-nous.html): SAS de terrassement et VRD à Simiane-Collongue : une équipe de plus de 15 ans d'expérience, assurée en décennale chez SMA, notée 5/5 sur Google.
+- [Intervient-elle dans ma commune ?](https://stp-terrassement.com/zones-intervention.html): Aix-en-Provence, Marseille, Gardanne, Bouc-Bel-Air, Vitrolles, Aubagne, Salon-de-Provence, Pertuis et les communes voisines, depuis Simiane-Collongue ; liste des communes et pages par commune.
+- [Que veut dire ce terme de chantier ?](https://stp-terrassement.com/lexique-terrassement.html): Déblai, remblai, foisonnement, GNT, BRH, fond de forme : 45 termes de terrassement et de VRD définis simplement par STP Terrassement, avec les prix liés.
+- [Le devis est-il gratuit ?](https://stp-terrassement.com/devis-gratuit.html): Oui, chez STP Terrassement le devis et la visite technique sur votre terrain sont gratuits et sans engagement.
 
-## Prix de référence 2027 (grille vérifiée novembre 2026)
+## Prix de référence 2027
 
-Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône. Source : https://stp-terrassement.com/tarifs-terrassement-2026.html — version JSON : https://stp-terrassement.com/tarifs.json
+- [Grille complète des prix 2027](https://stp-terrassement.com/tarifs-terrassement-2026.html): 88 prestations, prix par unité, TTC sauf mention HT ; mêmes chiffres en JSON : https://stp-terrassement.com/tarifs.json (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Décapage de terre végétale (15 à 25 cm)](https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html): 3 à 6 €/m² TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Remblai en terre saine, fourni-livré](https://stp-terrassement.com/blog/prix-remblai-terrain.html): 15 à 35 €/m³ TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Évacuation de déblais inertes, chargement + transport + ISDI, décharge à moins de 10 km](https://stp-terrassement.com/blog/prix-evacuation-gravats.html): 25 à 35 €/m³ TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Benne 8 m³ posée et enlevée (Aix / Marseille)](https://stp-terrassement.com/blog/prix-evacuation-gravats.html): 250 à 400 € le forfait TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Tranchée 0,80 m en terre ordinaire](https://stp-terrassement.com/blog/prix-tranchee-ml.html): 25 à 35 €/ml TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Raccordement eau potable, nouveau branchement (budget complet)](https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html): 2 000 à 4 500 € le forfait TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Raccordement Enedis, moins de 30 m (facture Enedis 1 903,68 € TTC + travaux privés)](https://stp-terrassement.com/blog/prix-raccordement-enedis.html): 2 200 à 3 500 € le forfait TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Pavés béton 8 cm carrossables, fournis et posés](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html): 60 à 110 €/m² TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Gravier sur géotextile, fourni-posé](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html): 15 à 35 €/m² TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Dalle béton fournie et posée](https://stp-terrassement.com/blog/prix-dalle-beton-m2.html): 55 à 110 €/m² TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Rognage de souche, Ø 30 à 50 cm](https://stp-terrassement.com/blog/dessouchage-prix-souche.html): 150 à 300 € l'unité TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Repérage amiante avant démolition](https://stp-terrassement.com/blog/cout-demolition-maison.html): 400 à 1 000 € le forfait TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
 
-- [Terrassement terrain plat, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-m2.html) : 25 à 40 € (m³, TTC)
-- [Terrassement terrain en pente](https://stp-terrassement.com/blog/terrassement-terrain-en-pente.html) : 35 à 55 € (m³, TTC)
-- [Terrassement sol rocheux (BRH)](https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html) : 50 à 90 € (m³, TTC)
-- [Décaissement / mise à niveau](https://stp-terrassement.com/blog/prix-nivellement-terrain.html) : 15 à 30 € (m³, TTC)
-- [Nivellement simple (réglage de surface)](https://stp-terrassement.com/blog/prix-nivellement-terrain.html) : 3 à 8 € (m², TTC)
-- [Décapage de terre végétale (15 à 25 cm)](https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html) : 3 à 6 € (m², TTC)
-- [Remblai en terre saine, fourni-livré](https://stp-terrassement.com/blog/prix-remblai-terrain.html) : 15 à 35 € (m³, TTC)
-- [Tout-venant 0/80, fourni-livré](https://stp-terrassement.com/blog/prix-remblai-terrain.html) : 20 à 40 € (m³, TTC)
-- [Semelles filantes de fondation](https://stp-terrassement.com/blog/prix-fondations-maison.html) : 100 à 200 € (ml, TTC)
-- [Radier (dalle portée)](https://stp-terrassement.com/blog/prix-fondations-maison.html) : 120 à 200 € (m², TTC)
-- [Micropieux (par micropieu de 6 à 12 m, hors amenée de la foreuse)](https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html) : 1 000 à 2 000 € (u, TTC)
-- [Étude de sol G1 (étude préalable)](https://stp-terrassement.com/blog/etude-sol-g1-g2.html) : 800 à 1 500 € (forfait, TTC)
-- [Étude de sol G2 AVP (avant-projet)](https://stp-terrassement.com/blog/etude-sol-g1-g2.html) : 1 200 à 2 500 € (forfait, TTC)
-- [Étude de sol G2 AVP + PRO (mission complète)](https://stp-terrassement.com/blog/etude-sol-g1-g2.html) : 1 800 à 3 500 € (forfait, TTC)
-- [Terrassement piscine 6x3 m, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html) : 1 500 à 3 000 € (forfait, TTC)
-- [Terrassement piscine 8x4 m, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html) : 2 500 à 5 000 € (forfait, TTC)
-- [Terrassement piscine 10x5 m, sol meuble](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html) : 4 000 à 7 000 € (forfait, TTC)
-- [Excavation sous-sol, sol meuble](https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html) : 25 à 35 € (m³, TTC)
-- [Excavation sous-sol, calcaire compact](https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html) : 50 à 75 € (m³, TTC)
-- [Vide sanitaire (vs dalle sur terre-plein 50 – 90 €/m²)](https://stp-terrassement.com/blog/prix-vide-sanitaire.html) : 90 à 150 € (m², TTC)
-- [Évacuation de déblais inertes, chargement + transport + ISDI, décharge à moins de 10 km](https://stp-terrassement.com/blog/prix-evacuation-gravats.html) : 25 à 35 € (m³, TTC)
-- [Évacuation de déblais inertes, décharge à 10 – 25 km](https://stp-terrassement.com/blog/prix-evacuation-gravats.html) : 30 à 45 € (m³, TTC)
-- [Benne 8 m³ posée et enlevée (Aix / Marseille)](https://stp-terrassement.com/blog/prix-evacuation-gravats.html) : 250 à 400 € (forfait, TTC)
-- [Tranchée 0,80 m en terre ordinaire](https://stp-terrassement.com/blog/prix-tranchee-ml.html) : 25 à 35 € (ml, TTC)
-- [Tranchée 0,80 m en sol calcaire / rocheux (BRH)](https://stp-terrassement.com/blog/prix-tranchee-ml.html) : 40 à 70 € (ml, TTC)
-- [Tranchée commune multi-réseaux](https://stp-terrassement.com/blog/prix-tranchee-ml.html) : 45 à 80 € (ml, TTC)
-- [Raccordement au tout-à-l'égout, budget complet (partie privée + branchement public + PFAC)](https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html) : 6 000 à 16 000 € (forfait, TTC)
-- [Raccordement au tout-à-l'égout, partie privée seule](https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html) : 3 000 à 9 000 € (forfait, TTC)
-- [Poste de relevage individuel, posé](https://stp-terrassement.com/blog/poste-relevage-prix.html) : 3 500 à 7 000 € (forfait, TTC)
-- [Fosse toutes eaux + épandage (ANC, posé TTC)](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html) : 6 000 à 10 000 € (forfait, TTC)
-- [Filtre compact (ANC, posé TTC)](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html) : 8 000 à 12 000 € (forfait, TTC)
-- [Micro-station 5 EH (ANC, posée TTC)](https://stp-terrassement.com/blog/micro-station-epuration-guide.html) : 7 000 à 11 000 € (forfait, TTC)
-- [Filtre à sable vertical (ANC, posé TTC)](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html) : 6 000 à 12 000 € (forfait, TTC)
-- [Raccordement eau potable, nouveau branchement (budget complet)](https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html) : 2 000 à 4 500 € (forfait, TTC)
-- [Raccordement Enedis, moins de 30 m (facture Enedis 1 903,68 € TTC + travaux privés)](https://stp-terrassement.com/blog/prix-raccordement-enedis.html) : 2 200 à 3 500 € (forfait, TTC)
-- [Raccordement Enedis, 30 à 100 m, sans extension de réseau](https://stp-terrassement.com/blog/prix-raccordement-enedis.html) : 3 500 à 8 000 € (forfait, TTC)
-- [Raccordement Enedis avec extension de réseau](https://stp-terrassement.com/blog/prix-raccordement-enedis.html) : 7 000 à 16 000 € (forfait, TTC)
-- [Puits perdu busé Ø1 m, 2 à 3 m de profondeur](https://stp-terrassement.com/blog/prix-puits-perdu.html) : 1 500 à 3 000 € (forfait, TTC)
-- [Drain périphérique de maison neuve, en fouille ouverte](https://stp-terrassement.com/blog/drainage-terrain-guide.html) : 40 à 80 € (ml, TTC)
-- [Drain périphérique autour d'une maison existante](https://stp-terrassement.com/blog/drainage-terrain-guide.html) : 150 à 300 € (ml, TTC)
-- [Cuve de récupération d'eau de pluie 5 000 l, posée](https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html) : 4 500 à 7 000 € (forfait, TTC)
-- [Viabilisation complète (eau, électricité, assainissement collectif, télécom), hors PFAC](https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html) : 7 000 à 18 000 € (forfait, TTC)
-- [Enrobé à chaud noir, posé (hors préparation)](https://stp-terrassement.com/blog/prix-enrobe-m2.html) : 30 à 55 € (m², TTC)
-- [Enrobé coloré, posé](https://stp-terrassement.com/blog/prix-enrobe-m2.html) : 45 à 75 € (m², TTC)
-- [Enrobé drainant, posé](https://stp-terrassement.com/blog/enrobe-drainant-prix.html) : 50 à 75 € (m², TTC)
-- [Enrobé à froid (petites surfaces, réparations)](https://stp-terrassement.com/blog/enrobe-chaud-vs-froid.html) : 25 à 40 € (m², TTC)
-- [Rabotage + réfection en enrobé](https://stp-terrassement.com/blog/rabotage-enrobe-prix.html) : 45 à 80 € (m², TTC)
-- [Allée de garage 30 m² en enrobé (budget total TTC)](https://stp-terrassement.com/blog/prix-enrobe-m2.html) : 1 800 à 3 000 € (forfait, TTC)
-- [Goudronnage bicouche économique](https://stp-terrassement.com/blog/prix-goudronnage-allee.html) : 15 à 30 € (m², TTC)
-- [Allée goudronnée 100 m² (budget total)](https://stp-terrassement.com/blog/prix-goudronnage-allee.html) : 4 000 à 10 000 € (forfait, TTC)
-- [Pavés béton 6 cm, fournis et posés (hors terrassement)](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : 50 à 90 € (m², TTC)
-- [Pavés béton 8 cm carrossables, fournis et posés](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : 60 à 110 € (m², TTC)
-- [Béton désactivé, fourni et posé](https://stp-terrassement.com/blog/plage-piscine-prix-revetement.html) : 80 à 130 € (m², TTC)
-- [Bordures béton P1 / T2, posées](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : 25 à 50 € (ml, TTC)
-- [Caniveau à grille, fourni et posé](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : 120 à 200 € (ml, TTC)
-- [Gravier sur géotextile, fourni-posé](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : 15 à 35 € (m², TTC)
-- [Empierrement concassé compacté](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : 25 à 45 € (m², TTC)
-- [Couche de forme en grave 0/31,5 sur 20 cm, compactée](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : 18 à 25 € (m², TTC)
-- [Gravier stabilisé (dalle nid d'abeille)](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : 35 à 70 € (m², TTC)
-- [Dalle béton fournie et posée](https://stp-terrassement.com/blog/prix-dalle-beton-m2.html) : 55 à 110 € (m², TTC)
-- [Enrochement paysager](https://stp-terrassement.com/blog/enrochement-paysager-guide.html) : 80 à 150 € (ml, TTC)
-- [Enrochement de soutènement](https://stp-terrassement.com/blog/enrochement-paysager-guide.html) : 150 à 400 € (ml, TTC)
-- [Enrochement fourni et posé, au m² de parement](https://stp-terrassement.com/blog/enrochement-paysager-guide.html) : 150 à 250 € (m², TTC)
-- [Mur de soutènement (enrochement, gabions, béton banché)](https://stp-terrassement.com/blog/mur-soutenement-guide.html) : 150 à 450 € (m², TTC)
-- [Maison en parpaings de plain-pied](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 80 à 150 € (m², TTC)
-- [Maison en pierre](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 120 à 220 € (m², TTC)
-- [Maison 100 m² (budget total)](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 8 000 à 15 000 € (forfait, TTC)
-- [Dalle béton non armée 8 à 12 cm](https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html) : 25 à 40 € (m², TTC)
-- [Dalle béton armée 15 à 20 cm](https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html) : 50 à 80 € (m², TTC)
-- [Comblement partiel d'une piscine 8x4 m](https://stp-terrassement.com/blog/prix-comblement-piscine.html) : 4 500 à 6 500 € (forfait, TTC)
-- [Démolition complète d'une piscine 8x4 m + évacuation](https://stp-terrassement.com/blog/prix-comblement-piscine.html) : 8 500 à 12 000 € (forfait, TTC)
-- [Débroussaillement manuel (OLD), garrigue dense, évacuation ou broyage compris](https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html) : 0,80 à 2,50 € (m², TTC)
-- [Débroussaillement mécanique (broyeur forestier)](https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html) : 0,30 à 1 € (m², TTC)
-- [Rognage de souche, Ø 30 à 50 cm](https://stp-terrassement.com/blog/dessouchage-prix-souche.html) : 150 à 300 € (u, TTC)
-- [Arrachage de souche à la pelle (engin déjà sur place)](https://stp-terrassement.com/blog/dessouchage-prix-souche.html) : 100 à 300 € (u, TTC)
-- [Repérage amiante avant démolition](https://stp-terrassement.com/blog/cout-demolition-maison.html) : 400 à 1 000 € (forfait, TTC)
-- [Démolition d'un mur de clôture en parpaing, évacuation comprise](https://stp-terrassement.com/blog/prix-demolition-mur.html) : 25 à 50 € (m² de mur, TTC)
-- [Mini-pelle 1,5 à 3 t, location nue](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 200 à 300 € (jour, TTC)
-- [Mini-pelle 1,5 à 3 t, avec chauffeur](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 500 à 600 € (jour, TTC)
-- [Mini-pelle 3 à 5 t, location nue](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 250 à 400 € (jour, TTC)
-- [Mini-pelle 5 t, avec chauffeur](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 600 à 750 € (jour, TTC)
-- [Pelle 15 à 20 t, avec chauffeur (godet ou brise-roche)](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 900 à 1 300 € (jour, TTC)
-- [Tractopelle, location nue](https://stp-terrassement.com/blog/location-tractopelle-prix.html) : 250 à 450 € (jour, TTC)
-- [Tractopelle avec chauffeur](https://stp-terrassement.com/blog/location-tractopelle-prix.html) : 60 à 90 € (heure, TTC)
-- [Tractopelle équipé BRH, avec chauffeur](https://stp-terrassement.com/blog/location-tractopelle-prix.html) : 80 à 110 € (heure, TTC)
-- [Chargeuse compacte, location nue](https://stp-terrassement.com/blog/location-chargeuse-compacte.html) : 200 à 320 € (jour, TTC)
-- [Dumper 1 à 3 t, location nue](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 100 à 180 € (jour, TTC)
-- [Transport porte-engin aller-retour, engin jusqu'à 5 t (moins de 30 km)](https://stp-terrassement.com/blog/location-minipelle-guide.html) : 150 à 300 € (forfait, TTC)
+## Exemples de devis
+
+- [Devis type : allée en enrobé (25 m²) et cour en bicouche (40 m²), Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-allee-goudronnee.pdf): 3 212,50 € HT, 3 533,75 € TTC (TVA 10 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-goudronnage-allee.html
+- [Devis type : démolition d'un chalet préfabriqué hors sol, Gréasque (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-demolition-maison.pdf): 27 190,00 € HT, 32 628,00 € TTC (TVA 20 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/cout-demolition-maison.html
+- [Devis type : enrobé à chaud sur environ 245 m² avec décaissement, Marseille (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-enrobe-allee.pdf): 22 334 € HT, 26 800,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-enrobe-m2.html
+- [Devis type : réfection de 3 places de parking en copropriété, Marseille (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-enrobe-cour.pdf): 8 035 € HT, 8 838,50 € TTC (TVA 10 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-enrobe-m2.html
+- [Devis type : raccordement eau potable sur 42 m, Peynier (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-eau.pdf): 3 419,00 € HT, 4 102,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html
+- [Devis type : raccordement au tout-à-l'égout sur 140 m, Allauch (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-raccordement-tout-a-legout.pdf): 34 670,00 € HT, 38 137,00 € TTC (TVA 10 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html
+- [Devis type : terrassement d'une piscine coque 4,2 × 10 m, Cabriès (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-terrassement-piscine.pdf): 6 574 € HT, 7 888,80 € TTC (TVA 20 %), chantier de novembre 2026 ; détail commenté : https://stp-terrassement.com/blog/terrassement-piscine-guide.html
+- [Devis type : viabilisation d'une parcelle (accès et réseaux), Aix-en-Provence (PDF)](https://stp-terrassement.com/exemples-devis/exemple-devis-viabilisation-terrain.pdf): 4 847,00 € HT, 5 816,40 € TTC (TVA 20 %), chantier de octobre 2026 ; détail commenté : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html
+
+## Comprendre et vérifier un devis
+
+- [Vérifier un devis de terrassement : les 15 points à contrôler](https://stp-terrassement.com/verifier-devis-terrassement.html): Vérifiez que chaque poste porte une quantité, une unité et un prix unitaire, que l'évacuation des terres a sa ligne avec sa destination, que l'assurance décennale couvre bien le terrassement, et que la TVA, le délai, la…
+- [Checklist PDF : vérifier un devis de terrassement](https://stp-terrassement.com/exemples-devis/checklist-verifier-devis-terrassement.pdf): les 15 points à cocher avant de signer.
+- [Comprendre un devis de terrassement ligne par ligne](https://stp-terrassement.com/blog/comprendre-devis-terrassement.html): Que veut dire « m³ en place » sur un devis ? C'est le volume mesuré dans le sol avant de creuser, calculé sur le plan : longueur × largeur × profondeur.
+- [Devis de démolition : amiante, évacuation, permis, que vérifier](https://stp-terrassement.com/blog/devis-demolition-que-verifier.html): Faut-il un diagnostic amiante avant de démolir ? Oui pour un bâtiment dont le permis de construire a été délivré avant le 1er juillet 1997 : le propriétaire fait réaliser un repérage des matériaux contenant de l'amiante avant démolition, et le transmet à l'entreprise.
+- [Devis mur de soutènement : ce qu'il doit contenir](https://stp-terrassement.com/blog/devis-mur-soutenement-contenu.html): Le type de mur, la hauteur de terre retenue et la longueur, la fondation, le drainage (drain, barbacanes, matériau drainant, exutoire), le remblai derrière le mur, l'étude ou la note de calcul de référence, et…
+- [Devis raccordement tout-à-l'égout : 8 pièges à éviter](https://stp-terrassement.com/blog/devis-raccordement-tout-egout-pieges.html): En général non : la partie sous la voie publique est réalisée ou commandée par l'exploitant du réseau ou la collectivité, sur son propre devis, de 1 500 à 4 000 € selon la longueur et la chaussée (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Devis de terrassement 2027 : comment le lire et le comparer](https://stp-terrassement.com/blog/devis-terrassement-guide.html): Un devis de terrassement est-il payant ? En général non : visite et devis sont le plus souvent gratuits, comme chez STP Terrassement.
+- [Devis VRD : que doit-il contenir ? Exemple commenté](https://stp-terrassement.com/blog/devis-vrd-que-doit-il-contenir.html): Les tranchées et fourreaux de chaque réseau depuis la limite du terrain jusqu'à la maison, les regards, coffrets et boîtes de branchement côté privé, le remblaiement et la remise en état.
+- [Pourquoi 2 devis de terrassement varient du simple au double](https://stp-terrassement.com/blog/pourquoi-devis-terrassement-differents.html): Pourquoi un devis de terrassement est-il beaucoup moins cher que les autres ? Le plus souvent parce qu'il ne compte pas la même chose : terres laissées sur place au lieu d'être évacuées, sol supposé meuble sans prix pour le rocher, volume en place au lieu de foisonné, ou postes absents comme le…
+- [Devis enrobé : 7 points à vérifier avant de signer](https://stp-terrassement.com/blog/verifier-devis-enrobe.html): Quelle épaisseur d'enrobé doit figurer sur le devis ? Pour une allée de voitures légères, 5 à 6 cm d'enrobé à chaud compacté, sur une couche de forme en grave.
 
 ## Services
 
-- [Terrassement Bouches-du-Rhône](https://stp-terrassement.com/terrassement.html) : Entreprise de terrassement dans les Bouches-du-Rhône, du pays d'Aix à Marseille : fondations, décaissement, piscine, nivellement. Devis gratuit…
-- [VRD et assainissement (13)](https://stp-terrassement.com/vrd-assainissement.html) : Expert VRD et assainissement à Aix-en-Provence. Raccordement tout-à-l'égout, viabilisation terrain. Devis gratuit sous 24h
-- [Aménagement extérieur](https://stp-terrassement.com/amenagement-exterieur.html) : Aménagement extérieur à Aix-en-Provence. Enrobé, allées, cours, enrochement. Assurance décennale. Devis gratuit sous 24h
-- [Démolition Bouches-du-Rhône](https://stp-terrassement.com/demolition.html) : Expert démolition à Aix-en-Provence. Bâtiment, dalle béton, évacuation gravats. Tri sélectif 90%. Devis gratuit sous 24h
-- [Location engins TP avec chauffeur (13)](https://stp-terrassement.com/location-materiel.html) : Location de mini-pelles, pelles 15–20T, compacteurs et camions avec chauffeur CACES dans les Bouches-du-Rhône. Tarifs à la journée, devis 24 h
-- [Enrobé](https://stp-terrassement.com/enrobe.html) : Pose d'enrobé à chaud, à froid ou coloré pour allée, cour et parking : prix au m², épaisseurs, rabotage et réfection. Devis gratuit sous 24 h
-- [Enrochement](https://stp-terrassement.com/enrochement.html) : Enrochement de soutènement et paysager : choix des blocs, drainage, prix au m² et pose à la pelle mécanique en Provence. Devis gratuit sous 24 h
-- [Goudronnage](https://stp-terrassement.com/goudronnage.html) : Goudronnage d'allée, de cour et de chemin en Provence : bicouche, enrobé à chaud, prix au m² et préparation du support. Devis gratuit sous 24 h
-- [Mur de soutènement](https://stp-terrassement.com/mur-soutenement.html) : Mur de soutènement en béton banché, gabion, parpaings ou enrochement : prix au m², règles de hauteur, drainage et autorisations. Devis gratuit…
-- [Fouilles de fondations maison](https://stp-terrassement.com/fondations-maison.html) : Terrassement et fouilles de fondations en Provence : rigoles pour semelles, pleine masse pour radier, évacuation des terres. Étude de sol, prix.…
-- [Terrassement piscine](https://stp-terrassement.com/terrassement-piscine.html) : Terrassement de piscine en Provence : implantation, excavation, évacuation des terres et plateforme prête pour le pisciniste. Prix par dimension,…
-- [Viabilisation de terrain](https://stp-terrassement.com/viabilisation-terrain.html) : Viabilisation de terrain dans les Bouches-du-Rhône : eau, électricité, assainissement, télécom. Budget de 7 000 à 18 000 € hors PFAC, tranchée… — repères : 7 000 à 18 000 €
-- [Raccordement au tout-à-l'égout](https://stp-terrassement.com/raccordement-tout-egout.html) : Raccordement au tout-à-l'égout dans les Bouches-du-Rhône : partie privée de 3 000 à 9 000 €, branchement public, PFAC, délai de deux ans,… — repères : 3 000 à 9 000 €
-- [Drainage de terrain](https://stp-terrassement.com/drainage-terrain.html) : Drainage de terrain et de maison en Provence : drain périphérique de 40 à 80 €/ml en neuf, 150 à 300 €/ml sur l'existant, puits perdu, exutoire.… — repères : 40 à 80 €/ml, 150 à 300 €/ml
-- [Allée carrossable](https://stp-terrassement.com/allee-carrossable.html) : Création d'allée carrossable en Provence : enrobé 30 à 55 €/m², bicouche 15 à 30 €/m², pavés 60 à 110 €/m². Structure, pente, bordures. Devis 24 h — repères : 30 à 55 €/m², 15 à 30 €/m²
-- [Assainissement non collectif](https://stp-terrassement.com/assainissement-non-collectif.html) : Assainissement non collectif dans les Bouches-du-Rhône : fosse et épandage, filtre compact, micro-station, 6 000 à 12 000 € posés. Étude de sol,… — repères : 6 000 à 12 000 €
-- [Raccordement tout-à-l'égout en copropriété](https://stp-terrassement.com/raccordement-tout-egout-copropriete.html) : Raccordement d'une copropriété au tout-à-l'égout dans les Bouches-du-Rhône : collecteur, regards, relevage, réfection de voirie, vote en AG. Devis…
-- [VRD de lotissement](https://stp-terrassement.com/vrd-lotissement.html) : VRD de lotissement et de division parcellaire dans les Bouches-du-Rhône : terrassement, voirie, réseaux humides et secs, eaux pluviales, enrobé.…
-- [Génie civil borne de recharge IRVE](https://stp-terrassement.com/genie-civil-borne-recharge-irve.html) : Génie civil pour bornes de recharge (Bouches-du-Rhône) : tranchée 25 à 35 €/ml en terre, 40 à 70 €/ml dans le rocher, fourreaux, massifs. Pour… — repères : 25 à 35 €/ml, 40 à 70 €/ml
-
-## Guides de prix et guides techniques
-
-82 guides, chiffrés pour 2027 sur le marché des Bouches-du-Rhône. Les fourchettes citées sont des prix posés, fourniture comprise, sauf mention contraire dans la page.
-
-- [Aménagement d'allée carrossable pour voiture : prix 2027](https://stp-terrassement.com/blog/amenagement-allee-carrossable.html) : Aménager une allée carrossable pour voiture : structure selon le trafic, choix du revêtement, budget au m² et exemples chiffrés en Provence
-- [Terrassement : faut-il une autorisation ? Seuils 2 m, 100 m²](https://stp-terrassement.com/blog/autorisation-terrassement-declaration-prealable.html) : Terrassement sur votre terrain : déclaration préalable au-delà de 2 m et de 100 m², permis d'aménager dès 2 ha. Délais, DT-DICT, zone inondable,…
-- [Bateau de trottoir : prix 2027, autorisation et travaux](https://stp-terrassement.com/blog/bateau-trottoir-prix.html) : Créer un bateau de trottoir en 2027 : 1 000 à 3 500 € selon les travaux, permission de voirie (cerfa 14023*01), qui réalise le chantier, exemple… — repères : 1 000 à 3 500 €
-- [Chemin d'accès carrossable : prix, structure et pente](https://stp-terrassement.com/blog/chemin-acces-carrossable.html) : Prix au mètre linéaire d'un chemin d'accès carrossable, structure et portance selon le trafic, pente maximale, drainage et accès pompiers en PACA
-- [Prix viabilisation terrain 2027 : coût par réseau + devis VRD](https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html) : Viabilisation d'un terrain en 2027 : 7 000 à 18 000 € hors PFAC. Coût par réseau, ce que fait le terrassier et un exemple de devis VRD détaillé — repères : 7 000 à 18 000 €
-- [Comment Calculer le Volume de Terrassement](https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html) : Comment calculer le volume de terrassement (cubage) : formules, foisonnement, déblais/remblai, exemples chiffrés. Méthode d'expert à…
-- [Comment Choisir un Terrassier ? 10 Critères Essentiels](https://stp-terrassement.com/blog/comment-choisir-terrassier.html) : Comment choisir un terrassier en 2027 ? Les 10 critères essentiels : garanties, assurances, devis, équipement. Guide expert Aix-en-Provence
-- [Comprendre un devis de terrassement ligne par ligne](https://stp-terrassement.com/blog/comprendre-devis-terrassement.html) : Déblai en place, foisonné, PSE, plus-value, au constat, retenue de 5 % : le vocabulaire d'un devis de terrassement expliqué, avec un extrait de…
-- [Cour en enrobé : prix au m² 2027, pente et eaux pluviales](https://stp-terrassement.com/blog/cour-enrobe-prix.html) : Cour en enrobé en 2027 : 55 à 100 €/m² TTC préparation comprise, budgets pour 50, 100 et 200 m², pente, caniveau, structure, exemple chiffré — repères : 55 à 100 €/m²
-- [Prix Cour en Gravier & Empierrement au m² 2027](https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html) : Prix d'une cour en gravier et empierrement au m² en 2027 : concassé, stabilisé, géotextile, pose à Aix-en-Provence. Guide complet. Devis gratuit…
-- [Prix démolition maison 2027 : tarif m² + exemple de devis](https://stp-terrassement.com/blog/cout-demolition-maison.html) : Démolir une maison en 2027 : 80 à 150 €/m² en parpaings, 120 à 220 €/m² en pierre. Mur, intérieur, amiante, permis, et un exemple de devis détaillé — repères : 80 à 150 €/m², 120 à 220 €/m²
-- [Débroussaillement Obligatoire PACA 2027](https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html) : Débroussaillement obligatoire (OLD) en PACA et Bouches-du-Rhône : règles 2027, distances, amendes, prix au m². Guide complet. Devis gratuit sous 24h
-- [Dessouchage : prix 2027 d'une souche, rognage ou arrachage](https://stp-terrassement.com/blog/dessouchage-prix-souche.html) : Prix du dessouchage en 2027 : 80 à 800 € par souche selon le diamètre, rognage ou arrachage à la pelle, évacuation, rebouchage et exemple chiffré — repères : 80 à 800 €
-- [Devis de démolition : amiante, évacuation, permis, que vérifier](https://stp-terrassement.com/blog/devis-demolition-que-verifier.html) : Devis de démolition : amiante avant 1997, permis de démolir, tri et évacuation des déchets, réseaux, dalle et fondations, voisins. Ce qu'il faut…
-- [Devis mur de soutènement : ce qu'il doit contenir](https://stp-terrassement.com/blog/devis-mur-soutenement-contenu.html) : Devis de mur de soutènement : type d'ouvrage, hauteur, fondation, drainage et barbacanes, remblai, étude de sol, assurance couvrant la hauteur
-- [Devis raccordement tout-à-l'égout : 8 pièges à éviter](https://stp-terrassement.com/blog/devis-raccordement-tout-egout-pieges.html) : Devis de tout-à-l'égout : partie publique oubliée, PFAC, pente, rocher, fosse à neutraliser, eaux pluviales, remise en état, contrôle. Les 8…
-- [Devis de terrassement 2027 : comment le lire et le comparer](https://stp-terrassement.com/blog/devis-terrassement-guide.html) : Devis de terrassement en 2027 : mentions obligatoires, TVA, déblais au m³, évacuation, aléas et pièges, avec un exemple de devis commenté ligne…
-- [Devis VRD : que doit-il contenir ? Exemple commenté](https://stp-terrassement.com/blog/devis-vrd-que-doit-il-contenir.html) : Devis VRD : tranchées au ml, réseaux un par un, part de l'entreprise et des concessionnaires, PFAC, DT-DICT. Exemple commenté d'une viabilisation…
-- [Drainage Terrain : Guide Complet, Prix & Techniques 2027](https://stp-terrassement.com/blog/drainage-terrain-guide.html) : Guide drainage terrain : drain français, puisard, techniques, prix au ml et conseils d'experts. Aix-en-Provence et Bouches-du-Rhône
-- [Enrobé à chaud : prix à la tonne et au m², pose et rendement](https://stp-terrassement.com/blog/enrobe-a-chaud-prix-tonne.html) : Prix de l'enrobé à chaud à la tonne (75 à 110 € HT départ centrale) et au m² posé, m² couverts par tonne, achat par un particulier, exemple pour… — repères : 75 à 110 €
-- [Enrobé beige : prix au m² 2027, 45 à 75 € posé](https://stp-terrassement.com/blog/enrobe-beige-prix.html) : Enrobé beige en 2027 : 45 à 75 €/m² posé, liant de synthèse et granulats clairs, comparaison avec le béton désactivé et le stabilisé, entretien — repères : 45 à 75 €, 45 à 75 €/m²
-- [Enrobé à froid ou à chaud : lequel choisir en 2027](https://stp-terrassement.com/blog/enrobe-chaud-vs-froid.html) : Enrobé à froid ou à chaud : durée de vie, prix au m², pose et cas d'usage comparés dans un tableau. Quand le froid suffit, quand il ne tient pas
-- [Enrobé beige, rouge ou noir : prix au m² en 2027](https://stp-terrassement.com/blog/enrobe-colore-prix.html) : Prix de l'enrobé beige, rouge et noir au m² en 2027, différence entre enrobé pigmenté et porphyre, coût du rabotage et tarif pour un particulier
-- [Enrobé drainant : prix au m², pose et limites réelles](https://stp-terrassement.com/blog/enrobe-drainant-prix.html) : Prix de l'enrobé drainant au m² en 2027, fonctionnement de la structure réservoir, risque de colmatage, entretien et cas où il n'est pas justifié
-- [Enrochement paysager : prix 2027, 150 à 250 €/m² posé](https://stp-terrassement.com/blog/enrochement-paysager-guide.html) : Prix d'un enrochement paysager ou de soutènement en 2027 : 150 à 250 €/m² posé. Prix au mètre linéaire, choix de la pierre et un exemple de devis… — repères : 150 à 250 €/m²
-- [Enrochement : quelles pierres et comment le réaliser](https://stp-terrassement.com/blog/enrochement-pierres-mise-en-oeuvre.html) : Quelles pierres pour un enrochement, quel poids de blocs, quel drainage et quelles étapes de mise en œuvre pour un mur qui tient dans le temps
-- [Épaisseur enrobé : allée, parking et cour en 2027](https://stp-terrassement.com/blog/epaisseur-enrobe-allee.html) : Quelle épaisseur d'enrobé pour une allée de garage, un parking ou une cour ? Structure et nombre de centimètres selon le trafic réel, avec les…
-- [Étude de sol assainissement : prix 2027 et rôle du SPANC](https://stp-terrassement.com/blog/etude-filiere-assainissement-prix.html) : Étude de sol et de filière pour un assainissement individuel : 400 à 800 € en 2027, tests de perméabilité, choix de la filière, contrôles du SPANC — repères : 400 à 800 €
-- [Étude de Sol G1 G2 : Obligations, Prix & Déroulement](https://stp-terrassement.com/blog/etude-sol-g1-g2.html) : Tout savoir sur l'étude de sol G1 et G2 : obligations légales (loi ELAN), prix, déroulement et différences. Guide expert pour Aix-en-Provence et le 13
-- [Fondations sur sol argileux : étude G2, micropieux et prix](https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html) : Retrait-gonflement des argiles en Provence : étude de sol G2 obligatoire, semelles approfondies, radier, micropieux, reprise en sous-oeuvre et…
-- [Fosse Septique vs Tout-à-l'Égout : Comparatif Complet](https://stp-terrassement.com/blog/fosse-septique-vs-tout-egout.html) : Fosse septique ou tout-à-l'égout ? Comparatif complet : coûts, entretien, avantages et inconvénients. Guide expert assainissement Aix-en-Provence
-- [Gestion des Eaux Pluviales : Règles & Prix 2027](https://stp-terrassement.com/blog/gestion-eaux-pluviales-maison.html) : Gestion des eaux pluviales d'une maison en 2027 : réglementation, infiltration, récupération, prix des solutions à Aix-en-Provence. Guide expert.…
-- [Location de chargeuse compacte : prix 2027 et usages](https://stp-terrassement.com/blog/location-chargeuse-compacte.html) : Prix de location d'une chargeuse compacte type Bobcat en 2027 : tarif jour et semaine, avec ou sans chauffeur, transport et accessoires
-- [Location dumper : prix 2027, 100 à 180 €/jour](https://stp-terrassement.com/blog/location-dumper-prix.html) : Louer un dumper en 2027 : 100 à 180 €/jour pour 1 à 3 t, transport 150 à 300 €. Quel modèle selon le passage, nombre de rotations, avec ou sans… — repères : 100 à 180 €/jour, 150 à 300 €
-- [Location Mini-Pelle : Prix, Conseils & Guide Pratique](https://stp-terrassement.com/blog/location-minipelle-guide.html) : Guide complet location mini-pelle : prix à la journée et à la semaine, tailles, avec ou sans chauffeur, sécurité et conseils. Aix-en-Provence (13)
-- [Prix Location Tractopelle 2027](https://stp-terrassement.com/blog/location-tractopelle-prix.html) : Prix location tractopelle en 2027 : tarif journée/semaine, avec ou sans chauffeur, carburant, transport à Aix-en-Provence. Guide complet. Devis…
-- [Micro-Station d'Épuration : Fonctionnement, Prix & Normes](https://stp-terrassement.com/blog/micro-station-epuration-guide.html) : Tout sur la micro-station d'épuration : fonctionnement, types, prix d'installation, entretien et normes NF. Guide expert assainissement non collectif
-- [Mise aux normes assainissement : prix 2027 et délais](https://stp-terrassement.com/blog/mise-aux-normes-assainissement-prix.html) : Mettre aux normes un assainissement individuel en 2027 : 6 000 à 12 000 € selon la filière, étude 400 à 800 €, un an après une vente, quatre ans sinon — repères : 6 000 à 12 000 €, 400 à 800 €
-- [Mur de soutènement : prix au m² et au mètre linéaire 2027](https://stp-terrassement.com/blog/mur-soutenement-guide.html) : Prix d'un mur de soutènement en 2027 : 150 à 450 €/m² selon la technique. Prix au mètre linéaire, béton ou enrochement, et un exemple de devis… — repères : 150 à 450 €/m²
-- [Mise aux normes assainissement 2027 : fosse septique, SPANC](https://stp-terrassement.com/blog/normes-assainissement-2026.html) : Mise aux normes d'un assainissement non collectif en 2027 : délais après contrôle SPANC, filières agréées, prix et obligations à la vente
-- [Pente d'une canalisation d'évacuation : calcul, 1 à 3 cm/m](https://stp-terrassement.com/blog/pente-canalisation-evacuation-calcul.html) : Pente d'une canalisation d'eaux usées : 1 cm par mètre au minimum, 3 cm exigés pour un branchement autour de Salon-de-Provence. Formule, tableau…
-- [Permis de démolir 2027 : Cerfa 13405, démarches et délais](https://stp-terrassement.com/blog/permis-demolir-guide.html) : Permis de démolir 2027 : cas obligatoires, Cerfa 13405*11, documents, délais d'instruction, diagnostic amiante et coût dans les Bouches-du-Rhône
-- [Plage de piscine : refaire, revêtements et prix au m² 2027](https://stp-terrassement.com/blog/plage-piscine-prix-revetement.html) : Refaire une plage de piscine en 2027 : béton désactivé, pierre, résine drainante ou dalles sur plots, support, pente, drainage et exemple chiffré…
-- [Poste de relevage : prix 2027, installation et obligations](https://stp-terrassement.com/blog/poste-relevage-prix.html) : Poste de relevage des eaux usées en 2027 : 3 500 à 7 000 € posé, quand il devient obligatoire, choix de la pompe, travaux, entretien, exemple chiffré — repères : 3 500 à 7 000 €
-- [Pourquoi 2 devis de terrassement varient du simple au double](https://stp-terrassement.com/blog/pourquoi-devis-terrassement-differents.html) : Deux devis de terrassement du simple au double : m³ en place ou foisonnés, sol supposé, évacuation, engin, aléas, TVA. Les 8 causes et la mise à…
-- [Accès mini-pelle : largeur de passage, 0,70 à 1,70 m](https://stp-terrassement.com/blog/preparer-acces-chantier-mini-pelle.html) : Préparer l'accès d'une mini-pelle : 0,70 à 1 m de passage pour une micro-pelle, 1,50 à 1,70 m pour une 2,5 t. Sol, réseaux, camion, terre : la…
-- [Prix Assainissement Non Collectif (ANC) 2027](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html) : Prix d un assainissement non collectif (ANC) en 2027 : fosse toutes eaux, épandage, micro-station, étude SPANC à Aix-en-Provence. Guide complet.…
-- [Prix Comblement Piscine 2027](https://stp-terrassement.com/blog/prix-comblement-piscine.html) : Prix pour combler ou démolir une piscine en 2027 : comblement partiel/total, démolition, déclaration mairie à Aix-en-Provence. Devis gratuit sous 24h
-- [Prix Dalle Béton au m² en 2027](https://stp-terrassement.com/blog/prix-dalle-beton-m2.html) : Prix d'une dalle béton au m² en 2027 : terrasse, garage, extérieur. Tarifs fourniture + pose, épaisseur, ferraillage à Aix-en-Provence. Devis…
-- [Prix décaissement terrain 2027 : 15 à 30 €/m³, exemples](https://stp-terrassement.com/blog/prix-decaissement-terrain.html) : Décaisser un terrain en 2027 : 15 à 30 €/m³ en sol meuble, 50 à 90 €/m³ dans le rocher, évacuation 25 à 35 €/m³. Prix au m² par profondeur, trois… — repères : 15 à 30 €/m³, 50 à 90 €/m³
-- [Prix Décapage Terre Végétale au m² 2027](https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html) : Prix du décapage de terre végétale au m² en 2027 : épaisseur, stockage, réutilisation, évacuation à Aix-en-Provence. Guide d expert. Devis gratuit…
-- [Prix Démolition Dalle Béton au m²](https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html) : Découvrez le prix de démolition d'une dalle béton au m² en 2027. Tarifs selon épaisseur, méthodes et évacuation. Devis gratuit à Aix-en-Provence
-- [Démolir un mur : prix 2027 (clôture, porteur, soutènement)](https://stp-terrassement.com/blog/prix-demolition-mur.html) : Démolir un mur en 2027 : 25 à 50 €/m² pour une clôture en parpaing, gravats compris, 1 500 à 6 000 € pour ouvrir un mur porteur. Amiante, exemple… — repères : 25 à 50 €/m², 1 500 à 6 000 €
-- [Prix enrobé au m² 2027 : tarifs + 2 exemples de devis](https://stp-terrassement.com/blog/prix-enrobe-m2.html) : Prix de l'enrobé au m² 2027 : 30 à 55 € posé en noir, 45 à 75 € en couleur. Deux exemples de devis enrobé à Marseille, ligne par ligne. Devis… — repères : 30 à 55 €, 45 à 75 €
-- [Prix de l'enrochement à la tonne en 2027 : pierre et pose](https://stp-terrassement.com/blog/prix-enrochement-tonne.html) : Prix de l'enrochement à la tonne en 2027 : coût de la pierre en carrière, transport, calibre des blocs, pose et conversion entre tonne et m² de…
-- [Prix Évacuation Gravats & Déblais 2027](https://stp-terrassement.com/blog/prix-evacuation-gravats.html) : Prix évacuation gravats et déblais de chantier en 2027 : tarif au m³, location benne, taxe décharge à Aix-en-Provence. Guide complet. Devis…
-- [Prix fondations maison : 120 à 200 €/m² en 2027](https://stp-terrassement.com/blog/prix-fondations-maison.html) : Coût des fondations d'une maison en 2027 : 120 à 200 €/m², semelle filante, radier, pieux, et prix du terrassement des fouilles. Exemple pour 100 m² — repères : 120 à 200 €/m²
-- [Prix goudronnage allée et cour 2027 : tarif m² + devis](https://stp-terrassement.com/blog/prix-goudronnage-allee.html) : Goudronnage d'allée ou de cour : 15 à 55 €/m². Bitume, macadam, enrobé : les écarts de prix, et un exemple de devis détaillé. Devis gratuit 13 — repères : 15 à 55 €/m²
-- [Prix Nivellement de Terrain au m² 2027](https://stp-terrassement.com/blog/prix-nivellement-terrain.html) : Prix du nivellement de terrain au m² en 2027 : aplanir, décaisser, mettre à niveau un jardin à Aix-en-Provence. Tarifs et méthode d'expert. Devis…
-- [Prix pose pavés autobloquants 2027 : tarif m² fourni-posé](https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html) : Pose de pavés autobloquants en 2027 : 50 à 90 €/m² fourni-posé en 6 cm, 60 à 110 € en 8 cm carrossable. Terrassement, bordures et budget pour 50… — repères : 50 à 90 €/m², 60 à 110 €
-- [Prix Puits Perdu (Puisard) 2027](https://stp-terrassement.com/blog/prix-puits-perdu.html) : Prix d'un puits perdu (puisard) en 2027 : dimensions, installation, réglementation des eaux pluviales à Aix-en-Provence. Guide complet. Devis…
-- [Prix raccordement eau potable 2027 : tarif + exemple de devis](https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html) : Raccordement à l'eau potable en 2027 : 2 000 à 4 500 € TTC pour un branchement neuf. Part du service des eaux, tranchée privée, exemple de devis… — repères : 2 000 à 4 500 €
-- [Prix Raccordement Électrique ENEDIS 2027](https://stp-terrassement.com/blog/prix-raccordement-enedis.html) : Prix du raccordement électrique ENEDIS en 2027 : maison neuve, tranchée, distance, devis Enedis à Aix-en-Provence. Guide complet. Devis…
-- [Prix Remblai Terrain au m³ 2027](https://stp-terrassement.com/blog/prix-remblai-terrain.html) : Prix du remblai de terrain au m³ en 2027 : remblaiement, apport de terre, tout-venant, compactage à Aix-en-Provence. Guide d'expert. Devis gratuit…
-- [Prix terrassement 2027 : tarif au m², m³ et tarif terrassier](https://stp-terrassement.com/blog/prix-terrassement-m2.html) : Prix du terrassement en 2027 : 25 à 40 €/m³ en sol meuble, 50 à 90 €/m³ au brise-roche. Tarif d'un terrassier à la journée, décaissement et exemples — repères : 25 à 40 €/m³, 50 à 90 €/m³
-- [Prix terrassement piscine 8x4 : 2 500 à 5 000 € (2027)](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html) : Prix du terrassement de piscine par dimension : 6x3, 8x4, 10x5 et couloir de nage. Volume excavé, surcoût en sol rocheux et budget total, chiffrés… — repères : 2 500 à 5 000 €
-- [Prix terrassement rocheux 2027 : BRH, calcaire, 50 à 90 €/m³](https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html) : Prix du terrassement en sol rocheux en 2027 : brise-roche hydraulique (BRH), calcaire de Provence, surcoût réel face au sol meuble. Exemples… — repères : 50 à 90 €/m³
-- [Prix Tranchée au Mètre Linéaire 2027](https://stp-terrassement.com/blog/prix-tranchee-ml.html) : Prix d'une tranchée au mètre linéaire en 2027 : réseaux eau, électricité, assainissement. Tarifs au ml selon profondeur et sol à Aix-en-Provence.…
-- [Vide Sanitaire ou Dalle : Prix & Comparatif 2027](https://stp-terrassement.com/blog/prix-vide-sanitaire.html) : Vide sanitaire ou dalle sur terre-plein ? Comparatif 2027 : prix au m², avantages, terrains argileux. Conseils d'expert à Aix-en-Provence. Devis…
-- [Rabotage enrobé : prix au m², fraisage et reprise](https://stp-terrassement.com/blog/rabotage-enrobe-prix.html) : Prix du rabotage d'enrobé au m² en 2027, différence entre rabotage et recharge, devenir des fraisats, minimum de déplacement et cas où il est inutile
-- [Raccordement tout-à-l'égout : prix 2027 + exemple de devis](https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html) : Raccordement au tout-à-l'égout en 2027 : 6 000 à 16 000 € avec branchement public et PFAC. Un exemple de devis détaillé, et ce qui fait monter le prix — repères : 6 000 à 16 000 €
-- [Prix Cuve Récupération Eau de Pluie 2027](https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html) : Prix d une cuve de récupération d eau de pluie enterrée en 2027 : volume, pose, terrassement, usages à Aix-en-Provence. Guide complet. Devis…
-- [Revêtement allée carrossable : comparatif et prix 2027](https://stp-terrassement.com/blog/revetement-allee-carrossable.html) : Enrobé, gravier stabilisé, béton ou pavés : quel revêtement pour une allée carrossable ? Comparatif des prix au m², des épaisseurs et de la durée…
-- [Blindage de tranchée : obligatoire au-delà de 1,30 m, règles](https://stp-terrassement.com/blog/securite-tranchee-blindage-talus.html) : Tranchée de plus de 1,30 m, étroite, à parois verticales : blindage obligatoire. Berme de 40 cm, talus, eau, réseaux : les règles du Code du…
-- [Terrassement extension maison : étapes, fondations et prix 2027](https://stp-terrassement.com/blog/terrassement-extension-maison.html) : Extension de 20 à 40 m², véranda ou garage accolé : accès, fouilles le long du mur existant, étude G2, dalle ou vide sanitaire, permis et prix…
-- [Terrassement Garage : Étapes, Prix & Conseils 2027](https://stp-terrassement.com/blog/terrassement-garage-guide.html) : Guide complet du terrassement pour garage en 2027. Excavation, drainage, prix garage accolé vs indépendant. Conseils experts à Aix-en-Provence et PACA
-- [Terrassement Maison Individuelle : Étapes & Prix 2027](https://stp-terrassement.com/blog/terrassement-maison-individuelle-guide.html) : Guide complet du terrassement pour maison individuelle en 2027. Étapes détaillées, prix par phase, conseils d'experts à Aix-en-Provence et en PACA
-- [Terrassement piscine : étapes, engins et prix 2027](https://stp-terrassement.com/blog/terrassement-piscine-guide.html) : Terrassement d'une piscine en 2027 : 2 500 à 5 000 € pour un 8 × 4 m en sol meuble. Étapes, engins, terres à évacuer et un exemple de devis détaillé — repères : 2 500 à 5 000 €
-- [Terrassement Sous-Sol : Prix & Guide 2027](https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html) : Terrassement d un sous-sol en 2027 : prix au m³, excavation, soutènement, drainage, sol rocheux PACA à Aix-en-Provence. Guide d expert. Devis…
-- [Terrassement Terrain en Pente : Techniques & Solutions](https://stp-terrassement.com/blog/terrassement-terrain-en-pente.html) : Terrassement de terrain en pente : techniques (plateformes, escaliers, enrochement), coûts et solutions adaptées. Expert terrassement Aix-en-Provence
-- [Devis enrobé : 7 points à vérifier avant de signer](https://stp-terrassement.com/blog/verifier-devis-enrobe.html) : Devis d'enrobé : surface, type d'enrobé, épaisseur en cm ou en kg/m², couche de forme, pente et eaux de pluie, bordures, pose. 7 points avant de…
-- [Viabiliser un terrain constructible : étapes et démarches 2027](https://stp-terrassement.com/blog/viabilisation-terrain-constructible.html) : Viabiliser un terrain constructible : certificat d'urbanisme, demandes aux concessionnaires, tranchées et mise en service. Qui fait quoi, étape…
-
-Index des guides : https://stp-terrassement.com/blog.html · Flux Atom : https://stp-terrassement.com/feed.xml
-
-## Pages de référence
-
-- [Tarifs terrassement 2027](https://stp-terrassement.com/tarifs-terrassement-2026.html) : Grille des prix 2027 du terrassement en PACA : m³, fondations, piscine, tranchées VRD au ml, enrobé au m², démolition, location. Barèmes réels,…
-- [Lexique du terrassement](https://stp-terrassement.com/lexique-terrassement.html) : Déblai, remblai, foisonnement, GNT, BRH, fond de forme : 45 termes de terrassement et de VRD définis simplement par STP Terrassement, avec les…
-- [Réalisations](https://stp-terrassement.com/realisations.html) : Découvrez nos réalisations terrassement, VRD et aménagement à Aix-en-Provence en photos. Une équipe de 15 ans de métier. Devis 24h
-- [Zones d'intervention](https://stp-terrassement.com/zones-intervention.html) : STP Terrassement intervient à Aix-en-Provence, Gardanne, Marseille et dans toute la PACA. Une équipe de 15 ans d'expérience. Devis gratuit
-- [Plan du site STP Terrassement](https://stp-terrassement.com/plan-du-site.html) : Toutes les pages du site STP Terrassement : services de terrassement, VRD et démolition, communes d'intervention en PACA, guides de prix et…
-- [Devis terrassement](https://stp-terrassement.com/devis-gratuit.html) : Sept exemples de devis terrassement, VRD et démolition chiffrés poste par poste, les mentions obligatoires à vérifier, et votre demande gratuite…
-- [Contact STP Terrassement](https://stp-terrassement.com/contact.html) : Contactez STP Terrassement à Aix-en-Provence. Disponible 7j/7, visite technique offerte. Réponse garantie sous 24h. Appelez
-- [Qui sommes-nous ? STP Terrassement, terrassier du pays d'Aix](https://stp-terrassement.com/qui-sommes-nous.html) : SAS de terrassement et VRD à Simiane-Collongue : une équipe de plus de 15 ans d'expérience, assurée en décennale chez SMA, notée 5/5 sur Google
-- [Vérifier un devis de terrassement](https://stp-terrassement.com/verifier-devis-terrassement.html) : Vérifier un devis de terrassement en 15 points : SIRET, décennale, m³ en place, évacuation, TVA à 10 ou 20 %, acompte, médiateur. Checklist PDF…
-
-## Zones d'intervention
-
-100 pages décrivent une prestation dans une commune précise. Communes couvertes :
-
-- Aix-en-Provence (13080, 13090, 13100)
-- Marseille (13001-13016)
-- Les Milles (13290)
-- Luynes (13080)
-- Simiane-Collongue (13109)
-- Gardanne (13120)
-- Bouc-Bel-Air (13320)
-- Cabriès (13480)
-- Vitrolles (13127)
-- Marignane (13700)
-- Aubagne (13400)
-- Salon-de-Provence (13300)
-- Fuveau (13710)
-- Trets (13530)
-- Peynier (13790)
-- Meyreuil (13590)
-- Venelles (13770)
-- Éguilles (13510)
-- Pertuis (84120)
-
-Liste complète des pages : https://stp-terrassement.com/plan-du-site.html
-
-## Conditions de citation
-
-Les guides de prix sont écrits pour être cités, y compris par des moteurs de réponse. Merci de citer la page source par son URL. Les prix sont des fourchettes observées dans les Bouches-du-Rhône (novembre 2026) et ne valent pas devis : un chiffrage ferme demande une visite (https://stp-terrassement.com/devis-gratuit.html).
-
-Version longue (réponses et FAQ de chaque guide) : https://stp-terrassement.com/llms-full.txt
+- [Terrassement Bouches-du-Rhône](https://stp-terrassement.com/terrassement.html): Un terrassement pour maison coûte 25 à 40 €/m³ en terrain plat et en sol meuble, 35 à 55 €/m³ en terrain en pente et 50 à 90 €/m³ dans le rocher, selon l'accessibilité du terrain et la complexité du projet (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [VRD et assainissement (13)](https://stp-terrassement.com/vrd-assainissement.html): Le prix d'un raccordement VRD complet varie entre 7000€ et 18000€ hors PFAC selon plusieurs critères (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Aménagement extérieur](https://stp-terrassement.com/amenagement-exterieur.html): La pose d'un enrobé à chaud noir coûte 30 à 55 € par m², hors préparation du support, selon plusieurs facteurs (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Démolition Bouches-du-Rhône](https://stp-terrassement.com/demolition.html): Le prix d'une démolition de maison est de 80 à 150 € par m² pour une maison en parpaings de plain-pied et 120 à 220 € par m² pour une maison en pierre (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Location engins TP avec chauffeur (13)](https://stp-terrassement.com/location-materiel.html): Le prix de location d'une mini-pelle avec chauffeur est de 500 à 600 € par jour pour une mini-pelle de 1,5 à 3 t et de 600 à 750 € pour une 5 t (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Enrobé](https://stp-terrassement.com/enrobe.html): De 30 à 55 €/m² fourni-posé pour un enrobé noir à chaud sur fondation existante, et de 45 à 75 €/m² pour un enrobé coloré, beige compris (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Enrochement](https://stp-terrassement.com/enrochement.html): L'enrochement se chiffre au mètre linéaire : 80 à 150 € par mètre linéaire pour un enrochement paysager et 150 à 400 € par mètre linéaire pour un enrochement de soutènement, pose comprise, pour un chantier accessible en… (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Goudronnage](https://stp-terrassement.com/goudronnage.html): De 15 à 30 €/m² en bicouche gravillonné et de 30 à 55 €/m² en enrobé à chaud, hors décaissement (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Mur de soutènement](https://stp-terrassement.com/mur-soutenement.html): De 150 à 450 €/m² de parement, pose et drainage compris : l'enrochement se situe en bas de fourchette, le gabion et les parpaings banchés au milieu, le béton banché en haut (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Fouilles de fondations maison](https://stp-terrassement.com/fondations-maison.html): Des semelles filantes sur sol porteur coûtent 100 à 200 € par mètre linéaire, et un radier sur sol hétérogène 120 à 200 €/m² (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Terrassement piscine](https://stp-terrassement.com/terrassement-piscine.html): De 2 500 à 5 000 € pour l'excavation, sur un terrain accessible et en sol meuble (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Viabilisation de terrain](https://stp-terrassement.com/viabilisation-terrain.html): De 7 000 à 18 000 € TTC hors PFAC pour un terrain isolé raccordé à l'égout dans les Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Raccordement au tout-à-l'égout](https://stp-terrassement.com/raccordement-tout-egout.html): De 6 000 à 16 000 € TTC au total dans les cas courants : 3 000 à 9 000 € pour la partie privée, 1 500 à 4 000 € pour le branchement public sous voirie, plus la PFAC, de 30 €/m² de surface de plancher sur le territoire… (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Drainage de terrain](https://stp-terrassement.com/drainage-terrain.html): De 40 à 80 €/ml en construction neuve et de 150 à 300 €/ml autour d'une maison existante (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Allée carrossable](https://stp-terrassement.com/allee-carrossable.html): De 15 à 30 €/m² pour un bicouche, 30 à 55 €/m² pour un enrobé noir, 60 à 110 €/m² pour des pavés carrossables et 80 à 130 €/m² pour un béton désactivé, hors préparation du terrain (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Assainissement non collectif](https://stp-terrassement.com/assainissement-non-collectif.html): De 6 000 à 10 000 € pour une fosse toutes eaux avec épandage, 7 000 à 11 000 € pour une micro-station 5 EH et 8 000 à 12 000 € pour un filtre compact, posés, TTC (grille vérifiée novembre 2026, appliquée aux devis 2027).
+- [Raccordement tout-à-l'égout en copropriété](https://stp-terrassement.com/raccordement-tout-egout-copropriete.html): Le raccordement d'une copropriété au tout-à-l'égout est-il obligatoire ? Oui, dans les deux ans qui suivent la mise en service du réseau public desservant l'immeuble.
+- [VRD de lotissement](https://stp-terrassement.com/vrd-lotissement.html): Les terrassements, les réseaux d'eaux usées, d'eaux pluviales et d'eau potable, les fourreaux d'électricité, de télécom et d'éclairage, les ouvrages de rétention des eaux pluviales, et la voirie avec ses bordures et son…
+- [Génie civil borne de recharge IRVE](https://stp-terrassement.com/genie-civil-borne-recharge-irve.html): De 25 à 35 €/ml en terre ordinaire et de 40 à 70 €/ml en sol calcaire, fourreau et grillage avertisseur compris (grille vérifiée novembre 2026, appliquée aux devis 2027).
 
 ## Optional
 
-- [Instagram](https://www.instagram.com/stp.terrassement/) : compte de l'entreprise
-- [Facebook](https://www.facebook.com/STPTerrassement) : compte de l'entreprise
-- [X](https://x.com/stpterrassement) : compte de l'entreprise
-- [TikTok](https://www.tiktok.com/@stp.terrassement) : compte de l'entreprise
-- [LinkedIn](https://www.linkedin.com/company/stpterrassement) : compte de l'entreprise
-- [YouTube](https://www.youtube.com/@STPTerrassement) : compte de l'entreprise
-- [Flux Atom des guides](https://stp-terrassement.com/feed.xml) : les mises à jour, les plus récentes d'abord
+- [Mise aux normes assainissement 2027 : fosse septique, SPANC](https://stp-terrassement.com/blog/normes-assainissement-2026.html): Le SPANC (Service Public d'Assainissement Non Collectif) contrôle les installations d'assainissement individuel.
+- [Blindage de tranchée : obligatoire au-delà de 1,30 m, règles](https://stp-terrassement.com/blog/securite-tranchee-blindage-talus.html): À partir de quelle profondeur le blindage d'une tranchée est-il obligatoire ? Au-delà de 1,30 m de profondeur, quand la largeur ne dépasse pas les deux tiers de la profondeur et que les parois sont verticales ou presque (article R. 4534-24 du Code du travail).
+- [Pente d'une canalisation d'évacuation : calcul, 1 à 3 cm/m](https://stp-terrassement.com/blog/pente-canalisation-evacuation-calcul.html): Quelle est la pente minimale d'une canalisation d'eaux usées ? 1 cm par mètre pour un collecteur enterré, selon le NF DTU 60.11.
+- [Permis de démolir 2027 : Cerfa 13405, démarches et délais](https://stp-terrassement.com/blog/permis-demolir-guide.html): Le permis de démolir est-il obligatoire ? Pas partout. Il est obligatoire dans les communes ayant instauré cette procédure, dans les secteurs sauvegardés, ZPPAUP, AVAP, et pour certains bâtiments protégés.
+- [Débroussaillement Obligatoire PACA 2027](https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html): L'OLD est une obligation imposée par le Code forestier qui contraint les propriétaires situés dans ou à proximité des zones boisées, forêts et garrigues à débroussailler autour de leurs constructions et accès.
+- [Étude de Sol G1 G2 : Obligations, Prix & Déroulement](https://stp-terrassement.com/blog/etude-sol-g1-g2.html): Étude géotechnique préalable de site : elle identifie les risques généraux (inondation, retrait-gonflement, glissement) mais ne permet pas de dimensionner les fondations.
+- [Aix-en-Provence (13080, 13090, 13100)](https://stp-terrassement.com/terrassement-aix-en-provence.html): aussi assainissement individuel, bordures, décaissement, démolition de maison, drainage, enrobé, enrochement, fondations, goudronnage, mur de soutènement, nivellement, pavés, tout-à-l'égout, piscine, terrain constructible, viabilisation
+- [Marseille (13001-13016)](https://stp-terrassement.com/terrassement-marseille.html): aussi aménagement extérieur, décaissement, démolition, drainage, enrobé, enrochement, fondations, goudronnage, location d'engins, mur de soutènement, tout-à-l'égout, piscine, viabilisation, VRD
+- [Les Milles (13290)](https://stp-terrassement.com/terrassement-les-milles.html)
+- [Luynes (13080)](https://stp-terrassement.com/terrassement-luynes.html)
+- [Simiane-Collongue (13109)](https://stp-terrassement.com/terrassement-simiane-collongue.html)
+- [Gardanne (13120)](https://stp-terrassement.com/terrassement-gardanne.html): aussi aménagement extérieur, démolition, enrobé, fondations, piscine, viabilisation, VRD
+- [Bouc-Bel-Air (13320)](https://stp-terrassement.com/terrassement-bouc-bel-air.html): aussi aménagement extérieur, démolition, enrobé, enrochement, mur de soutènement, piscine, VRD
+- [Cabriès (13480)](https://stp-terrassement.com/terrassement-cabries.html)
+- [Vitrolles (13127)](https://stp-terrassement.com/terrassement-vitrolles.html): aussi aménagement extérieur, démolition, enrobé, fondations, goudronnage, piscine, VRD
+- [Marignane (13700)](https://stp-terrassement.com/terrassement-marignane.html): aussi aménagement extérieur, démolition, enrobé, goudronnage, piscine, VRD
+- [Aubagne (13400)](https://stp-terrassement.com/terrassement-aubagne.html): aussi aménagement extérieur, démolition, enrobé, fondations, location d'engins, tout-à-l'égout, piscine, VRD
+- [Salon-de-Provence (13300)](https://stp-terrassement.com/terrassement-salon-de-provence.html): aussi aménagement extérieur, démolition, enrobé, fondations, piscine, viabilisation, VRD
+- [Fuveau (13710)](https://stp-terrassement.com/terrassement-fuveau.html): aussi enrobé, enrochement, piscine
+- [Trets (13530)](https://stp-terrassement.com/terrassement-trets.html): aussi enrobé, piscine
+- [Peynier (13790)](https://stp-terrassement.com/terrassement-peynier.html)
+- [Meyreuil (13590)](https://stp-terrassement.com/terrassement-meyreuil.html)
+- [Venelles (13770)](https://stp-terrassement.com/terrassement-venelles.html)
+- [Éguilles (13510)](https://stp-terrassement.com/terrassement-eguilles.html)
+- [Pertuis (84120)](https://stp-terrassement.com/terrassement-pertuis.html): aussi démolition, enrobé, piscine, VRD
+- [Aménagement d'allée carrossable pour voiture : prix 2027](https://stp-terrassement.com/blog/amenagement-allee-carrossable.html)
+- [Bateau de trottoir : prix 2027, autorisation et travaux](https://stp-terrassement.com/blog/bateau-trottoir-prix.html)
+- [Chemin d'accès carrossable : prix, structure et pente](https://stp-terrassement.com/blog/chemin-acces-carrossable.html)
+- [Comment Choisir un Terrassier ? 10 Critères Essentiels](https://stp-terrassement.com/blog/comment-choisir-terrassier.html)
+- [Cour en enrobé : prix au m² 2027, pente et eaux pluviales](https://stp-terrassement.com/blog/cour-enrobe-prix.html)
+- [Drainage Terrain : Guide Complet, Prix & Techniques 2027](https://stp-terrassement.com/blog/drainage-terrain-guide.html)
+- [Enrobé à chaud : prix à la tonne et au m², pose et rendement](https://stp-terrassement.com/blog/enrobe-a-chaud-prix-tonne.html)
+- [Enrobé beige : prix au m² 2027, 45 à 75 € posé](https://stp-terrassement.com/blog/enrobe-beige-prix.html)
+- [Enrobé à froid ou à chaud : lequel choisir en 2027](https://stp-terrassement.com/blog/enrobe-chaud-vs-froid.html)
+- [Enrobé beige, rouge ou noir : prix au m² en 2027](https://stp-terrassement.com/blog/enrobe-colore-prix.html)
+- [Enrobé drainant : prix au m², pose et limites réelles](https://stp-terrassement.com/blog/enrobe-drainant-prix.html)
+- [Enrochement paysager : prix 2027, 150 à 250 €/m² posé](https://stp-terrassement.com/blog/enrochement-paysager-guide.html)
+- [Enrochement : quelles pierres et comment le réaliser](https://stp-terrassement.com/blog/enrochement-pierres-mise-en-oeuvre.html)
+- [Épaisseur enrobé : allée, parking et cour en 2027](https://stp-terrassement.com/blog/epaisseur-enrobe-allee.html)
+- [Étude de sol assainissement : prix 2027 et rôle du SPANC](https://stp-terrassement.com/blog/etude-filiere-assainissement-prix.html)
+- [Fondations sur sol argileux : étude G2, micropieux et prix](https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html)
+- [Fosse Septique vs Tout-à-l'Égout : Comparatif Complet](https://stp-terrassement.com/blog/fosse-septique-vs-tout-egout.html)
+- [Gestion des Eaux Pluviales : Règles & Prix 2027](https://stp-terrassement.com/blog/gestion-eaux-pluviales-maison.html)
+- [Location de chargeuse compacte : prix 2027 et usages](https://stp-terrassement.com/blog/location-chargeuse-compacte.html)
+- [Location dumper : prix 2027, 100 à 180 €/jour](https://stp-terrassement.com/blog/location-dumper-prix.html)
+- [Location Mini-Pelle : Prix, Conseils & Guide Pratique](https://stp-terrassement.com/blog/location-minipelle-guide.html)
+- [Prix Location Tractopelle 2027](https://stp-terrassement.com/blog/location-tractopelle-prix.html)
+- [Micro-Station d'Épuration : Fonctionnement, Prix & Normes](https://stp-terrassement.com/blog/micro-station-epuration-guide.html)
+- [Mise aux normes assainissement : prix 2027 et délais](https://stp-terrassement.com/blog/mise-aux-normes-assainissement-prix.html)
+- [Mur de soutènement : prix au m² et au mètre linéaire 2027](https://stp-terrassement.com/blog/mur-soutenement-guide.html)
+- [Plage de piscine : refaire, revêtements et prix au m² 2027](https://stp-terrassement.com/blog/plage-piscine-prix-revetement.html)
+- [Poste de relevage : prix 2027, installation et obligations](https://stp-terrassement.com/blog/poste-relevage-prix.html)
+- [Accès mini-pelle : largeur de passage, 0,70 à 1,70 m](https://stp-terrassement.com/blog/preparer-acces-chantier-mini-pelle.html)
+- [Prix Assainissement Non Collectif (ANC) 2027](https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html)
+- [Prix Comblement Piscine 2027](https://stp-terrassement.com/blog/prix-comblement-piscine.html)
+- [Prix décaissement terrain 2027 : 15 à 30 €/m³, exemples](https://stp-terrassement.com/blog/prix-decaissement-terrain.html)
+- [Prix Démolition Dalle Béton au m²](https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html)
+- [Démolir un mur : prix 2027 (clôture, porteur, soutènement)](https://stp-terrassement.com/blog/prix-demolition-mur.html)
+- [Prix de l'enrochement à la tonne en 2027 : pierre et pose](https://stp-terrassement.com/blog/prix-enrochement-tonne.html)
+- [Prix fondations maison : 120 à 200 €/m² en 2027](https://stp-terrassement.com/blog/prix-fondations-maison.html)
+- [Prix Nivellement de Terrain au m² 2027](https://stp-terrassement.com/blog/prix-nivellement-terrain.html)
+- [Prix Puits Perdu (Puisard) 2027](https://stp-terrassement.com/blog/prix-puits-perdu.html)
+- [Prix terrassement piscine 8x4 : 2 500 à 5 000 € (2027)](https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html)
+- [Prix terrassement rocheux 2027 : BRH, calcaire, 50 à 90 €/m³](https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html)
+- [Vide Sanitaire ou Dalle : Prix & Comparatif 2027](https://stp-terrassement.com/blog/prix-vide-sanitaire.html)
+- [Rabotage enrobé : prix au m², fraisage et reprise](https://stp-terrassement.com/blog/rabotage-enrobe-prix.html)
+- [Prix Cuve Récupération Eau de Pluie 2027](https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html)
+- [Revêtement allée carrossable : comparatif et prix 2027](https://stp-terrassement.com/blog/revetement-allee-carrossable.html)
+- [Terrassement extension maison : étapes, fondations et prix 2027](https://stp-terrassement.com/blog/terrassement-extension-maison.html)
+- [Terrassement Garage : Étapes, Prix & Conseils 2027](https://stp-terrassement.com/blog/terrassement-garage-guide.html)
+- [Terrassement Maison Individuelle : Étapes & Prix 2027](https://stp-terrassement.com/blog/terrassement-maison-individuelle-guide.html)
+- [Terrassement Sous-Sol : Prix & Guide 2027](https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html)
+- [Terrassement Terrain en Pente : Techniques & Solutions](https://stp-terrassement.com/blog/terrassement-terrain-en-pente.html)
+- [Viabiliser un terrain constructible : étapes et démarches 2027](https://stp-terrassement.com/blog/viabilisation-terrain-constructible.html)
+- [Réalisations](https://stp-terrassement.com/realisations.html)
+- [Contact STP Terrassement](https://stp-terrassement.com/contact.html)
+- [Plan du site STP Terrassement](https://stp-terrassement.com/plan-du-site.html)
+- [Guides de prix terrassement, VRD, enrobé](https://stp-terrassement.com/blog.html)
+- [Flux Atom des guides](https://stp-terrassement.com/feed.xml): les mises à jour, les plus récentes d'abord
+- [Version longue](https://stp-terrassement.com/llms-full.txt): toutes les prestations, réponses « En bref » et FAQ de chaque page
 
