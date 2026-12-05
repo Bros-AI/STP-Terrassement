@@ -41,7 +41,7 @@ HUBS = ['terrassement.html', 'vrd-assainissement.html', 'amenagement-exterieur.h
         'genie-civil-borne-recharge-irve.html']
 FIXED = ['tarifs-terrassement-2026.html', 'lexique-terrassement.html', 'realisations.html',
          'zones-intervention.html', 'plan-du-site.html', 'devis-gratuit.html', 'contact.html',
-         'qui-sommes-nous.html']
+         'qui-sommes-nous.html', 'verifier-devis-terrassement.html']
 
 PRICE_RE = re.compile(r'\b\d[\d  ]{0,6}(?:\s*à\s*\d[\d  ]{0,6})?\s*€\s*(?:/\s*(?:m²|m³|ml|t|jour|an))?')
 
@@ -227,6 +227,7 @@ def build():
             ('Quel volume de terre à évacuer ?', 'blog/comment-calculer-volume-terrassement.html', 'formule, coefficients de foisonnement par nature de sol, calculateur de cubage et de budget'),
             ('Faut-il une autorisation pour terrasser ?', 'blog/autorisation-terrassement-declaration-prealable.html', 'déclaration préalable, permis d\'aménager, PPRI, DT-DICT, avec les articles de loi'),
             ('À quoi ressemble un devis de terrassement ?', 'devis-gratuit.html', 'exemples chiffrés poste par poste, mentions obligatoires, demande de devis'),
+            ('Comment vérifier un devis de terrassement ?', 'verifier-devis-terrassement.html', '15 points à contrôler, mentions obligatoires et textes, signaux d’alerte, checklist PDF'),
             ('Qui est l\'entreprise, est-elle assurée ?', 'qui-sommes-nous.html', 'identité légale, assurance décennale, méthode de travail'),
             ('Intervient-elle dans ma commune ?', 'zones-intervention.html', 'communes couvertes dans les Bouches-du-Rhône et pages par commune'),
             ('Que veut dire ce terme de chantier ?', 'lexique-terrassement.html', 'définitions simples : déblai, remblai, foisonnement, fond de forme…'),

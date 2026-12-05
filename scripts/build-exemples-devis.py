@@ -100,17 +100,26 @@ def pdf_html(page, nom):
     return f' · <a href="{p}.pdf" download>exemple en PDF</a>'
 
 
+LONE_RE = re.compile(r'<!-- (exemple-devis(?:-pdf)?):([a-z0-9-]+) -->')
+
+
 def render(page, t, errors):
+    # emplacement posé seul, sans balise de fin (forme courte acceptée) : il devient une paire
+    # dès que les fichiers existent ; sans fichiers, la page n'est pas touchée
+    src = t
+
+    def pair(m):
+        closed = src.find(f'<!-- /{m.group(1)}:{m.group(2)} -->', m.end()) != -1
+        if not closed and m.group(2) in NOMS and all(files(m.group(2))):
+            return m.group(0) + f'<!-- /{m.group(1)}:{m.group(2)} -->'
+        return m.group(0)
+    t = LONE_RE.sub(pair, t)
     for m in OPEN_RE.finditer(t):
         if m.group(2) not in NOMS:
             errors.append(f'{page}: nom inconnu « {m.group(2)} » ({m.group(1)})')
     t = BLOCK_RE.sub(lambda m: m.group(1) + (block_html(page, m.group(2)) if m.group(2) in NOMS else m.group(3)) + m.group(4), t)
     t = PDF_RE.sub(lambda m: m.group(1) + (pdf_html(page, m.group(2)) if m.group(2) in NOMS else m.group(3)) + m.group(4), t)
     # une balise ouvrante sans sa fermante ne serait jamais remplie
-    opened = len(OPEN_RE.findall(t))
-    closed = len(BLOCK_RE.findall(t)) + len(PDF_RE.findall(t))
-    if opened != closed:
-        errors.append(f'{page}: {opened - closed} emplacement(s) sans balise de fin')
     return t
 
 

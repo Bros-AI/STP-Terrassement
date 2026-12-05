@@ -37,6 +37,7 @@ Ce fichier suit la proposition llmstxt.org. Version longue, avec la réponse et 
 - [Quel volume de terre à évacuer ?](https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html) : formule, coefficients de foisonnement par nature de sol, calculateur de cubage et de budget
 - [Faut-il une autorisation pour terrasser ?](https://stp-terrassement.com/blog/autorisation-terrassement-declaration-prealable.html) : déclaration préalable, permis d'aménager, PPRI, DT-DICT, avec les articles de loi
 - [À quoi ressemble un devis de terrassement ?](https://stp-terrassement.com/devis-gratuit.html) : exemples chiffrés poste par poste, mentions obligatoires, demande de devis
+- [Comment vérifier un devis de terrassement ?](https://stp-terrassement.com/verifier-devis-terrassement.html) : 15 points à contrôler, mentions obligatoires et textes, signaux d’alerte, checklist PDF
 - [Qui est l'entreprise, est-elle assurée ?](https://stp-terrassement.com/qui-sommes-nous.html) : identité légale, assurance décennale, méthode de travail
 - [Intervient-elle dans ma commune ?](https://stp-terrassement.com/zones-intervention.html) : communes couvertes dans les Bouches-du-Rhône et pages par commune
 - [Que veut dire ce terme de chantier ?](https://stp-terrassement.com/lexique-terrassement.html) : définitions simples : déblai, remblai, foisonnement, fond de forme…
@@ -571,6 +572,21 @@ Choisir le bon terrassier est une décision cruciale pour la réussite de votre 
 
 **Comment réagir en cas de litige avec un terrassier ?** Tentez d'abord un règlement amiable, puis saisissez le médiateur de la consommation, et en dernier recours, le tribunal judiciaire avec constat d'huissier.
 
+### Comprendre un devis de terrassement ligne par ligne
+URL : https://stp-terrassement.com/blog/comprendre-devis-terrassement.html · mise à jour : 2026-12-05
+
+Quelle que soit l'entreprise, un devis complet suit le même ordre. Savoir où chercher une information fait gagner la moitié de la lecture.
+
+**Que veut dire « m³ en place » sur un devis ?** C'est le volume mesuré dans le sol avant de creuser, calculé sur le plan : longueur × largeur × profondeur. Il sert à payer le creusement. Une fois extraite, la terre gonfle ; ce volume plus grand, dit foisonné, sert au transport.
+
+**Qu'est-ce qu'une plus-value sur un devis de terrassement ?** Un supplément de prix unitaire qui s'ajoute à une ligne quand une condition se présente, par exemple du rocher à la place de la terre. Elle est utile si son prix et la façon de mesurer la quantité sont écrits d'avance.
+
+**Que signifie PSE sur un devis ?** Prestation supplémentaire éventuelle : une option chiffrée que vous pouvez retenir ou non, comme l'évacuation de la terre végétale ou un géotextile. Elle ne compte dans le total que si vous la cochez.
+
+**Un devis au forfait est-il plus sûr qu'un devis au prix unitaire ?** Pas forcément. Le forfait fixe le prix si le travail décrit ne change pas ; le prix unitaire suit les quantités réellement exécutées. Un forfait sans quantités de référence ne permet pas de savoir ce qui est compris.
+
+**Qu'est-ce que la retenue de garantie de 5 % ?** Une somme d'au plus 5 % du marché que le client peut garder à la réception pour garantir la levée des réserves, pendant un an au plus, sauf si l'entreprise fournit une caution bancaire. Elle doit être prévue au contrat.
+
 ### Cour en enrobé : prix au m² 2027, pente et eaux pluviales
 URL : https://stp-terrassement.com/blog/cour-enrobe-prix.html · mise à jour : 2026-12-03
 
@@ -666,8 +682,55 @@ Abattre un arbre ne règle que la partie visible : la souche reste, avec un rés
 
 **Faut-il une autorisation pour dessoucher un terrain boisé ?** Pas pour quelques souches dans un jardin. Dessoucher une parcelle boisée pour construire est un défrichement au sens du Code forestier, qui peut nécessiter une autorisation préfectorale selon la surface du massif : elle se demande à la DDTM avant le permis de construire.
 
+### Devis de démolition : amiante, évacuation, permis, que vérifier
+URL : https://stp-terrassement.com/blog/devis-demolition-que-verifier.html · mise à jour : 2026-12-05
+
+Pour un bâtiment dont le permis de construire a été délivré avant le 1er juillet 1997, le propriétaire doit faire réaliser, avant la démolition, un repérage des matériaux et produits contenant de l'amiante (article R1334-19 du Code de la santé publique, repérage dit « liste C »). Le rapport est remis à l'entreprise. Il coûte 400 à 1 000 € selon la surface et la complexité du bâtiment.
+
+**Faut-il un diagnostic amiante avant de démolir ?** Oui pour un bâtiment dont le permis de construire a été délivré avant le 1er juillet 1997 : le propriétaire fait réaliser un repérage des matériaux contenant de l'amiante avant démolition, et le transmet à l'entreprise. Il coûte 400 à 1 000 € selon la surface.
+
+**Faut-il un permis pour démolir une maison ?** Pas partout. Le permis de démolir est exigé en secteur protégé (abords de monument historique, site patrimonial remarquable, site classé ou inscrit) et dans les communes qui l'ont instauré par délibération. Renseignez-vous au service d'urbanisme de la mairie avant de signer.
+
+**Le devis de démolition doit-il dire où vont les déchets ?** Oui. Pour la démolition d'un bâtiment, le devis estime la quantité de déchets, décrit leur tri et leur enlèvement, nomme le point de collecte prévu et donne le coût de leur gestion. L'entreprise vous remet ensuite le bordereau de dépôt.
+
+**Qui coupe l'eau, l'électricité et le gaz avant une démolition ?** Le propriétaire demande la résiliation ou la suppression des branchements à chaque fournisseur et gestionnaire de réseau, avant le démarrage. Le devis doit dire si l'entreprise neutralise ensuite les branchements sur la parcelle.
+
+**Le prix de démolition comprend-il la dalle et les fondations ?** Pas toujours. Démolir une dalle béton coûte à part 25 à 40 € par m² non armée, 50 à 80 € armée. Le devis doit dire si dalle et fondations sont extraites ou laissées, et si le terrain est remblayé et nivelé.
+
+**Le désamiantage est-il compris dans un devis de démolition ?** Seulement si l'entreprise est certifiée pour le retrait d'amiante. Sinon, le retrait est confié à une entreprise certifiée avant la démolition, sur un devis séparé, autour de 20 à 50 € par m² de matériau selon le cas.
+
+### Devis mur de soutènement : ce qu'il doit contenir
+URL : https://stp-terrassement.com/blog/devis-mur-soutenement-contenu.html · mise à jour : 2026-12-05
+
+Devis gratuit sous 24 h 07 45 14 20 49 WhatsAppNotre service : mur de soutènement
+
+**Que doit préciser un devis de mur de soutènement ?** Le type de mur, la hauteur de terre retenue et la longueur, la fondation, le drainage (drain, barbacanes, matériau drainant, exutoire), le remblai derrière le mur, l'étude ou la note de calcul de référence, et l'attestation d'assurance qui couvre ce type d'ouvrage à cette hauteur.
+
+**Faut-il une étude de sol pour un mur de soutènement ?** Elle est fortement recommandée dès que le mur retient une hauteur importante, porte une charge en tête (allée, piscine, maison) ou repose sur un sol argileux. Une étude G2 AVP coûte 1 200 à 2 500 € et sert à dimensionner la fondation.
+
+**Un mur de soutènement se paie-t-il au m² ou au mètre linéaire ?** Les deux existent : au m² de face pour un mur en béton ou en blocs (150 à 450 € selon la technique), au mètre linéaire pour un enrochement (150 à 400 € en soutènement). Le devis doit donner la hauteur pour qu'on puisse passer de l'un à l'autre.
+
+**Faut-il une autorisation pour construire un mur de soutènement ?** Un mur de soutènement est en principe dispensé de formalité, sauf en secteur protégé, mais le terrassement qui l'accompagne peut demander une déclaration préalable au-delà de 2 m de hauteur et 100 m². Le plan local d'urbanisme peut aussi fixer des règles : renseignez-vous en mairie.
+
+**Pourquoi un mur de soutènement se fissure-t-il ?** Le plus souvent à cause de l'eau : sans drain ni barbacanes, l'eau s'accumule derrière le mur et pousse bien plus que la terre seule. Une fondation trop petite ou posée sur un sol remanié est l'autre cause fréquente.
+
+### Devis raccordement tout-à-l'égout : 8 pièges à éviter
+URL : https://stp-terrassement.com/blog/devis-raccordement-tout-egout-pieges.html · mise à jour : 2026-12-05
+
+Devis gratuit sous 24 h 07 45 14 20 49 WhatsAppNotre service : raccordement au tout-à-l'égout
+
+**Le branchement sous la rue est-il compris dans le devis du terrassier ?** En général non : la partie sous la voie publique est réalisée ou commandée par l'exploitant du réseau ou la collectivité, sur son propre devis, de 1 500 à 4 000 € selon la longueur et la chaussée. Le devis de l'entreprise doit dire où il s'arrête.
+
+**Combien de temps a-t-on pour se raccorder au tout-à-l'égout ?** Deux ans à compter de la mise en service du réseau public dans la rue, selon l'article L1331-1 du Code de la santé publique. La collectivité peut accorder des prolongations dans certains cas.
+
+**Que faire de l'ancienne fosse septique ?** Elle doit être mise hors d'état de servir, aux frais du propriétaire, dès le raccordement (article L1331-5 du Code de la santé publique) : vidange par un vidangeur agréé, puis comblement ou dépose. Le devis doit dire qui s'en charge.
+
+**Quelle TVA pour un raccordement au tout-à-l'égout ?** 10 % pour une maison achevée depuis plus de deux ans, avec la mention qui le justifie sur le devis ou la facture ; 20 % pour une construction neuve. La PFAC, elle, n'est pas soumise à la TVA.
+
+**Faut-il une pompe de relevage ?** Seulement si la maison est plus basse que la boîte de branchement, ou si la pente disponible est insuffisante. Un poste de relevage individuel posé coûte 3 500 à 7 000 € dans notre grille : le devis doit le justifier par un relevé de niveaux.
+
 ### Devis de terrassement 2027 : comment le lire et le comparer
-URL : https://stp-terrassement.com/blog/devis-terrassement-guide.html · mise à jour : 2026-12-03
+URL : https://stp-terrassement.com/blog/devis-terrassement-guide.html · mise à jour : 2026-12-05
 
 Grille vérifiée en novembre 2026, appliquée à nos devis pour les chantiers 2027. Détail poste par poste : grille de tarifs 2027.
 
@@ -680,6 +743,21 @@ Grille vérifiée en novembre 2026, appliquée à nos devis pour les chantiers 2
 **Le prix d'un devis signé peut-il augmenter ?** Seulement dans ce que le devis prévoit : quantités réellement exécutées sur les lignes en prix unitaires, plus-value écrite appliquée au volume constaté. Tout travail non prévu demande votre accord écrit, par avenant, avant d'être réalisé.
 
 **Quel acompte verser pour un terrassement ?** Pour un marché passé directement avec l'entreprise, la loi ne fixe pas de plafond. L'usage est de 20 à 30 % à la commande, puis des acomptes à l'avancement et le solde à la réception. Au-delà de 30 % avant démarrage, demandez pourquoi.
+
+### Devis VRD : que doit-il contenir ? Exemple commenté
+URL : https://stp-terrassement.com/blog/devis-vrd-que-doit-il-contenir.html · mise à jour : 2026-12-05
+
+Devis gratuit sous 24 h 07 45 14 20 49 WhatsAppNotre service : viabilisation de terrain
+
+**Que comprend un devis VRD pour une maison ?** Les tranchées et fourreaux de chaque réseau depuis la limite du terrain jusqu'à la maison, les regards, coffrets et boîtes de branchement côté privé, le remblaiement et la remise en état. Les branchements sous la voie publique sont en général réalisés et facturés par les concessionnaires.
+
+**Le branchement Enedis est-il compris dans un devis VRD ?** Rarement. Enedis établit sa propre proposition de raccordement ; le devis de l'entreprise couvre la tranchée et le fourreau côté privé, et parfois le socle du coffret. Le devis doit le préciser.
+
+**Faut-il une tranchée par réseau ?** Non : une tranchée commune peut recevoir plusieurs réseaux, à condition de respecter les distances entre eux et les profondeurs demandées par chaque exploitant. Elle coûte 45 à 80 € par mètre linéaire dans notre grille.
+
+**La PFAC figure-t-elle sur un devis VRD ?** Non, ce n'est pas une prestation de l'entreprise : c'est une participation versée à la collectivité au raccordement à l'égout. Elle doit pourtant entrer dans votre budget, soit environ 3 000 à 4 500 € pour 100 à 150 m² de plancher dans la Métropole Aix-Marseille-Provence.
+
+**Qui dépose la DICT pour des travaux de VRD ?** L'entreprise qui exécute les travaux dépose sa déclaration d'intention de commencement de travaux. La déclaration de projet de travaux revient au responsable du projet, souvent aidé par l'entreprise ou le maître d'œuvre.
 
 ### Drainage Terrain : Guide Complet, Prix & Techniques 2027
 URL : https://stp-terrassement.com/blog/drainage-terrain-guide.html · mise à jour : 2026-12-05
@@ -1149,7 +1227,7 @@ Vous envisagez de démolir un bâtiment, un mur ou une construction à Aix-en-Pr
 
 **Le permis de démolir est-il obligatoire ?** Pas partout. Il est obligatoire dans les communes ayant instauré cette procédure, dans les secteurs sauvegardés, ZPPAUP, AVAP, et pour certains bâtiments protégés.
 
-**Quelle différence entre permis de démolir et déclaration ?** Le permis est nécessaire pour les démolitions majeures ou en zone protégée. La déclaration préalable suffit parfois pour les petits bâtiments, selon le PLU local.
+**Quelle différence entre permis de démolir et déclaration ?** Le permis est nécessaire pour les démolitions majeures ou en zone protégée. Il n'existe pas de déclaration préalable pour une démolition : c'est soit un permis de démolir, là où il est exigé (commune qui l'a instauré, site patrimonial remarquable, abords d'un monument historique, site inscrit ou classé, opération de restauration immobilière), soit aucune formalité (Service-Public.fr).
 
 **Combien de temps pour obtenir un permis de démolir ?** Délai légal : 2 mois hors zone protégée, 3 mois en zone spéciale (ABF). En pratique : 3 à 6 mois avec les demandes de pièces complémentaires.
 
@@ -1198,6 +1276,21 @@ Devis gratuit sous 24 h 07 45 14 20 49 WhatsAppNotre service : raccordement au t
 **Que se passe-t-il en cas de coupure de courant ?** La pompe s'arrête et la cuve se remplit. Sa réserve laisse en général quelques heures d'usage normal, davantage en limitant l'eau ; au-delà, les eaux débordent par le point le plus bas de la maison. Une alarme sur batterie prévient à temps.
 
 **Quelle est la durée de vie d'une pompe de relevage ?** De 8 à 15 ans en usage domestique, selon la qualité de la pompe, le nombre de démarrages et l'entretien ; la cuve dure plusieurs décennies. Lingettes et graisses sont les premières causes de panne prématurée.
+
+### Pourquoi 2 devis de terrassement varient du simple au double
+URL : https://stp-terrassement.com/blog/pourquoi-devis-terrassement-differents.html · mise à jour : 2026-12-05
+
+Un même trou peut s'écrire de trois façons. En place : le volume dans le sol, calculé sur le plan. Foisonné : le volume une fois extrait, plus grand de 10 % (sable) à 50 % (roche). Compacté : le volume d'un remblai une fois tassé. Si un devis compte les déblais en foisonné et l'autre en place, le premier est plus cher à prix unitaire égal, sans faire plus de travail. La base doit être écrite à côté de l'unité ; si elle ne l'est pas, demandez-la. Notre calculateur de volume donne les deux chiffres.
+
+**Pourquoi un devis de terrassement est-il beaucoup moins cher que les autres ?** Le plus souvent parce qu'il ne compte pas la même chose : terres laissées sur place au lieu d'être évacuées, sol supposé meuble sans prix pour le rocher, volume en place au lieu de foisonné, ou postes absents comme le compactage et l'implantation.
+
+**Le devis le plus cher est-il le plus sérieux ?** Pas nécessairement. Un prix élevé peut venir d'une hypothèse prudente sur le sol, d'un engin plus gros, d'une décharge plus lointaine ou d'aléas déjà inclus. Ce qui fait un devis sérieux, c'est que chaque hypothèse soit écrite.
+
+**Comment comparer deux devis de terrassement différents ?** Recopiez-les dans un même tableau, ramenez les volumes à la même base (en place), ajoutez à chacun ses postes manquants au prix de l'autre, puis simulez un aléa comme 10 m³ de rocher. Les écarts restants sont de vrais écarts de prix.
+
+**Le foisonnement explique-t-il une grande partie de l'écart ?** Il peut expliquer 10 à 50 % d'écart sur les lignes de déblai et d'évacuation : une terre extraite occupe de 1,10 fois (sable) à 1,50 fois (roche) son volume en place. Un devis doit dire sur quelle base il compte.
+
+**La TVA peut-elle expliquer un écart entre deux devis ?** Oui si l'un affiche ses prix HT et l'autre TTC, ou si l'un applique 10 % et l'autre 20 %. Comparez toujours en TTC, au taux qui correspond à votre projet.
 
 ### Accès mini-pelle : largeur de passage, 0,70 à 1,70 m
 URL : https://stp-terrassement.com/blog/preparer-acces-chantier-mini-pelle.html · mise à jour : 2026-12-03
@@ -1893,6 +1986,21 @@ Construire sur un terrain en pente représente un défi technique majeur mais of
 **Peut-on utiliser les déblais sur place ?** Oui si les terres sont de bonne qualité (pas de pollution, pas d'argile gonflante). Elles servent alors au remblaiement des zones basses.
 
 **Combien de temps pour terrasser un terrain en pente ?** 2 à 4 fois plus long qu'un terrain plat : comptez 8 à 20 jours pour une maison individuelle selon la complexité.
+
+### Devis enrobé : 7 points à vérifier avant de signer
+URL : https://stp-terrassement.com/blog/verifier-devis-enrobe.html · mise à jour : 2026-12-05
+
+L'enrobé se vend au m². Le devis doit donner la surface et, idéalement, un croquis coté : une allée de 3 × 10 m fait 30 m², mais les arrondis, la place de retournement et le raccord au portail ajoutent des mètres carrés. Mesurez vous-même avec un décamètre : un écart de 10 % sur la surface se retrouve sur toutes les lignes.
+
+**Quelle épaisseur d'enrobé doit figurer sur le devis ?** Pour une allée de voitures légères, 5 à 6 cm d'enrobé à chaud compacté, sur une couche de forme en grave. Le devis doit dire si l'épaisseur est compactée, ou donner un grammage en kg/m² : environ 120 kg/m² pour 5 cm.
+
+**Pourquoi un devis d'enrobé est-il moins cher qu'un autre ?** Le plus souvent parce qu'il ne prévoit pas la même chose sous l'enrobé : pas de décaissement, pas de couche de forme, une épaisseur plus faible, ou un enrobé à froid ou un bicouche à la place de l'enrobé à chaud.
+
+**Faut-il des bordures autour d'une allée en enrobé ?** Oui sur les bords non tenus par un mur ou un seuil : sans bordure, le bord de l'enrobé s'effrite. Des bordures béton posées coûtent 25 à 50 € par mètre linéaire dans notre grille.
+
+**Peut-on accepter un enrobé proposé au porte-à-porte ?** La prudence s'impose face à une offre faite à la porte, à poser le jour même avec un « reste de chantier » : pas de devis détaillé, pas d'attestation décennale, souvent un paiement immédiat. Un contrat signé chez vous ouvre en principe 14 jours de rétractation.
+
+**Le devis doit-il prévoir l'évacuation de l'eau ?** Oui : une pente vers un point de collecte, et si nécessaire un caniveau à grille (120 à 200 € par mètre linéaire posé) raccordé à un exutoire autorisé. Un enrobé est étanche : l'eau doit partir ailleurs que vers la maison ou chez le voisin.
 
 ### Viabiliser un terrain constructible : étapes et démarches 2027
 URL : https://stp-terrassement.com/blog/viabilisation-terrain-constructible.html · mise à jour : 2026-12-05
