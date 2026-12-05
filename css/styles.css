@@ -2523,6 +2523,10 @@ table caption { caption-side: top; text-align: left; font-size: .9rem; color: va
       display:inline-block par-dessus le display:flex de .card-icon. */
 .card-img:has(> img.u-x65) { height: auto; aspect-ratio: 20 / 11; }
 i.card-icon { display: flex; align-items: center; justify-content: center; line-height: 1; }
+/* 3. Pictogramme coupé en haut des cartes sans photo (relevé le 05/12/2026) : il est remonté de
+      28 px pour chevaucher la photo, mais sans photo il dépasse de la carte, qui coupe ce qui
+      dépasse (overflow:hidden). Sans photo, il reprend sa place dans la carte, au-dessus du titre. */
+.card > .card-body:first-child > .card-icon { position: static; margin-bottom: 20px; }
 /* Le bouton « Décrire mon terrain » remontait de 20 px sur l'encadré sombre qui le précède. */
 .cta-box + .problems-cta { margin-top: 28px; }
 /* Favoris Google (js/gfav.js, scripts/build-google-favorites.py) : un bouton secondaire, contour
