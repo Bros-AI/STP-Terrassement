@@ -2353,9 +2353,25 @@ table caption { caption-side: top; text-align: left; font-size: .9rem; color: va
 
 /* --- PASS 45: services dropdown, article contact strip, enrobé simulator --- */
 .nav-links .nav-more { position: relative; }
-.nav-links .nav-more > a::after { content: " \25BE"; }
+/* « Services » is a disclosure button, not a link: a click (or a tap) used to open plan-du-site.html instead of
+   the menu. It looks exactly like its sibling links. Without JS the menu still opens on hover and on keyboard
+   focus; once js/script.js runs it adds .nav-js and drives .open itself (hover included), so a click can close it. */
+.nav-links .nav-more-btn { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; line-height: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; transition: var(--transition); }
+.nav-links .nav-more-btn:hover { color: var(--primary); transform: translateY(-2px); }
+.nav-links .nav-more-btn::after { content: " \25BE"; }
 .nav-links .nav-sub { display: none; position: absolute; top: 100%; left: -16px; min-width: 260px; padding: 8px 0; background: #fff; border-radius: 0 0 10px 10px; box-shadow: var(--shadow-lg); z-index: 1001; }
-.nav-links .nav-more:hover .nav-sub, .nav-links .nav-more:focus-within .nav-sub { display: block; }
+.nav-links .nav-more:not(.nav-js):hover .nav-sub, .nav-links .nav-more:not(.nav-js):focus-within .nav-sub, .nav-links .nav-more.open .nav-sub { display: block; }
+/* mobile menu: the six services fold under a « Services » button that unfolds them in place */
+.mobile-menu .mobile-more-btn { display: block; width: 100%; padding: 18px; border: 0; border-bottom: 1px solid #eee; background: none; font: inherit; font-weight: 600; color: inherit; text-align: inherit; cursor: pointer; transition: var(--transition); }
+.mobile-menu .mobile-more-btn::after { content: " \25BE"; display: inline-block; margin-left: 4px; transition: transform 0.2s ease; }
+.mobile-menu .mobile-more-btn[aria-expanded="true"]::after { transform: rotate(180deg); }
+.mobile-menu .mobile-more-btn:hover { background: var(--gray); color: var(--primary); }
+.mobile-menu .mobile-sub { display: none; flex-direction: column; background: #fafafa; }
+.mobile-menu .mobile-sub.open { display: flex; }
+/* unfolded, the menu can outgrow a phone screen while the page behind it is locked: let the menu itself scroll */
+.mobile-menu.active { max-height: calc(100vh - 70px); max-height: calc(100dvh - 70px); overflow-y: auto; overscroll-behavior: contain; }
+.mobile-menu.active > * { flex-shrink: 0; }
+@media (max-width: 768px) { .mobile-menu .mobile-more-btn { min-height: 44px; display: flex; align-items: center; } }
 .nav-links .nav-sub a { display: block; min-height: 0; padding: 10px 18px; }
 .nav-links .nav-sub a:hover { transform: none; background: var(--gray); }
 .cta-local-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 26px; padding: 12px 16px; background: rgba(255, 180, 0, 0.08); border-left: 4px solid var(--primary); border-radius: 10px; font-size: 0.95rem; font-weight: 600; line-height: 1.4; }

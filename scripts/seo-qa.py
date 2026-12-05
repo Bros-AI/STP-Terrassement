@@ -57,6 +57,20 @@ CITY_ENUM_RE = re.compile(r"(?:communes? (?:voisines|limitrophes)|ses environs|p
                           r"(?:&nbsp;|\s)*[:(]\s*" + _PLACE + r"(?:\s*,\s*" + _PLACE + r"){2,}\s*(?:,\s*|\s+et\s+|\s+ainsi que\s+)" + _PLACE)
 PRELOAD_IMG_RE = re.compile(r'<link rel="preload"[^>]*as="image"[^>]*>')
 PHONE_PATTERN = 'pattern="(?:\\+33|0033|0)\\s?[1-9](?:[\\s.\\-]?[0-9]{2}){4}"'
+# The site header is shared chrome: every page carries the same top menu. A one-off script once inserted
+# three hub links (full uppercase page titles) into plan-du-site.html's top menu instead of its service list;
+# they overflowed and pushed the logo. Any page whose menu differs from this list now fails the QA.
+# ('', 'Services') is the « Services » disclosure button; the top-level « Location » item is optional.
+NAV_ITEMS = [('terrassement.html', 'Terrassement'), ('vrd-assainissement.html', 'VRD'),
+             ('amenagement-exterieur.html', 'Aménagement'), ('demolition.html', 'Démolition'), ('', 'Services'),
+             ('enrochement.html', 'Enrochement'), ('mur-soutenement.html', 'Mur de soutènement'), ('enrobe.html', 'Enrobé'),
+             ('allee-carrossable.html', 'Allée carrossable'), ('raccordement-tout-egout.html', "Tout-à-l'égout"),
+             ('location-materiel.html', "Location d'engins avec chauffeur"), ('plan-du-site.html', 'Tous nos services et guides'),
+             ('location-materiel.html', 'Location'), ('realisations.html', 'Réalisations'), ('blog.html', 'Blog'),
+             ('contact.html', 'Contact'), ('devis-gratuit.html', 'Devis Gratuit')]
+NAV_ITEMS_ALT = [i for i in NAV_ITEMS if i != ('location-materiel.html', 'Location')]
+NAV_UL_RE = re.compile(r'<ul class="nav-links">.*?</ul>\s*</li>.*?</ul>', re.S)
+NAV_ITEM_RE = re.compile(r'<(?:a href="([^"]+)"[^>]*|button[^>]*)>([^<]+)<')
 HERO_IMAGE = 'images/hero-terrassement-bouc-bel-air.webp'
 # the hero is a CSS background with no srcset, so it is served in three widths chosen by media query;
 # a preload exists per breakpoint and all three count as "the hero preload"
@@ -524,6 +538,13 @@ def main():
         if 'href="#"' in t:
             err(f'{fn}: placeholder href="#" link')
         if 'class="navbar"' in t:
+            num = NAV_UL_RE.search(t)
+            nav_items = [(h.replace('../', ''), x) for h, x in NAV_ITEM_RE.findall(num.group(0))] if num else None
+            if nav_items not in (NAV_ITEMS, NAV_ITEMS_ALT):
+                err(f'{fn}: header menu differs from the shared one (see NAV_ITEMS): {nav_items}')
+            if ('class="nav-more-btn" aria-expanded="false" aria-controls="nav-sub-services"' not in t
+                    or 'class="mobile-more-btn" aria-expanded="false" aria-controls="mobile-sub-services"' not in t):
+                err(f'{fn}: « Services » must be a disclosure button (desktop and mobile menus), not a link')
             if 'skip-link' not in t:
                 err(f'{fn}: missing skip-to-content link')
             if 'id="main-content"' not in t:

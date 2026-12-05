@@ -51,6 +51,39 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ========================================
+    // « SERVICES » MENU (disclosure button)
+    // ========================================
+    // A click or a tap opens the sub-menu instead of following a link; Escape, a click outside or tabbing
+    // out of it closes it. A mouse still opens it on hover (a click then pins it, a second click closes it).
+    // Without this script the CSS :hover / :focus-within rules open it, and its last item links the site map.
+    document.querySelectorAll('.nav-more').forEach(li => {
+        const btn = li.querySelector('.nav-more-btn');
+        if (!btn) return;
+        let byHover = false;
+        const isOpen = () => li.classList.contains('open');
+        const set = (open, hover) => {
+            byHover = open && !!hover;
+            li.classList.toggle('open', open);
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        };
+        li.classList.add('nav-js');
+        btn.addEventListener('click', () => set(isOpen() && byHover ? true : !isOpen()));
+        li.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse' && !isOpen()) set(true, true); });
+        li.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && byHover) set(false); });
+        li.addEventListener('keydown', e => { if (e.key === 'Escape' && isOpen()) { set(false); btn.focus(); } });
+        li.addEventListener('focusout', e => { if (e.relatedTarget && !li.contains(e.relatedTarget)) set(false); });
+        document.addEventListener('click', e => { if (isOpen() && !li.contains(e.target)) set(false); });
+    });
+    // mobile menu: the « Services » button unfolds its links in place
+    document.querySelectorAll('.mobile-more-btn').forEach(btn => {
+        const sub = document.getElementById(btn.getAttribute('aria-controls'));
+        if (!sub) return;
+        btn.addEventListener('click', () => {
+            btn.setAttribute('aria-expanded', sub.classList.toggle('open') ? 'true' : 'false');
+        });
+    });
+
+    // ========================================
     // NAVBAR SCROLL EFFECT (OPTIMIZED)
     // ========================================
     const navbar = document.getElementById('navbar');
