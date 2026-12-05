@@ -194,7 +194,18 @@ def main():
                 changed.append((p, cur.group(1)[:10], want))
         groups[group_of(p)].append(block)
 
-    on_disk = {DOMAIN + ('' if p == 'index.html' else p) for p in pages}
+    # Documents telechargeables (exemples de devis, checklist) : Google indexe les PDF.
+    # Date = dernier commit du fichier (comme les pages), jamais la date de construction.
+    docs = sorted(f.replace(os.sep, '/') for f in glob.glob('exemples-devis/*.pdf'))
+    doc_blocks, doc_dates = [], {}
+    for d in docs:
+        when = (git('log', '-1', '--format=%cs', '--', d) or '').strip() or datetime.date.today().isoformat()
+        doc_dates[d] = when
+        doc_blocks.append(f'    <url>\n        <loc>{DOMAIN}{d}</loc>\n        <lastmod>{when}</lastmod>\n    </url>\n')
+    if doc_blocks:
+        groups['documents'] = doc_blocks
+
+    on_disk = {DOMAIN + ('' if p == 'index.html' else p) for p in pages} | {DOMAIN + d for d in docs}
     removed = sorted(set(by_loc) - on_disk)
 
     files = {f'sitemap-{g}.xml': HEAD + ''.join(blocks) + '</urlset>\n'
@@ -209,6 +220,8 @@ def main():
     for p in pages:
         g = group_of(p)
         per_group[g] = max(per_group.get(g, ''), dates[p])
+    if doc_dates:
+        per_group['documents'] = max(doc_dates.values())
     files['sitemap.xml'] = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

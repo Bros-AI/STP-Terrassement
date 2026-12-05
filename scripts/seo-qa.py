@@ -589,7 +589,9 @@ def main():
     disk = {f.replace('\\', '/') for f in files} - NOINDEX_PAGES
     for missing in sorted(disk - sm_paths):
         err(f'sitemap.xml: page on disk but not in sitemap: {missing}')
-    for ghost in sorted(sm_paths - disk):
+    # Documents telechargeables (sitemap-documents.xml) : un PDF existant est une entree valide.
+    docs_on_disk = {f.replace('\\', '/') for f in glob.glob('exemples-devis/*.pdf')}
+    for ghost in sorted(sm_paths - disk - docs_on_disk):
         err(f'sitemap.xml: entry without file (or excluded page): {ghost}')
 
     # merged pages (scripts/redirects.json): each old URL is an instant meta refresh + canonical to its
