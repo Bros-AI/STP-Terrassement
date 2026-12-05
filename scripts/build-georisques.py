@@ -8,7 +8,7 @@ que d'écrire du texte de plus, on y pose quatre données publiques qui changent
 commune à l'autre et qui comptent pour un terrassement : exposition au retrait-gonflement des
 argiles, arrêtés de catastrophe naturelle, risques recensés, zone de sismicité. Chaque chiffre
 vient de l'API publique de Géorisques (https://georisques.gouv.fr/api/v1/), avec la date de
-consultation et le lien vers le rapport officiel de la commune.
+consultation et le lien vers les données publiques de la commune.
 
 Les données sont figées dans scripts/georisques-communes.json (pas de réseau en CI) ;
 `--fetch` les recharge. Le bloc est posé entre <!-- georisques:start --> et <!-- georisques:end -->,
@@ -116,8 +116,11 @@ def block(page, d, consulte):
     if 'affaissement minier' in soil:
         soil = [s for s in soil if s != 'effondrements généralisés']
     soil = [s.replace('eboulement', 'éboulement') for s in soil]
-    rapport = ('https://www.georisques.gouv.fr/mes-risques/connaitre-les-risques-pres-de-chez-moi/rapport2?'
-               + urllib.parse.urlencode({'form-commune': 'true', 'codeInsee': insee}))
+    # L'ancien lien « rapport2?form-commune=true&codeInsee= » renvoie 404 depuis la refonte de Géorisques
+    # (audit QA, décembre 2026) et la nouvelle page de rapport n'a pas d'adresse stable par commune. On cite donc
+    # la réponse de l'API publique qui a servi à écrire le bloc (200, par code INSEE), et la page officielle de
+    # recherche pour l'adresse du lecteur.
+    rapport = f'{API}gaspar/risques?' + urllib.parse.urlencode({'code_insee': insee})
     slug = page[:-5]
     expo = (c['rga_exposition'] or 'non renseignée').replace('Exposition ', '').lower()
     cat = []
@@ -145,8 +148,9 @@ def block(page, d, consulte):
     lines += [
         f'{i}    <li><strong>Sismicité</strong>&nbsp;: zone {sismicite(c["sismicite"])}.</li>',
         f'{i}</ul>',
-        f'{i}<p class="u-muted">Source&nbsp;: <a href="{rapport.replace("&", "&amp;")}" rel="noopener" target="_blank">Géorisques, rapport de la commune {de(nom)}</a> '
-        f'(ministère de la Transition écologique, BRGM), données consultées le {date}. L\'exposition aux argiles est lue au point central de la commune.</p>',
+        f'{i}<p class="u-muted">Source&nbsp;: Géorisques, <a href="{rapport.replace("&", "&amp;")}" rel="noopener" target="_blank">données publiques de la commune {de(nom)}</a> '
+        f'(ministère de la Transition écologique, BRGM), données consultées le {date}. L\'exposition aux argiles est lue au point central de la commune&nbsp;; pour votre adresse, '
+        f'<a href="https://www.georisques.gouv.fr/mes-risques/connaitre-les-risques-pres-de-chez-moi" rel="noopener" target="_blank">cherchez-la sur Géorisques</a>.</p>',
         f'{i}</div>',
         f'{i}{END}',
     ]
