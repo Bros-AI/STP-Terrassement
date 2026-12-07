@@ -30,7 +30,8 @@ const serveur = createServer((q, s) => {
     const f = join(ROOT, decodeURIComponent(q.url.split('?')[0]));
     if (!f.startsWith(ROOT) || !existsSync(f) || statSync(f).isDirectory()) { s.statusCode = 404; s.end(); return; }
     s.setHeader('content-type', TYPES[extname(f)] || 'application/octet-stream');
-    s.end(readFileSync(f));
+    // Le serveur d'essai est en HTTP : WebKit, lui, passerait 127.0.0.1 en HTTPS à la demande de la page
+    s.end(extname(f) === '.html' ? readFileSync(f, 'utf8').replace(/;?\s*upgrade-insecure-requests/g, '') : readFileSync(f));
 });
 await new Promise((ok) => serveur.listen(0, '127.0.0.1', ok));
 const B = `http://127.0.0.1:${serveur.address().port}/`;
