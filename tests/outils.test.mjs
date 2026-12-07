@@ -101,6 +101,10 @@ test('chaque champ affiché change le résultat', () => {
             const vals = c.c ? [true, false] : c.o ? c.o.map((o) => String(o[0])) : c.t ? ['', 'Essai'] : [0, 0.5, 3, 37, 400, 5000];
             // un champ conditionnel se teste dans chaque cas où il s'affiche
             const cas = c.si ? String(c.si[1]).split('|').map((x) => ({ ...base, [c.si[0]]: x === 'true' ? true : x })) : [base];
+            // et avec de grandes valeurs ailleurs : une surface ne compte parfois qu'au-delà d'une hauteur
+            const nombres = d.champs.filter((x) => !x.c && !x.o && !x.t);
+            for (const b of [...cas]) for (const n of [3, 400]) cas.push({ ...b, ...Object.fromEntries(nombres.map((x) => [x.id, n])) });
+            for (const b of [...cas]) for (const x of d.champs.filter((y) => y.c && y !== c)) cas.push({ ...b, [x.id]: !b[x.id] });
             const bouge = cas.some((b) => new Set(vals.map((x) => O.resultatHtml(d, O.calcul(d, { ...b, [c.id]: x }), ''))).size > 1);
             assert.ok(bouge, `${d.id}.${c.id} (${c.l}) ne change rien au résultat`);
         }
