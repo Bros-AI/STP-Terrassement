@@ -26,6 +26,8 @@ MONTHS = ['', 'janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
 
 
 def top_updated(n=5):
+    # le plan du site porte un libellé clair par page ; le H1, écrit pour Google, sert de repli
+    plan = dict(re.findall(r'<li><a href="(blog/[^"]+)">([^<]*)</a></li>', open(os.path.join(ROOT, 'plan-du-site.html'), encoding='utf-8').read()))
     rows = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'blog', '*.html'))):
         t = open(f, encoding='utf-8').read()
@@ -36,7 +38,8 @@ def top_updated(n=5):
             d = json.loads(m.group(1))
             if isinstance(d, dict) and d.get('@type') == 'Article':
                 mod = d.get('dateModified') or d.get('datePublished')
-        rows.append((mod or '2026-01-01', 'blog/' + os.path.basename(f), title))
+        path = 'blog/' + os.path.basename(f)
+        rows.append((mod or '2026-01-01', path, plan.get(path, title)))
     rows.sort(reverse=True)
     return rows[:n]
 

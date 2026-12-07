@@ -12,7 +12,7 @@
  */
 import { createRequire } from 'node:module';
 import { createServer } from 'node:http';
-import { existsSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, extname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -41,6 +41,8 @@ const O = require(join(ROOT, 'js/outils.js'));
 for (const f of ['outils-calculs', 'outils-calculs2', 'outils-demarches']) require(join(ROOT, `js/${f}.js`));
 const pages = [...new Set(O.defs.map((d) => d.page)), 'index.html', 'outils.html', 'devis-gratuit.html', 'contact.html'];
 
+const toutes = ['', 'blog/'].flatMap((d) => readdirSync(join(ROOT, d)).filter((f) => f.endsWith('.html')).map((f) => d + f))
+    .filter((f) => { const t = readFileSync(join(ROOT, f), 'utf8'); return t.includes('<main') && !t.includes('http-equiv="refresh"'); });
 const VUES = ['blog/dessouchage-prix-souche.html', 'dossier-spanc-assainissement.html', 'notice-descriptive-declaration-prealable.html', 'contact.html', 'devis-gratuit.html'];
 const erreurs = [];
 for (const nom of choix) {
@@ -107,6 +109,25 @@ for (const nom of choix) {
         await g.close();
     }
     if (essayes !== O.defs.length) dire('outils', `${essayes} essayés sur ${O.defs.length}`);
+
+    // Grilles de cartes : pas de place vide au bout de la dernière ligne, sur ordinateur et sur tablette
+    if (nom === 'chromium') {
+        for (const largeur of [1280, 900]) {
+            const g = await nav.newPage({ viewport: { width: largeur, height: 900 }, serviceWorkers: 'block' });
+            await g.route((u) => u.hostname !== '127.0.0.1', (r) => r.abort());
+            for (const p of toutes) {
+                await g.goto(B + p, { waitUntil: 'load' });
+                const trous = await g.evaluate(() => [...document.querySelectorAll('main *')].filter((e) => e.children.length > 2 && !e.closest('.outil, form') && getComputedStyle(e).display === 'grid').map((e) => {
+                    const k = [...e.children].map((x) => x.getBoundingClientRect()).filter((r) => r.height);
+                    const bas = Math.max(...k.map((r) => r.top)), ligne = k.filter((r) => Math.abs(r.top - bas) < 8);
+                    const vide = Math.max(...k.map((r) => r.right)) - Math.max(...ligne.map((r) => r.right));
+                    return vide > 40 && ligne.length < k.length ? `.${e.className} : ${k.length} cartes, ${Math.round(vide)} px vides` : '';
+                }).filter(Boolean));
+                trous.forEach((x) => dire(`${p} (${largeur} px)`, x));
+            }
+            await g.close();
+        }
+    }
 
     // D'un outil à la demande de devis, comme un client au doigt
     const g = await ctx.newPage();
