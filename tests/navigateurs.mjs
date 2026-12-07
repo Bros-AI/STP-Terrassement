@@ -50,6 +50,14 @@ for (const nom of choix) {
         envois.push(r.request().postData() || '');
         return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' }, body: '{"success":true}' });
     });
+    // Nomme les éléments qui dépassent le bord droit : sans cela, un débordement vu seulement en CI ne se corrige pas
+    await ctx.addInitScript(() => {
+        window.quiDepasse = (box) => {
+            const bord = box.getBoundingClientRect().left + box.clientWidth + 1;
+            return [...box.querySelectorAll('*')].filter((e) => e.getBoundingClientRect().right > bord && !e.closest('.outil__defile table'))
+                .slice(-3).map((e) => `<${e.tagName.toLowerCase()} class="${e.getAttribute('class') || ''}" name="${e.getAttribute('name') || ''}"> +${Math.round(e.getBoundingClientRect().right - bord)} px`).join(', ');
+        };
+    });
     const dire = (ou, quoi) => erreurs.push(`${nom} ${ou} : ${quoi}`);
     let essayes = 0;
 
@@ -58,7 +66,7 @@ for (const nom of choix) {
         g.on('pageerror', (e) => dire(p, e.message));
         await g.goto(B + p, { waitUntil: 'load' });
         const deborde = await g.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-        if (deborde > 1) dire(p, `la page déborde de ${deborde} px`);
+        if (deborde > 1) dire(p, `la page déborde de ${deborde} px : ${await g.evaluate(() => window.quiDepasse(document.documentElement))}`);
         // Chaque champ de chaque outil est modifié, puis remis à sa valeur de départ
         const r = await g.evaluate(async () => {
             const pb = [], pause = () => new Promise((f) => setTimeout(f, 10));
@@ -67,7 +75,7 @@ for (const nom of choix) {
                 const id = box.dataset.outil, res = box.querySelector('.outil__resultat');
                 if (!box.hasAttribute('data-pret')) { pb.push(`${id} ne démarre pas`); continue; }
                 const lu = () => res.innerText + [...res.querySelectorAll('textarea')].map((x) => x.value).join('');
-                let bouge = false;
+                let bouge = false, deborde = '';
                 const depart = lu();
                 for (const el of box.querySelectorAll('.outil__champs input, .outil__champs select')) {
                     const cle = el.type === 'checkbox' ? 'checked' : 'value', avant = el[cle];
@@ -79,9 +87,10 @@ for (const nom of choix) {
                         const t = lu();
                         if (t !== depart) bouge = true;
                         if (/NaN|undefined|Infinity|n’a pas pu/.test(t)) pb.push(`${id}.${el.name} = « ${v} » : ${t.slice(0, 80)}`);
-                        if (box.scrollWidth - box.clientWidth > 1) pb.push(`${id}.${el.name} = « ${v} » : l'outil déborde`);
+                        if (box.scrollWidth - box.clientWidth > 1) deborde = `${id} déborde (${el.name} = « ${v} ») : ${window.quiDepasse(box)}`;
                     }
                 }
+                if (deborde) pb.push(deborde);
                 if (!bouge) pb.push(`${id} ne réagit à aucun champ`);
             }
             return { pb, n: outils.length };
