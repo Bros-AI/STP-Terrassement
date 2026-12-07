@@ -77,7 +77,7 @@
     var COEF3 = { meuble: 1.25, argile: 1.30, roche: 1.50 };
     var DIST = [['10', 'Moins de 10 km'], ['25', '10 à 25 km'], ['plus', 'Plus de 25 km']];
     var CAMIONS = [['6x4', 'Camion 6x4 (10 m³, 13 t)'], ['8x4', 'Camion 8x4 (15 m³, 17 t)'], ['semi', 'Semi-remorque benne (22 m³, 26 t)']];
-    var CAM = { '6x4': [10, 13], '8x4': [15, 17], semi: [22, 26] };
+    var CAM = { '6x4': [10, 13], '8x4': [15, 17], semi: [22, 26], benne8: [8, 10] };
 
     function evac(P, v, dist) { return dist === 'plus' ? null : { l: 'Évacuation en décharge', q: v, u: 'm³', prix: P(dist === '25' ? T.evac25 : T.evac10) }; }
     function terrasser(P, v, sol) { return { l: sol === 'roche' ? 'Terrassement au brise-roche' : 'Terrassement', q: v, u: 'm³', prix: P(sol === 'roche' ? T.roche : T.meuble) }; }
@@ -85,6 +85,8 @@
     function m3(x) { return nb(x) + ' m³'; }
     function t2(a, b) { return nb(a, a < 10 ? 1 : 0) + ' à ' + nb(b, b < 10 ? 1 : 0) + ' t'; }
     function sup(x) { return ceil(x - 1e-9); }
+    function densite(sol) { return (DENS[sol][0] + DENS[sol][1]) / 2; }
+    // Le volume ou le poids : le premier atteint. Compter le volume seul ferait rouler en surcharge.
     function voyages(vol, dens, cam) { return Math.max(sup(vol / CAM[cam][0]), sup(vol * dens / CAM[cam][1])); }
     var ASSURANCE = 'Notre contrat d’assurance couvre les murs de soutènement et les enrochements non liés jusqu’à 1,50 m de hauteur. Au-delà, l’ouvrage demande une étude et une couverture à vérifier avant signature ([mentions légales](mentions-legales.html)).';
     var DEMARCHES = '[assistant des démarches](assistant-demarches-travaux.html)';
@@ -103,12 +105,12 @@
                 if (!place) return vide();
                 return {
                     lignes: [['Volume en place', m3(place)], ['Volume foisonné à évacuer (× ' + nb(COEF[v.sol], 2) + ')', m3(f)],
-                        ['Voyages de camion', pl(sup(f / 8), 'voyage') + ' en benne de 8 m³, ' + nb(sup(f / 15), 0) + ' en 8x4 de 15 m³']],
+                        ['Voyages de camion', pl(voyages(f, densite(v.sol), '8x4'), 'voyage') + ' en 8x4, ou ' + nb(voyages(f, densite(v.sol), 'benne8'), 0) + ' en benne de 8 m³']],
                     postes: [terrasser(P, place, v.sol), evac(P, f, v.d)],
                     notes: v.d === 'plus' ? ['Au-delà de 25 km, l’évacuation se chiffre sur devis : elle n’est pas dans le budget.'] : ['Terrain plat et accessible : une pente ou un accès étroit font monter le prix.']
                 };
             },
-            methode: 'Volume en place = longueur × largeur × profondeur. Volume à évacuer = volume en place × coefficient de foisonnement : sable 1,10 ; grave 1,15 ; terre végétale 1,25 ; argile 1,30 ; roche 1,50. On creuse le volume en place, on évacue le volume foisonné : les deux prix au m³ ne s’appliquent pas au même volume.'
+            methode: 'Volume en place = longueur × largeur × profondeur. Volume à évacuer = volume en place × coefficient de foisonnement : sable 1,10 ; grave 1,15 ; terre végétale 1,25 ; argile 1,30 ; roche 1,50. On creuse le volume en place, on évacue le volume foisonné : les deux prix au m³ ne s’appliquent pas au même volume. Voyages : selon le volume et le poids (17 t par 8x4, 10 t par benne de 8 m³).'
         },
         {
             id: 'foisonnement', famille: 'terrassement', page: 'blog/comment-calculer-volume-terrassement.html',
@@ -138,7 +140,7 @@
             champs: [{ id: 'v', l: 'Volume en place (m³)', v: 60 }, { id: 'sol', l: 'Matériau', o: SOLS, v: 'argile' }, { id: 'c', l: 'Camion', o: CAMIONS, v: '8x4' }],
             calc: function (v) {
                 if (!v.v) return vide('le volume');
-                var f = v.v * COEF[v.sol], d = (DENS[v.sol][0] + DENS[v.sol][1]) / 2;
+                var f = v.v * COEF[v.sol], d = densite(v.sol);
                 var n = voyages(f, d, v.c), parPoids = f * d / CAM[v.c][1] > f / CAM[v.c][0];
                 return {
                     lignes: [['Volume chargé', m3(f)], ['Poids à transporter', 'environ ' + nb(f * d, 0) + ' t'], ['Voyages avec ce camion', pl(n, 'voyage')], ['Ce qui limite', parPoids ? 'le poids' : 'le volume de la benne'],
@@ -155,14 +157,14 @@
             champs: [{ id: 'v', l: 'Volume en place (m³)', v: 20 }, { id: 'sol', l: 'Matériau', o: SOLS, v: 'vegetale' }, { id: 'd', l: 'Distance de la décharge', o: DIST, v: '10' }],
             calc: function (v, P) {
                 if (!v.v) return vide('le volume');
-                var f = v.v * COEF[v.sol], n = sup(f / 8), b = P(T.benne8);
+                var f = v.v * COEF[v.sol], n = voyages(f, densite(v.sol), 'benne8'), b = P(T.benne8);
                 var r = { lignes: [['Volume foisonné à évacuer', m3(f)]], postes: [evac(P, f, v.d)], notes: [] };
                 if (b) r.lignes.push(['Le même volume en bennes de 8 m³ posées', pl(n, 'benne') + ', ' + O.euros(n * b.min) + ' à ' + O.euros(n * b.max) + ' TTC']);
                 if (v.d === 'plus') r.notes.push('Au-delà de 25 km, le transport se chiffre sur devis.');
                 r.notes.push('Plâtre, bois, plastique ou terre polluée mélangés aux gravats changent de filière et de prix : triez avant de charger. Adresses et conditions : [où évacuer ses terres et gravats dans le 13](blog/ou-evacuer-terres-gravats-aix-marseille.html).');
                 return r;
             },
-            methode: 'Volume à évacuer = volume en place × foisonnement. Prix = volume foisonné × prix au m³ de la grille selon la distance. La benne posée est comptée à l’unité, même à moitié pleine : elle convient aux petits volumes et aux chantiers sans engin de chargement.'
+            methode: 'Volume à évacuer = volume en place × foisonnement. Prix = volume foisonné × prix au m³ de la grille selon la distance. La benne posée est comptée à l’unité, avec 10 t au plus par benne : elle convient aux petits volumes et aux chantiers sans engin de chargement.'
         },
         {
             id: 'maison', famille: 'terrassement', page: 'blog/terrassement-maison-individuelle-guide.html',
@@ -400,7 +402,7 @@
             id: 'bordures', famille: 'enrobe', page: 'bordures-caniveaux-aix-en-provence.html',
             titre: 'Bordures : longueur et prix', court: 'P1, T2 et caniveaux',
             intro: 'Entrez les dimensions de l’allée et les côtés à border.',
-            champs: [{ id: 'L', l: 'Longueur de l’allée (m)', v: 20 }, { id: 'l', l: 'Largeur (m)', v: 3.5 }, { id: 'c', l: 'Côtés à border', o: [['2', 'Les deux longueurs'], ['1', 'Une longueur'], ['4', 'Tout le tour']], v: '2' },
+            champs: [{ id: 'L', l: 'Longueur de l’allée (m)', v: 20 }, { id: 'c', l: 'Côtés à border', o: [['2', 'Les deux longueurs'], ['1', 'Une longueur'], ['4', 'Tout le tour']], v: '2' }, { id: 'l', l: 'Largeur (m)', v: 3.5, si: ['c', '4'] },
                 { id: 't', l: 'Type', o: [['p1', 'P1 : jardin, allée de piétons'], ['t2', 'T2 : voirie, trottoir'], ['pav', 'Pavés posés en bordure']], v: 'p1' }, { id: 'k', l: 'Caniveau à grille (m)', v: 0 }],
             calc: function (v, P) {
                 var ml = v.c === '4' ? 2 * (v.L + v.l) : v.L * v.c, pav = v.t === 'pav';
@@ -498,5 +500,5 @@
         }
     ]);
 
-    return { T: T, INDICATIFS: INDICATIFS, I: I, SOLS: SOLS, SOL3: SOL3, COEF: COEF, COEF3: COEF3, DENS: DENS, evac: evac, vide: vide, m3: m3, t2: t2, sup: sup, ASSURANCE: ASSURANCE, DEMARCHES: DEMARCHES };
+    return { T: T, INDICATIFS: INDICATIFS, I: I, SOLS: SOLS, SOL3: SOL3, COEF: COEF, COEF3: COEF3, DENS: DENS, evac: evac, vide: vide, m3: m3, t2: t2, sup: sup, voyages: voyages, densite: densite, ASSURANCE: ASSURANCE, DEMARCHES: DEMARCHES };
 });
