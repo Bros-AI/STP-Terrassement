@@ -2040,6 +2040,8 @@ a[style*="var(--link)"] { text-decoration: underline; }
 .lead-form .lead-input:focus { outline: 3px solid var(--primary); outline-offset: 1px; border-color: var(--primary); }
 .lead-form textarea.lead-input { resize: vertical; min-height: 84px; }
 .lead-form .btn-block { margin-top: 4px; }
+/* le bloc d'appel centre son texte, pas les noms de champs */
+.lead-form .lead-label { text-align: left; }
 /* honeypot: off-screen, never announced, never focusable */
 .lead-hp { position: absolute !important; left: 0 !important; /* sinon Safari la place à droite du champ et la page défile de côté */ width: 1px !important; height: 1px !important; overflow: hidden !important;
     clip: rect(0 0 0 0) !important; clip-path: inset(50%) !important; white-space: nowrap !important; }

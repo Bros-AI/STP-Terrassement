@@ -9,7 +9,7 @@
 .outil__large { grid-column: 1 / -1; }
 .outil small { display: block; margin-top: 4px; font-weight: 400; font-size: 0.85rem; color: #4b5563; }
 .outil input[type="number"], .outil input[type="text"], .outil select, .outil textarea { display: block; width: 100%; min-height: 48px; margin-top: 6px; padding: 11px 12px; border: 2px solid #9ca3af; border-radius: 8px; font: inherit; font-weight: 400; font-size: 1rem; background: #fff; color: #111827; }
-.outil select { overflow: hidden; text-overflow: ellipsis; } /* Safari laisse dépasser une option longue */
+.outil select { appearance: none; -webkit-appearance: none; contain: paint; padding-right: 38px; text-overflow: ellipsis; white-space: nowrap; overflow: hidden; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23111827' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center / 12px 8px; } /* même aspect partout ; contain : Safari compte la fin cachée d'une option longue dans la largeur */
 .outil input:focus-visible, .outil select:focus-visible, .outil textarea:focus-visible, .outil button:focus-visible, .outil summary:focus-visible, .outil__defile:focus-visible { outline: 3px solid #A64B07; outline-offset: 2px; }
 .outil .outil__case { display: flex; gap: 10px; align-items: flex-start; align-self: center; padding: 8px 0; font-weight: 500; cursor: pointer; }
 .outil__case input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: #A64B07; }
