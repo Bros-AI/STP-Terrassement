@@ -483,7 +483,7 @@ URL : https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.htm
 
 **Combien de tonnes représente 1 m³ de terre ?** Cela dépend de la densité du matériau. En moyenne, 1 m³ de terre végétale pèse environ 1,3 à 1,5 tonne, 1 m³ de tout-venant ou de grave environ 1,8 à 2,0 tonnes, et 1 m³ de roche calcaire jusqu'à 2,2 à 2,5 tonnes. La conversion m³ vers tonnes est indispensable pour le coût de mise en décharge facturée au poids.
 
-**Combien de voyages de camion pour évacuer un terrassement ?** On divise le volume foisonné par la capacité de la benne. Pour 42 m³ foisonnés et une benne de 8 m³, il faut 42 ÷ 8 ≈ 6 voyages. Avec un camion 15 m³, 3 voyages suffisent. Mieux vaut prévoir une légère marge car les bennes ne sont jamais remplies à ras.
+**Combien de voyages de camion pour évacuer un terrassement ?** On divise le volume foisonné par la capacité de la benne, puis le poids par la charge utile, et on garde le plus grand résultat. Pour 42 m³ de terre, environ 59 t, il faut 6 voyages avec une benne de 8 m³ et 4 avec un 8x4 de 15 m³ qui porte 17 t.
 
 **Pourquoi faire calculer son cubage par un professionnel ?** Un métré précis évite les mauvaises surprises : sous-estimer le foisonnement peut doubler le poste évacuation, et surestimer le remblai gonfle inutilement le devis. Un terrassier expérimenté comme STP Terrassement intègre la nature réelle du sol, le foisonnement et le tassement pour chiffrer un budget fiable dès le devis.
 
