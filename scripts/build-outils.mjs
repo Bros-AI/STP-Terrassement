@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const require = createRequire(import.meta.url);
 const check = process.argv.includes('--check');
-const lire = (p) => readFileSync(join(ROOT, p), 'utf8');
+const lire = (p) => readFileSync(join(ROOT, p), 'utf8').replace(/\r\n/g, '\n'); // un poste Windows peut extraire en CRLF
 
 const O = require(join(ROOT, 'js/outils.js'));
 const source = {};

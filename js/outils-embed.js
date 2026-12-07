@@ -4,6 +4,7 @@
     var O = window.StpOutils, place = document.getElementById('outil-seul');
     var def = O && O.get(new URLSearchParams(location.search).get('outil') || '');
     if (!def) {
+        place.className = '';
         place.innerHTML = '<p>Outil introuvable. Voir la <a href="' + O.SITE + 'outils.html" target="_blank" rel="noopener">liste des outils</a>.</p>';
         return;
     }
@@ -16,6 +17,7 @@
             if (a) { a.target = '_blank'; a.rel = 'noopener'; }
         }, true);
         O.demarrer();
+        place.className = '';
     }
     O.charger('/').then(dessiner, dessiner);
 })();

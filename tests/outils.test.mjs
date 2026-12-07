@@ -93,3 +93,26 @@ test('seuils du code de l’urbanisme', () => {
     assert.match(val('cerfa', { t: 'demo' }), /13405/);
     assert.doesNotMatch(val('cerfa', { t: 'pisc', b: 10, p: false }), /16702/);
 });
+
+test('chaque champ affiché change le résultat', () => {
+    for (const d of O.defs) {
+        const base = O.defauts(d);
+        for (const c of d.champs) {
+            const vals = c.c ? [true, false] : c.o ? c.o.map((o) => String(o[0])) : c.t ? ['', 'Essai'] : [0, 0.5, 3, 37, 400, 5000];
+            // un champ conditionnel se teste dans chaque cas où il s'affiche
+            const cas = c.si ? String(c.si[1]).split('|').map((x) => ({ ...base, [c.si[0]]: x === 'true' ? true : x })) : [base];
+            // et avec de grandes valeurs ailleurs : une surface ne compte parfois qu'au-delà d'une hauteur
+            const nombres = d.champs.filter((x) => !x.c && !x.o && !x.t);
+            for (const b of [...cas]) for (const n of [3, 400]) cas.push({ ...b, ...Object.fromEntries(nombres.map((x) => [x.id, n])) });
+            for (const b of [...cas]) for (const x of d.champs.filter((y) => y.c && y !== c)) cas.push({ ...b, [x.id]: !b[x.id] });
+            const bouge = cas.some((b) => new Set(vals.map((x) => O.resultatHtml(d, O.calcul(d, { ...b, [c.id]: x }), ''))).size > 1);
+            assert.ok(bouge, `${d.id}.${c.id} (${c.l}) ne change rien au résultat`);
+        }
+    }
+});
+
+test('les calculateurs donnent le même nombre de camions, poids compris', () => {
+    // 32 m³ de terre végétale : 40 m³ chargés, 56 t. Au volume seul, un 8x4 ferait 3 voyages en surcharge.
+    assert.match(val('cubage', { L: 10, l: 8, p: 0.4, sol: 'vegetale' }), /4 voyages en 8x4, ou 6 en benne/);
+    assert.match(val('camions', { v: 32, sol: 'vegetale', c: '8x4' }), /4 voyages/);
+});

@@ -245,7 +245,7 @@
                     postes: [{ l: v.m === 'n' ? 'Drain en fouille ouverte' : 'Drain autour d’une maison existante', q: L, u: 'm', prix: P(v.m === 'n' ? 'Drain périphérique de maison neuve, en fouille ouverte' : 'Drain périphérique autour d\'une maison existante') }],
                     notes: ['Ne creusez jamais plus bas que les fondations.'].concat(v.p > 1.3 ? ['Plus de 1,30 m de profondeur : la fouille doit être blindée ou talutée.'] : []) };
             },
-            methode: 'Longueur = façades + trajet vers le rejet. Gravier sur 40 cm de large et 60 cm de haut au plus. Prix au mètre de la grille.'
+            methode: 'Longueur = façades + trajet vers le rejet. Le long des façades, gravier sur 40 cm de large et 60 cm de haut au plus. Prix au mètre de la grille.'
         },
         {
             id: 'irve', famille: 'vrd', page: 'genie-civil-borne-recharge-irve.html',
@@ -350,7 +350,7 @@
                 if (!v.v) return vide('le volume');
                 var n = P('Mini-pelle 1,5 à 3 t, location nue'), c = P('Mini-pelle 1,5 à 3 t, avec chauffeur'), t = P(T.transport), ev = P(T.evac10), b = P(T.benne8), f = v.v * 1.25;
                 if (!n) return { postes: [] };
-                var jp = sup(v.v / 40), jv = sup(v.v / (v.x === '1' ? 25 : 12)), nbB = sup(f / 8);
+                var jp = sup(v.v / 40), jv = sup(v.v / (v.x === '1' ? 25 : 12)), nbB = C.voyages(f, C.densite('vegetale'), 'benne8');
                 function tot(k) { return [jv * n[k] + t[k] + (v.e ? nbB * b[k] : 0), jp * c[k] + t[k] + (v.e ? f * ev[k] : 0)]; }
                 function de(a, z) { return O.euros(a) + ' à ' + O.euros(z); }
                 var lo = tot('min'), hi = tot('max'), mA = lo[0] + hi[0], mB = lo[1] + hi[1], d = Math.abs(mA - mB) / Math.max(mA, mB);
