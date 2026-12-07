@@ -2500,21 +2500,6 @@ table caption { caption-side: top; text-align: left; font-size: .9rem; color: va
 .cta-local-top span a, .article-content p a, .article-content li a { text-decoration: underline; text-underline-offset: 2px; }
 .article-content .toc li a { text-decoration: none; }
 
-/* Calculateur de cubage (blog/comment-calculer-volume-terrassement.html) */
-.cubage { margin: 24px 0 32px; padding: 20px; border: 2px solid #e5e7eb; border-radius: 12px; background: #f9fafb; }
-.cubage__fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
-.cubage__fields label:last-child { grid-column: 1 / -1; }
-.cubage label { display: block; font-weight: 600; font-size: 0.95rem; color: var(--dark); }
-.cubage input, .cubage select { display: block; width: 100%; margin-top: 6px; padding: 12px; border: 2px solid #d1d5db; border-radius: 8px; font: inherit; background: #fff; color: #111827; }
-.cubage input:focus, .cubage select:focus { outline: 3px solid var(--primary); outline-offset: 1px; border-color: var(--primary); }
-.cubage__result { margin-top: 18px; padding-top: 16px; border-top: 1px solid #e5e7eb; }
-.cubage__result dl { margin: 0 0 12px; }
-.cubage__result dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding: 8px 0; border-bottom: 1px dashed #e5e7eb; }
-.cubage__result dt { color: #374151; }
-.cubage__result dd { margin: 0; font-weight: 700; color: var(--dark); }
-.cubage__budget { margin: 12px 0; font-size: 0.95rem; color: #374151; }
-.cubage__budget strong { font-size: 1.1rem; color: var(--dark); }
-
 /* Cartes de service (défauts relevés le 29/11/2026).
    1. Bande grise sous la photo : l'image garde son rapport 20/11 (.u-x65) dans une case de
       220 px de haut, plus haute qu'elle ; le dégradé de la case se voyait dans le vide. La case

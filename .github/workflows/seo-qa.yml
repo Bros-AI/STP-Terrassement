@@ -23,3 +23,5 @@ jobs:
       - run: python scripts/build-price-basis.py --check
       - run: python scripts/build-exemples-devis.py --check
       - run: python scripts/build-footer.py --check
+      - run: node scripts/build-outils.mjs --check
+      - run: node --test tests/outils.test.mjs

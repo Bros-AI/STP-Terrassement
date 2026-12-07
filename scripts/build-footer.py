@@ -67,6 +67,7 @@ TEMPLATE = '''<footer>
                 <a href="{p}realisations.html">Réalisations</a>
                 <a href="{p}blog.html">Blog</a>
                 <a href="{p}tarifs-terrassement-2026.html">Tarifs 2027</a>
+                <a href="{p}outils.html">Calculateurs gratuits</a>
                 <a href="{p}zones-intervention.html">Zones d'intervention</a>
                 <a href="{p}contact.html">Contact</a>
                 <a href="{p}devis-gratuit.html">Devis Gratuit</a>

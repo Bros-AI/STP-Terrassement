@@ -58,6 +58,8 @@ def ranges(text):
 
 def off_grid(page, g):
     t = io.open(page, encoding='utf-8').read()
+    # outils de calcul : totaux obtenus en multipliant la grille (verifies par tests/outils.test.mjs)
+    t = re.sub(r'(?s)<!-- outil:([\w-]+) -->.*?<!-- /outil:\1 -->', ' ', t)
     # le bloc FAQPage est regenere depuis la FAQ visible (build-faq-schema.py) : --no-faq l'ignore
     if '--no-faq' in sys.argv:
         t = re.sub(r'(?s)<script type="application/ld\+json">(?:(?!</script>).)*?"FAQPage".*?</script>', ' ', t)

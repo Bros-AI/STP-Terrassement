@@ -30,7 +30,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LD_RE = re.compile(r'[ \t]*<script type="application/ld\+json">(.*?)</script>\n?', re.S)
 # The table of contents is a <details class="toc"> too: it was read as a question named
 # "Sommaire" on 78 pages. A navigation block is not a Q/A pair, so it is excluded here.
-DETAILS_RE = re.compile(r'<details\b(?![^>]*class="toc")[^>]*>(.*?)</details>', re.S)
+DETAILS_RE = re.compile(r'<details\b(?![^>]*class="(?:toc|outil__methode)")[^>]*>(.*?)</details>', re.S)
 SUMMARY_RE = re.compile(r'<summary\b[^>]*>(.*?)</summary>', re.S)
 H2_RE = re.compile(r'<h2\b[^>]*>(.*?)</h2>', re.S)
 FAQ_H2_RE = re.compile(r'(?:^|\b)(faq|questions?\s+fr[ée]quent)', re.I)

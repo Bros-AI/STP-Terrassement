@@ -50,7 +50,9 @@ HUBS = ['terrassement.html', 'vrd-assainissement.html', 'amenagement-exterieur.h
         'genie-civil-borne-recharge-irve.html']
 FIXED = ['tarifs-terrassement-2026.html', 'lexique-terrassement.html', 'realisations.html',
          'zones-intervention.html', 'plan-du-site.html', 'devis-gratuit.html', 'contact.html',
-         'qui-sommes-nous.html', 'verifier-devis-terrassement.html']
+         'qui-sommes-nous.html', 'verifier-devis-terrassement.html',
+         'outils.html', 'assistant-demarches-travaux.html', 'mur-cloture-regles-hauteur.html',
+         'notice-descriptive-declaration-prealable.html', 'assistant-dt-dict.html', 'dossier-spanc-assainissement.html']
 NOT_CITY = {'index.html', 'blog.html', 'mentions-legales.html', 'politique-confidentialite.html'}
 
 # Communes : slug du nom de fichier -> libelle (code postal), dans l'ordre d'affichage.
@@ -419,6 +421,14 @@ def build():
         L.append(f'- [Checklist PDF : vérifier un devis de terrassement]({D}{chk}): les 15 points à cocher avant de signer.')
     for g in sorted(f.replace(os.sep, '/') for f in glob.glob('blog/*devis*.html')):
         item(short_title(g), g, note(g, stamp))
+    L.append('')
+
+    L += ['## Calculateurs et démarches', '']
+    for g in ['outils.html', 'assistant-demarches-travaux.html', 'assistant-dt-dict.html', 'mur-cloture-regles-hauteur.html',
+              'notice-descriptive-declaration-prealable.html', 'dossier-spanc-assainissement.html',
+              'blog/ou-evacuer-terres-gravats-aix-marseille.html']:
+        item(short_title(g), g, note(g, stamp))
+    L.append(f"- [Grille PDF : viabilisation, VRD et SPANC en Pays d'Aix]({D}exemples-devis/grille-viabilisation-vrd-spanc-pays-d-aix.pdf): prix TTC sur une page, pour géomètres, agences et notaires.")
     L.append('')
 
     L += ['## Services', '']
