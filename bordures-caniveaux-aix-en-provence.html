@@ -303,7 +303,7 @@
         "@id": "https://stp-terrassement.com/bordures-caniveaux-aix-en-provence.html#service"
       },
       "datePublished": "2026-03-22",
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-07"
     }
     </script>
 </head>
@@ -735,7 +735,22 @@
                 </div>
 
                 <!-- Section enrichie : Étapes du chantier -->
-                <div class="section u-mt80" id="etapes-chantier">
+                <link rel="stylesheet" href="css/outils.css">
+<!-- outil:bordures -->
+<div class="outil" id="outil-bordures" data-outil="bordures" data-base="" role="group" aria-labelledby="outil-bordures-t">
+<h2 id="outil-bordures-t" class="outil__titre">Bordures : longueur et prix</h2>
+<p class="outil__intro">Entrez les dimensions de l’allée et les côtés à border.</p>
+<div class="outil__champs"><label for="o-bordures-L"><span>Longueur de l’allée (m)</span><input id="o-bordures-L" name="L" type="number" inputmode="decimal" min="0" step="any" value="20"></label><label for="o-bordures-l"><span>Largeur (m)</span><input id="o-bordures-l" name="l" type="number" inputmode="decimal" min="0" step="any" value="3.5"></label><label for="o-bordures-c"><span>Côtés à border</span><select id="o-bordures-c" name="c"><option value="2" selected>Les deux longueurs</option><option value="1">Une longueur</option><option value="4">Tout le tour</option></select></label><label for="o-bordures-t"><span>Type</span><select id="o-bordures-t" name="t"><option value="p1" selected>P1 : jardin, allée de piétons</option><option value="t2">T2 : voirie, trottoir</option><option value="pav">Pavés posés en bordure</option></select></label><label for="o-bordures-k"><span>Caniveau à grille (m)</span><input id="o-bordures-k" name="k" type="number" inputmode="decimal" min="0" step="any" value="0"></label></div>
+<div class="outil__resultat" aria-live="polite"><dl><div><dt>Longueur à border</dt><dd>40 m</dd></div><div><dt>Bordures de 1 m à commander (+ 5 % de coupes)</dt><dd>42</dd></div></dl><p class="outil__budget">Budget indicatif : <strong>1 000 € à 2 000 € TTC</strong></p><ul class="outil__postes"><li>Bordures posées sur semelle béton : 40 m × 25 à 50 € = 1 000 € à 2 000 €</li></ul><p class="outil__note">La P1 tient les bords d’une allée. Elle n’arrête pas un véhicule.</p><p class="outil__note">Ordre de grandeur tiré de notre <a href="tarifs-terrassement-2026.html">grille de tarifs</a>, ne vaut pas devis.</p></div>
+<div class="outil__actions"><a class="btn btn-primary" data-act="devis" href="devis-gratuit.html">Recevoir un devis précis</a><button type="button" data-act="imprimer">Imprimer ou PDF</button><button type="button" data-act="copier">Copier le récapitulatif</button><button type="button" data-act="integrer" aria-expanded="false">Intégrer à mon site</button></div>
+<p class="outil__etat" role="status"></p>
+<div class="outil__embed" hidden><label for="o-bordures-code">Code à coller dans votre page (gratuit)</label><textarea id="o-bordures-code" readonly rows="4">&lt;iframe src=&quot;https://stp-terrassement.com/outils/embed.html?outil=bordures&quot; title=&quot;Bordures : longueur et prix&quot; width=&quot;100%&quot; height=&quot;760&quot; style=&quot;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&quot;https://stp-terrassement.com/bordures-caniveaux-aix-en-provence.html#outil-bordures&quot; rel=&quot;nofollow&quot;&gt;Bordures : longueur et prix : STP Terrassement&lt;/a&gt;&lt;/p&gt;</textarea></div>
+<details class="outil__methode"><summary>Comment c’est calculé</summary><p>Longueur selon les côtés choisis, plus 5 % pour les coupes. Pose sur semelle béton avec solin, comprise dans le prix de la grille.</p></details>
+</div>
+<!-- /outil:bordures -->
+
+<div class="section u-mt80" id="etapes-chantier">
                     <h2 class="u-x29"><i class="fa-solid fa-list-ol u-amber"></i> Les Étapes du Chantier Bordures et Caniveaux</h2>
                     <p class="u-x13">Notre méthode, la même sur chaque chantier à Aix-en-Provence et dans le Pays d'Aix, garantit un résultat professionnel et durable.</p>
                     <div class="u-narrow">
@@ -874,7 +889,7 @@
   </div>
 </section>
 <p class="page-updated hub-back">Tout sur ce service&nbsp;: <a href="allee-carrossable.html">allée carrossable</a> · <a href="tarifs-terrassement-2026.html">grille de prix 2027</a></p>
-        <p class="page-updated"><i class="fa-solid fa-calendar-check"></i> Page mise à jour le <time datetime="2026-12-05">5 décembre 2026</time></p>
+        <p class="page-updated"><i class="fa-solid fa-calendar-check"></i> Page mise à jour le <time datetime="2026-12-07">7 décembre 2026</time></p>
 </main>
 
     <footer>
@@ -916,6 +931,7 @@
                 <a href="realisations.html">Réalisations</a>
                 <a href="blog.html">Blog</a>
                 <a href="tarifs-terrassement-2026.html">Tarifs 2027</a>
+                <a href="outils.html">Calculateurs gratuits</a>
                 <a href="zones-intervention.html">Zones d'intervention</a>
                 <a href="contact.html">Contact</a>
                 <a href="devis-gratuit.html">Devis Gratuit</a>
@@ -958,5 +974,10 @@
     <!-- gfav:start --><script type="module" src="js/gfav.js"></script><!-- gfav:end -->
     <script src="js/exit-intent.js" defer></script>
     <script src="js/engage.js" defer></script>
+<!-- outils-js -->
+<script src="js/outils.js" defer></script>
+<script src="js/outils-calculs.js" defer></script>
+<script src="js/outils-page.js" defer></script>
+<!-- /outils-js -->
 </body>
 </html>

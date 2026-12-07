@@ -297,7 +297,7 @@
         "@id": "https://stp-terrassement.com/genie-civil-borne-recharge-irve.html#service"
       },
       "datePublished": "2026-11-27",
-      "dateModified": "2026-11-29"
+      "dateModified": "2026-12-07"
     }
     </script>
 </head>
@@ -469,6 +469,7 @@
 <ol>
 <li><a href="#ce-que-nous-realisons-ce-que-fait-l-electricien">Ce que nous réalisons, ce que fait l'électricien</a></li>
 <li><a href="#combien-coute-le-genie-civil-d-une-borne">Combien coûte le génie civil d'une borne&nbsp;?</a></li>
+<li><a href="#outil-irve">Génie civil d’une borne de recharge</a></li>
 <li><a href="#les-regles-de-pose-d-un-cable-enterre">Les règles de pose d'un câble enterré</a></li>
 <li><a href="#en-copropriete-et-sur-un-parking-d-entreprise">En copropriété et sur un parking d'entreprise</a></li>
 <li><a href="#le-deroulement">Le déroulement</a></li>
@@ -491,6 +492,21 @@
 </tbody>
 </table>
 <p>Les massifs, les chambres de tirage et les fourreaux se chiffrent sur plan&nbsp;: leur nombre dépend du schéma de l'électricien. Les prix de tranchée viennent de notre <a href="tarifs-terrassement-2026.html">grille de tarifs</a>.</p>
+<link rel="stylesheet" href="css/outils.css">
+<!-- outil:irve -->
+<div class="outil" id="outil-irve" data-outil="irve" data-base="" role="group" aria-labelledby="outil-irve-t">
+<h2 id="outil-irve-t" class="outil__titre">Génie civil d’une borne de recharge</h2>
+<p class="outil__intro">La tranchée, pas la borne : le câblage et la pose reviennent à un électricien qualifié IRVE.</p>
+<div class="outil__champs"><label for="o-irve-d"><span>Tranchée en terre (m)</span><input id="o-irve-d" name="d" type="number" inputmode="decimal" min="0" step="any" value="15"></label><label for="o-irve-e"><span>Tranchée sous enrobé (m)</span><input id="o-irve-e" name="e" type="number" inputmode="decimal" min="0" step="any" value="5"></label><label for="o-irve-n"><span>Nombre de bornes</span><input id="o-irve-n" name="n" type="number" inputmode="decimal" min="0" max="40" step="any" value="1"></label><label class="outil__case" for="o-irve-r"><input id="o-irve-r" name="r" type="checkbox"><span>Sol rocheux</span></label></div>
+<div class="outil__resultat" aria-live="polite"><dl><div><dt>Tranchée</dt><dd>20 m de long, 0,80 m de profondeur</dd></div><div><dt>Fourreau électrique rouge</dt><dd>22 m</dd></div><div><dt>Fourreau télécom vert</dt><dd>22 m</dd></div><div><dt>Massifs béton</dt><dd>1</dd></div></dl><p class="outil__budget">Budget indicatif : <strong>640 € à 940 € TTC</strong></p><ul class="outil__postes"><li>Tranchée en terre : 20 m × 25 à 35 € = 500 € à 700 €</li><li>Reprise de l’enrobé sur 0,60 m de large : 3 m² × 45 à 80 € = 140 € à 240 €</li></ul><p class="outil__note">Massifs, fourreaux et bornes en plus, sur devis. Posez un fourreau vide de réserve : la borne suivante ne demandera pas une nouvelle tranchée.</p><p class="outil__note">Ordre de grandeur tiré de notre <a href="tarifs-terrassement-2026.html">grille de tarifs</a>, ne vaut pas devis.</p></div>
+<div class="outil__actions"><a class="btn btn-primary" data-act="devis" href="devis-gratuit.html">Recevoir un devis précis</a><button type="button" data-act="imprimer">Imprimer ou PDF</button><button type="button" data-act="copier">Copier le récapitulatif</button><button type="button" data-act="integrer" aria-expanded="false">Intégrer à mon site</button></div>
+<p class="outil__etat" role="status"></p>
+<div class="outil__embed" hidden><label for="o-irve-code">Code à coller dans votre page (gratuit)</label><textarea id="o-irve-code" readonly rows="4">&lt;iframe src=&quot;https://stp-terrassement.com/outils/embed.html?outil=irve&quot; title=&quot;Génie civil d’une borne de recharge&quot; width=&quot;100%&quot; height=&quot;760&quot; style=&quot;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&quot;https://stp-terrassement.com/genie-civil-borne-recharge-irve.html#outil-irve&quot; rel=&quot;nofollow&quot;&gt;Génie civil d’une borne de recharge : STP Terrassement&lt;/a&gt;&lt;/p&gt;</textarea></div>
+<details class="outil__methode"><summary>Comment c’est calculé</summary><p>Tranchée = parcours en terre + parcours sous enrobé, au prix de la grille pour 0,80 m. Fourreaux avec 10 % de marge, un par borne. Enrobé repris sur 0,60 m de large.</p></details>
+</div>
+<!-- /outil:irve -->
+
 <h2 id="les-regles-de-pose-d-un-cable-enterre">Les règles de pose d'un câble enterré</h2>
 <p>La norme d'installation électrique demande d'enterrer les canalisations à 50&nbsp;cm au moins, et à 85&nbsp;cm sous les zones où circulent des véhicules. Le fourreau repose sur un lit de sable ou de terre fine, sans pierre&nbsp;; un grillage avertisseur rouge est déroulé une vingtaine de centimètres au-dessus. Quand la tranchée longe ou croise d'autres réseaux, les écartements sont à respecter. C'est l'électricien qui fixe le diamètre et le nombre de fourreaux&nbsp;; nous posons toujours un fourreau de réserve quand il le demande, pour les bornes à venir.</p>
 <h2 id="en-copropriete-et-sur-un-parking-d-entreprise">En copropriété et sur un parking d'entreprise</h2>
@@ -540,7 +556,7 @@
                 </div>
             </div>
         </section>
-<p class="page-updated"><i class="fa-solid fa-calendar-check"></i> Page mise à jour le <time datetime="2026-11-29">29 novembre 2026</time></p>
+<p class="page-updated"><i class="fa-solid fa-calendar-check"></i> Page mise à jour le <time datetime="2026-12-07">7 décembre 2026</time></p>
 </main>
 
     <footer>
@@ -582,6 +598,7 @@
                 <a href="realisations.html">Réalisations</a>
                 <a href="blog.html">Blog</a>
                 <a href="tarifs-terrassement-2026.html">Tarifs 2027</a>
+                <a href="outils.html">Calculateurs gratuits</a>
                 <a href="zones-intervention.html">Zones d'intervention</a>
                 <a href="contact.html">Contact</a>
                 <a href="devis-gratuit.html">Devis Gratuit</a>
@@ -625,5 +642,11 @@
     <script src="js/exit-intent.js" defer></script>
     <script src="js/engage.js" defer></script>
 
+<!-- outils-js -->
+<script src="js/outils.js" defer></script>
+<script src="js/outils-calculs.js" defer></script>
+<script src="js/outils-calculs2.js" defer></script>
+<script src="js/outils-page.js" defer></script>
+<!-- /outils-js -->
 </body>
 </html>

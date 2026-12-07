@@ -2,7 +2,7 @@
 
 > STP Terrassement est le nom commercial de SOPHIE TERRASSEMENT PROVENCE (S.T.P), SAS installée à Simiane-Collongue (13109) : terrassement, VRD, assainissement, aménagement extérieur et démolition à Aix-en-Provence, Marseille et dans les Bouches-du-Rhône. Le site publie sa grille de prix (grille vérifiée novembre 2026, appliquée aux devis 2027), des guides chiffrés et des devis types tirés de chantiers réels.
 
-Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-05.
+Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-07.
 
 Identité, reprise des mentions légales (https://stp-terrassement.com/mentions-legales.html) :
 
@@ -379,7 +379,7 @@ URL : https://stp-terrassement.com/vrd-lotissement.html · mise à jour : 2026-1
 **Faut-il un permis d'aménager ?** Oui dès que le lotissement crée des voies, des espaces ou des équipements communs à plusieurs lots. Une division sans équipement commun relève de la déclaration préalable.
 
 ### Génie civil borne de recharge IRVE : tranchée, fourreaux
-URL : https://stp-terrassement.com/genie-civil-borne-recharge-irve.html · mise à jour : 2026-11-29
+URL : https://stp-terrassement.com/genie-civil-borne-recharge-irve.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'une tranchée pour une borne de recharge ?** De 25 à 35 €/ml en terre ordinaire et de 40 à 70 €/ml en sol calcaire, fourreau et grillage avertisseur compris. Sous un parking, la réfection de l'enrobé s'ajoute : 45 à 80 €/m² de surface reprise.
 
@@ -392,7 +392,7 @@ URL : https://stp-terrassement.com/genie-civil-borne-recharge-irve.html · mise 
 ## Guides
 
 ### Aménagement d'allée carrossable pour voiture : prix 2027
-URL : https://stp-terrassement.com/blog/amenagement-allee-carrossable.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/amenagement-allee-carrossable.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'une allée de garage au m² ?** Posé, hors terrassement : 15 à 35 €/m² en gravier, 30 à 55 €/m² en enrobé, 35 à 70 €/m² en gravier stabilisé, 60 à 110 €/m² en pavés béton et 80 à 130 €/m² en béton désactivé (TTC, notre grille 2027).
 
@@ -407,7 +407,7 @@ URL : https://stp-terrassement.com/blog/amenagement-allee-carrossable.html · mi
 **Combien de temps dure une allée carrossable ?** Sur une bonne structure, 15 à 25 ans pour un enrobé, 20 à 30 ans pour le béton, plusieurs décennies pour des pavés, 10 à 15 ans pour un gravier stabilisé entretenu.
 
 ### Terrassement : faut-il une autorisation ? Seuils 2 m, 100 m²
-URL : https://stp-terrassement.com/blog/autorisation-terrassement-declaration-prealable.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/autorisation-terrassement-declaration-prealable.html · mise à jour : 2026-12-07
 
 **Faut-il une autorisation pour terrasser son terrain ?** Non, tant que le terrassement ne dépasse pas 2 m de hauteur ou de profondeur, ou qu'il porte sur moins de 100 m². Au-delà de ces deux seuils réunis, il faut une déclaration préalable, et un permis d'aménager à partir de 2 hectares.
 
@@ -435,7 +435,7 @@ URL : https://stp-terrassement.com/blog/bateau-trottoir-prix.html · mise à jou
 **Combien de temps faut-il pour obtenir un bateau ?** Comptez un à deux mois pour l'instruction de la permission de voirie, puis un à deux jours de travaux pour un bateau simple.
 
 ### Chemin d'accès carrossable : prix, structure et pente
-URL : https://stp-terrassement.com/blog/chemin-acces-carrossable.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/chemin-acces-carrossable.html · mise à jour : 2026-12-07
 
 **Quelle largeur pour un chemin d'accès carrossable ?** Trois mètres de largeur roulable constituent le standard pour une desserte d'habitation : c'est le minimum généralement demandé pour le passage des véhicules de secours et cela laisse la place à un utilitaire. Pour un croisement occasionnel, prévoyez des élargissements ponctuels à 5 mètres tous les 50 à 80 mètres plutôt qu'une largeur constante, nettement plus coûteuse. Comptez en plus 30 à 50 cm d'accotement de chaque côté pour tenir les rives.
 
@@ -452,7 +452,7 @@ URL : https://stp-terrassement.com/blog/chemin-acces-carrossable.html · mise à
 **Un chemin d'accès à créer ou à reprendre ?** STP Terrassement crée et reprend les chemins d'accès privés dans les Bouches-du-Rhône. Nous chiffrons le décapage, la structure, le drainage et le revêtement dans le même devis, au mètre linéaire.
 
 ### Prix viabilisation terrain 2027 : coût par réseau + devis VRD
-URL : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html · mise à jour : 2026-12-07
 
 **Combien coûte la viabilisation d'un terrain ?** Pour un terrain isolé, comptez 7 000 à 18 000 € TTC hors PFAC pour l'eau, l'électricité sans extension de réseau, le tout-à-l'égout et le télécom, plus la PFAC : 3 000 à 4 500 € pour 100 à 150 m² de surface de plancher.
 
@@ -469,7 +469,7 @@ URL : https://stp-terrassement.com/blog/combien-coute-viabilisation-terrain.html
 **Un terrain non viabilisé vaut-il moins cher ?** Oui : un terrain vendu viabilisé se négocie souvent 15 000 à 25 000 € de plus qu'un terrain équivalent non raccordé. Avant d'acheter, faites chiffrer la viabilisation pour comparer.
 
 ### Comment Calculer le Volume de Terrassement | Cubage 2027
-URL : https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html · mise à jour : 2026-12-07
 
 **Comment calculer le volume de terrassement en m³ ?** La formule de base est : volume = longueur × largeur × profondeur, le tout exprimé en mètres pour obtenir un résultat en mètres cubes (m³). Par exemple, une plateforme de 10 m × 8 m décaissée sur 0,40 m représente 10 × 8 × 0,40 = 32 m³ de déblais en place.
 
@@ -528,7 +528,7 @@ URL : https://stp-terrassement.com/blog/comprendre-devis-terrassement.html · mi
 **Qu'est-ce que la retenue de garantie de 5 % ?** Une somme d'au plus 5 % du marché que le client peut garder à la réception pour garantir la levée des réserves, pendant un an au plus, sauf si l'entreprise fournit une caution bancaire. Elle doit être prévue au contrat.
 
 ### Cour en enrobé : prix au m² 2027, pente et eaux pluviales
-URL : https://stp-terrassement.com/blog/cour-enrobe-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/cour-enrobe-prix.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'une cour en enrobé au m² ?** Comptez 55 à 100 €/m² TTC en enrobé noir à chaud, préparation du sol comprise. L'enrobé seul coûte 30 à 55 €/m² posé ; évacuation des déblais, bordures, caniveau et regard s'ajoutent.
 
@@ -543,7 +543,7 @@ URL : https://stp-terrassement.com/blog/cour-enrobe-prix.html · mise à jour : 
 **Faut-il une autorisation pour goudronner sa cour ?** En général non pour une cour au niveau du terrain, hors secteur protégé. Mais le PLU s'applique quand même : part de pleine terre, gestion des eaux à la parcelle : vérifiez-le en mairie.
 
 ### Prix Cour en Gravier & Empierrement au m² 2027
-URL : https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'une cour en gravier au m² en 2027 ?** Le prix d'une cour en gravier fourni-posé varie de 15 à 35 €/m² pour un gravier simple sur géotextile, de 25 à 45 €/m² pour un empierrement en concassé et de 35 à 70 €/m² pour un gravier stabilisé sur dalle nid d'abeille. Une allée stabilisée à la résine monte à 60-100 €/m².
 
@@ -562,7 +562,7 @@ URL : https://stp-terrassement.com/blog/cour-gravier-empierrement-prix.html · m
 **Le gravier stabilisé avec dalle nid d'abeille vaut-il son prix ?** Oui pour une cour carrossable ou une allée fréquentée : à 35-70 €/m², la dalle alvéolaire empêche les ornières, le déplacement du gravier et la formation de flaques, tout en gardant un aspect minéral perméable. C'est le meilleur compromis durabilité/esthétique sur le long terme.
 
 ### Prix démolition maison 2027 : tarif m² + exemple de devis
-URL : https://stp-terrassement.com/blog/cout-demolition-maison.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/cout-demolition-maison.html · mise à jour : 2026-12-07
 
 **Combien coûte la démolition d'une maison en 2027 ?** 80 à 150 €/m² pour un plain-pied en parpaings démoli à la pelle, 120 à 220 €/m² pour une maison en pierre, soit 8 000 à 15 000 € pour un plain-pied de 100 m², hors diagnostic et désamiantage.
 
@@ -577,7 +577,7 @@ URL : https://stp-terrassement.com/blog/cout-demolition-maison.html · mise à j
 **Que comprend le prix de démolition d'une maison ?** La démolition de la structure, le tri, le transport et le traitement des déchets, et le nettoyage du terrain. Les diagnostics, la dalle et les fondations, quand ils ne sont pas prévus, et le terrassement de remise à niveau se chiffrent à part.
 
 ### Débroussaillement Obligatoire PACA 2027 | OLD, Règles & Prix
-URL : https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html · mise à jour : 2026-12-07
 
 **En résumé : qu'est-ce que l'OLD (Obligation Légale de Débroussaillement) ?** L'OLD est une obligation imposée par le Code forestier qui contraint les propriétaires situés dans ou à proximité des zones boisées, forêts et garrigues à débroussailler autour de leurs constructions et accès. Elle vise à réduire le risque de propagation des incendies et à protéger les habitations. En PACA, elle a été renforcée par la loi du 10 juillet 2023.
 
@@ -596,7 +596,7 @@ URL : https://stp-terrassement.com/blog/debroussaillement-obligatoire-paca.html 
 **Qui contrôle le respect de l'OLD en Bouches-du-Rhône ?** Le maire est le premier responsable du contrôle de l'OLD sur sa commune. Les contrôles sont menés sur le terrain par les services municipaux, l'ONF (Office National des Forêts), les sapeurs-pompiers (SDIS 13) et la DDTM. En cas de manquement, une mise en demeure est adressée avant l'application des sanctions.
 
 ### Dessouchage : prix 2027 d'une souche, rognage ou arrachage
-URL : https://stp-terrassement.com/blog/dessouchage-prix-souche.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/dessouchage-prix-souche.html · mise à jour : 2026-12-07
 
 **Quel est le prix pour enlever une souche d'arbre ?** Au rognage, de 80 à 150 € sous 30 cm de diamètre, 150 à 300 € entre 30 et 50 cm et 250 à 500 € entre 50 et 80 cm, plus 50 à 150 € de déplacement. À la pelle, 100 à 300 € par souche quand on en traite plusieurs, 400 à 800 € pour une souche isolée, amenée de l'engin comprise. Prix indicatifs toutes taxes comprises. Évacuation et rebouchage compris, une souche de 40 cm arrachée revient à environ 205 à 310 € quand on en traite plusieurs.
 
@@ -654,7 +654,7 @@ URL : https://stp-terrassement.com/blog/devis-raccordement-tout-egout-pieges.htm
 **Faut-il une pompe de relevage ?** Seulement si la maison est plus basse que la boîte de branchement, ou si la pente disponible est insuffisante. Un poste de relevage individuel posé coûte 3 500 à 7 000 € dans notre grille : le devis doit le justifier par un relevé de niveaux.
 
 ### Devis de terrassement 2027 : comment le lire et le comparer
-URL : https://stp-terrassement.com/blog/devis-terrassement-guide.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/devis-terrassement-guide.html · mise à jour : 2026-12-07
 
 **Un devis de terrassement est-il payant ?** En général non : visite et devis sont le plus souvent gratuits, comme chez STP Terrassement. Une entreprise peut facturer son devis si elle l'annonce avant de l'établir ; une étude de sol reste une prestation payante.
 
@@ -680,7 +680,7 @@ URL : https://stp-terrassement.com/blog/devis-vrd-que-doit-il-contenir.html · m
 **Qui dépose la DICT pour des travaux de VRD ?** L'entreprise qui exécute les travaux dépose sa déclaration d'intention de commencement de travaux. La déclaration de projet de travaux revient au responsable du projet, souvent aidé par l'entreprise ou le maître d'œuvre.
 
 ### Drainage Terrain : Guide Complet, Prix & Techniques 2027
-URL : https://stp-terrassement.com/blog/drainage-terrain-guide.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/drainage-terrain-guide.html · mise à jour : 2026-12-07
 
 **Quand installer un drainage de terrain ?** Dès l'apparition de stagnations d'eau après la pluie, d'humidité sur les murs, de terrain gorgé d'eau en hiver ou avant toute construction sur sol argileux.
 
@@ -699,7 +699,7 @@ URL : https://stp-terrassement.com/blog/drainage-terrain-guide.html · mise à j
 **Quel exutoire pour un drain de terrain ?** Réseau pluvial public (si autorisé), fossé collectif, puisard d'infiltration sur la parcelle, ou exutoire naturel (ruisseau) avec autorisation.
 
 ### Enrobé à chaud : prix à la tonne et au m², pose et rendement
-URL : https://stp-terrassement.com/blog/enrobe-a-chaud-prix-tonne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/enrobe-a-chaud-prix-tonne.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'une tonne d'enrobé à chaud ?** Départ centrale, comptez 75 à 110 € HT la tonne pour un enrobé noir BBSG 0/10 ou 0/14 en 2027, et 110 à 170 € pour un enrobé coloré. Posée sur une allée, la tonne revient à 250 à 460 €, transport, finisseur, compactage et main-d'œuvre compris : la matière ne représente qu'un quart du prix posé.
 
@@ -818,7 +818,7 @@ URL : https://stp-terrassement.com/blog/enrochement-paysager-guide.html · mise 
 **Peut-on végétaliser un enrochement ?** Oui, à condition de prévoir des poches de terre entre les blocs pendant la pose, et de choisir des plantes qui supportent la sécheresse d'été : romarin rampant, thym, santoline, sedum.
 
 ### Enrochement : quelles pierres et comment le réaliser
-URL : https://stp-terrassement.com/blog/enrochement-pierres-mise-en-oeuvre.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/enrochement-pierres-mise-en-oeuvre.html · mise à jour : 2026-12-07
 
 **Quelle pierre utiliser pour un enrochement ?** Une pierre dure, anguleuse et non gélive : calcaire dur, granit, basalte ou gneiss. En Provence, le calcaire dur local est le choix habituel. Il faut écarter les calcaires tendres, qui se délitent, et les blocs arrondis, qui ne s'imbriquent pas.
 
@@ -864,7 +864,7 @@ URL : https://stp-terrassement.com/blog/epaisseur-enrobe-allee.html · mise à j
 **Quelle épaisseur d'enrobé pour une cour ?** Une cour reçoit des manœuvres, du stationnement prolongé et parfois un utilitaire ou une livraison : comptez 6 à 8 cm d'enrobé sur 20 à 25 cm de fondation. Le point sensible d'une cour n'est pas l'épaisseur mais la pente : 2 % minimum vers un exutoire, sinon l'eau stagne aux points bas et décolle le tapis.
 
 ### Étude de sol assainissement : prix 2027 et rôle du SPANC
-URL : https://stp-terrassement.com/blog/etude-filiere-assainissement-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/etude-filiere-assainissement-prix.html · mise à jour : 2026-12-07
 
 **Combien coûte une étude de sol pour un assainissement individuel ?** De 400 à 800 € TTC pour une maison individuelle, et jusqu'à 1 200 € sur un terrain très argileux, en forte pente ou avec une nappe proche. Les redevances de contrôle du SPANC s'ajoutent.
 
@@ -879,7 +879,7 @@ URL : https://stp-terrassement.com/blog/etude-filiere-assainissement-prix.html �
 **Peut-on choisir sa filière malgré l'étude ?** Seulement parmi celles que le sol permet. Quand plusieurs filières conviennent, le choix vous revient, selon la place disponible, le coût d'entretien et la consommation électrique.
 
 ### Étude de Sol G1 G2 : Obligations, Prix & Déroulement
-URL : https://stp-terrassement.com/blog/etude-sol-g1-g2.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/etude-sol-g1-g2.html · mise à jour : 2026-12-07
 
 **Qu'est-ce qu'une étude de sol G1 ?** Étude géotechnique préalable de site : elle identifie les risques généraux (inondation, retrait-gonflement, glissement) mais ne permet pas de dimensionner les fondations.
 
@@ -983,7 +983,7 @@ URL : https://stp-terrassement.com/blog/location-dumper-prix.html · mise à jou
 **Peut-on louer un dumper avec chauffeur ?** Oui. C'est le plus sûr en pente ou quand la mini-pelle et le dumper travaillent ensemble : le chantier avance d'un seul tenant.
 
 ### Location Mini-Pelle : Prix, Conseils & Guide Pratique
-URL : https://stp-terrassement.com/blog/location-minipelle-guide.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/location-minipelle-guide.html · mise à jour : 2026-12-07
 
 **Combien coûte la location d'une mini-pelle en 2027 ?** De 200 à 300 €/jour pour une machine de 1,5 à 3 t (250 à 400 € de 3 à 5 t), hors transport (150-300 € A/R dans un rayon de 30 km) et hors carburant. Tarifs dégressifs à la semaine.
 
@@ -1053,7 +1053,7 @@ URL : https://stp-terrassement.com/blog/mise-aux-normes-assainissement-prix.html
 **Que risque-t-on sans mise aux normes ?** Passé le délai, la collectivité peut majorer la redevance d'assainissement, et le maire peut imposer les travaux en cas de danger pour la salubrité. La non-conformité doit aussi être signalée à tout acheteur.
 
 ### Mur de soutènement : prix au m² et au mètre linéaire 2027
-URL : https://stp-terrassement.com/blog/mur-soutenement-guide.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/mur-soutenement-guide.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'un mur de soutènement au m² ?** 150 à 450 €/m² de parement, fourni et posé, selon la technique : l'enrochement se situe en bas de fourchette (150 à 250 €/m²), le béton banché en haut.
 
@@ -1068,7 +1068,7 @@ URL : https://stp-terrassement.com/blog/mur-soutenement-guide.html · mise à jo
 **Qu'est-ce qu'une barbacane ?** Un tube qui traverse le mur en pied pour laisser sortir l'eau accumulée derrière, en général tous les 2 à 3 m ; sans barbacanes ni drain, la poussée de l'eau s'ajoute à celle des terres.
 
 ### Normes de l'assainissement individuel 2027 : arrêtés, SPANC
-URL : https://stp-terrassement.com/blog/normes-assainissement-2026.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/normes-assainissement-2026.html · mise à jour : 2026-12-07
 
 **Qu'est-ce que le SPANC ?** Le SPANC (Service Public d'Assainissement Non Collectif) contrôle les installations d'assainissement individuel. Il vérifie la conception, la réalisation et le fonctionnement des dispositifs. Son contrôle est obligatoire et payant.
 
@@ -1096,6 +1096,25 @@ URL : https://stp-terrassement.com/blog/normes-assainissement-2026.html · mise 
 
 **Comment obtenir le règlement local du SPANC ?** Disponible sur le site de votre communauté de communes ou sur demande en mairie. Il peut imposer des règles locales plus strictes que la norme nationale.
 
+### Où évacuer terre et gravats à Aix et Marseille : adresses 13
+URL : https://stp-terrassement.com/blog/ou-evacuer-terres-gravats-aix-marseille.html · mise à jour : 2026-12-07
+
+**Où jeter de la terre de terrassement ?** Dans une installation qui accepte les terres inertes : plateforme de recyclage, carrière en remblaiement ou ISDI. Plusieurs existent à Gardanne, Bouc-Bel-Air, Meyrargues, Vitrolles et Marseille.
+
+**La déchèterie prend-elle les gravats ?** Oui pour les habitants de la Métropole : 1 m³ par passage, trois passages par jour et 36 par an. Les professionnels n'y entrent plus depuis le 1er juillet 2025.
+
+**Combien coûte la tonne de terre ?** Une plateforme locale affichait 40 € la tonne de terre et 35 € la tonne de gravats propres en juillet 2025. La plupart des autres donnent leur prix sur demande.
+
+**Où jeter de la terre gratuitement autour d'Aix ?** Nous n'avons trouvé aucun site professionnel qui annonce la reprise gratuite de la terre. La réutiliser sur place, ou la donner à un chantier proche qui en cherche, reste la solution la moins chère.
+
+**Une entreprise peut-elle aller à la déchèterie publique ?** Non. Les déchèteries de la Métropole Aix-Marseille-Provence sont fermées aux professionnels depuis le 1er juillet 2025. Ils passent par les plateformes privées.
+
+**Faut-il un bordereau pour évacuer de la terre ?** Pas de bordereau réglementé pour une terre saine. Demandez quand même un bon de dépôt ou de pesée. Les terres dangereuses ou amiantées, elles, en exigent un.
+
+**Que faire d'une terre qui sent l'hydrocarbure ?** Ne la mélangez pas au reste. Faites-la analyser : elle part dans une filière de terres polluées, avec un prix et des documents différents.
+
+**Qu'est-ce qu'une ISDI ?** Une installation de stockage de déchets inertes. Elle reçoit des matériaux qui ne pourrissent pas et ne polluent pas : terre, pierre, béton, tuiles.
+
 ### Pente d'une canalisation d'évacuation : calcul, 1 à 3 cm/m
 URL : https://stp-terrassement.com/blog/pente-canalisation-evacuation-calcul.html · mise à jour : 2026-12-05
 
@@ -1110,7 +1129,7 @@ URL : https://stp-terrassement.com/blog/pente-canalisation-evacuation-calcul.htm
 **1 % et 1 cm par mètre, est-ce la même pente ?** Oui. Une pente de 1 % fait descendre le tuyau de 1 cm par mètre de longueur ; 3 % correspondent à 3 cm par mètre, soit 30 cm sur 10 m.
 
 ### Permis de démolir 2027 : Cerfa 13405, démarches et délais
-URL : https://stp-terrassement.com/blog/permis-demolir-guide.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/permis-demolir-guide.html · mise à jour : 2026-12-07
 
 **Le permis de démolir est-il obligatoire ?** Pas partout. Il est obligatoire dans les communes ayant instauré cette procédure, dans les secteurs sauvegardés, ZPPAUP, AVAP, et pour certains bâtiments protégés.
 
@@ -1187,7 +1206,7 @@ URL : https://stp-terrassement.com/blog/preparer-acces-chantier-mini-pelle.html 
 **Qui repère les réseaux enterrés avant le passage de la pelle ?** Les exploitants indiquent leurs réseaux en réponse à la DT-DICT. Les réseaux privés du jardin, comme l'arrosage, l'éclairage ou l'alimentation du portail, ne figurent sur aucun plan : c'est au propriétaire de les signaler.
 
 ### Prix Assainissement Non Collectif (ANC) 2027 | Tarifs
-URL : https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-assainissement-non-collectif.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'un assainissement non collectif en 2027 ?** Le prix d'un assainissement non collectif complet posé se situe entre 6 000 et 12 000 euros TTC en 2027. Une fosse toutes eaux avec épandage coûte 6 000 à 10 000 euros, un filtre compact (fosse comprise) 8 000 à 12 000 euros et une micro-station agréée de 5 EH 7 000 à 11 000 euros, plus 200 à 400 euros d'alimentation électrique, hors étude de sol et terrassement complexe.
 
@@ -1255,7 +1274,7 @@ URL : https://stp-terrassement.com/blog/prix-decaissement-terrain.html · mise �
 **Peut-on garder la terre sur place ?** Oui, si le terrain permet de l'étaler ou de créer un modelé. C'est la première économie : l'évacuation représente souvent plus de la moitié du prix.
 
 ### Prix Décapage Terre Végétale au m² 2027 | Tarifs
-URL : https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html · mise à jour : 2026-12-07
 
 **Quel est le prix du décapage de terre végétale au m² en 2027 ?** Le décapage simple de terre végétale coûte entre 2 et 6 euros le m² en 2027, hors stockage et évacuation. Le prix dépend de l'épaisseur à retirer (15 à 40 cm), de la surface du chantier et de la nature du sol. À Aix-en-Provence et en PACA, comptez plutôt 3 à 6 €/m² sur les terrains caillouteux.
 
@@ -1274,7 +1293,7 @@ URL : https://stp-terrassement.com/blog/prix-decapage-terre-vegetale.html · mis
 **Quels engins sont utilisés pour le décapage de terre végétale ?** Pour les surfaces courantes, on utilise une pelle mécanique ou une mini-pelle équipée d'un godet de curage. Pour les grandes surfaces (plus de 2000 m²), une chargeuse ou un bulldozer décape rapidement de larges bandes. Le choix de l'engin dépend de la surface, de l'accessibilité et de la nature du sol.
 
 ### Prix Démolition Dalle Béton au m² | Tarifs 2027
-URL : https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html · mise à jour : 2026-12-07
 
 **Quel est le prix de démolition d'une dalle béton au m² ?** Comptez 25 à 40 €/m² pour une dalle non armée de 8 à 12 cm et 50 à 80 €/m² pour une dalle armée de 15 à 20 cm ; au-delà de 20 cm ou fortement armée, le prix est établi sur devis. L'évacuation des gravats est en supplément (25 à 35 €/m³ à moins de 10 km).
 
@@ -1316,7 +1335,7 @@ URL : https://stp-terrassement.com/blog/prix-demolition-mur.html · mise à jour
 **Que doit contenir un devis de démolition de mur ?** Des lignes séparées pour la démolition, la fondation, l'évacuation et la remise en état, avec les quantités en m², ml et m³, le taux de TVA et la destination des gravats. Dans un bâtiment d'avant juillet 1997, il tient compte du repérage amiante.
 
 ### Prix enrobé au m² 2027 : tarifs + 2 exemples de devis
-URL : https://stp-terrassement.com/blog/prix-enrobe-m2.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-enrobe-m2.html · mise à jour : 2026-12-07
 
 **Quel est le prix de l'enrobé au m² en 2027 ?** L'enrobé à chaud noir coûte 30 à 55 €/m² posé (TTC, environ 5 cm), l'enrobé coloré 45 à 75 €/m². La préparation du terrain (décaissement, évacuation, grave compactée) s'ajoute.
 
@@ -1331,7 +1350,7 @@ URL : https://stp-terrassement.com/blog/prix-enrobe-m2.html · mise à jour : 20
 **Combien de temps dure un enrobé ?** Un enrobé à chaud bien posé sur une structure saine dure 15 à 25 ans ; un entretien régulier (colmatage des fissures) prolonge sa durée de vie.
 
 ### Prix de l'enrochement à la tonne en 2027 : pierre et pose
-URL : https://stp-terrassement.com/blog/prix-enrochement-tonne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-enrochement-tonne.html · mise à jour : 2026-12-07
 
 **Combien coûte une tonne d'enrochement en 2027 ?** Notre grille chiffre l'enrochement fourni et posé à 150 à 250 € le m² de parement. Comme 1 m² de parement pèse 1,5 à 2 tonnes de pierre, cela revient à environ 75 à 167 € la tonne posée (150 ÷ 2 et 250 ÷ 1,5), pierre, transport et pose compris. Le prix de la pierre seule, départ carrière, et celui du transport dépendent de la carrière et de l'accès : ils sont chiffrés sur devis. L'écart entre le prix de la pierre et le prix posé s'explique par le transport et par le temps de pelle : une pose soignée avance bloc par bloc.
 
@@ -1348,7 +1367,7 @@ URL : https://stp-terrassement.com/blog/prix-enrochement-tonne.html · mise à j
 **Un enrochement à chiffrer ?** STP Terrassement réalise les enrochements de soutènement et paysagers dans les Bouches-du-Rhône. Nous chiffrons la pierre, le transport et la pose séparément, pour que vous sachiez ce que vous payez.
 
 ### Prix Évacuation Gravats & Déblais 2027 | Tarifs au m³
-URL : https://stp-terrassement.com/blog/prix-evacuation-gravats.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-evacuation-gravats.html · mise à jour : 2026-12-07
 
 **Quel est le prix de l'évacuation des gravats au m³ en 2027 ?** En 2027, comptez entre 25 et 35 €/m³ pour une décharge à moins de 10 km, 30 à 45 €/m³ entre 10 et 25 km, et 40 à 60 €/m³ au-delà de 25 km. Ces prix sont tout compris : chargement, transport en camion et taxe de décharge de l'ISDI (4 à 12 €/t), qui en fait partie et ne s'ajoute pas. Pour de la terre mêlée de gravats, comptez 45 à 75 €/m³.
 
@@ -1413,7 +1432,7 @@ URL : https://stp-terrassement.com/blog/prix-goudronnage-allee.html · mise à j
 **Faut-il une autorisation pour goudronner son allée ?** En général non pour une allée privée, mais le plan local d'urbanisme de la commune peut limiter les surfaces imperméabilisées. Si l'allée débouche sur la voie publique, la création d'un accès demande une permission de voirie en mairie.
 
 ### Prix Nivellement de Terrain au m² 2027 | Guide & Tarifs
-URL : https://stp-terrassement.com/blog/prix-nivellement-terrain.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-nivellement-terrain.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'un nivellement de terrain au m² en 2027 ?** Le prix d'un nivellement de terrain se situe entre 3 et 8 €/m² pour un simple aplanissement de sol meuble, 10 à 25 €/m² avec décaissement et 15 à 40 €/m² pour un terrain en pente nécessitant des opérations de déblai-remblai. En PACA, les sols calcaires et caillouteux tirent ces tarifs vers le haut.
 
@@ -1447,7 +1466,7 @@ URL : https://stp-terrassement.com/blog/prix-paves-autobloquants-m2.html · mise
 **Les pavés autobloquants sont-ils perméables ?** Les modèles standards laissent passer un peu d'eau par les joints. Si le PLU impose une surface perméable, il faut des pavés drainants, chiffrés sur devis.
 
 ### Prix Puits Perdu (Puisard) 2027 | Tarifs & Installation
-URL : https://stp-terrassement.com/blog/prix-puits-perdu.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-puits-perdu.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'un puits perdu en 2027 ?** Le prix d'un puits perdu se situe entre 1 500 et 3 000 euros TTC pour un puisard busé standard de Ø1 m, pose et terrassement compris. Pour un ouvrage de gros volume ou un massif drainant, comptez 3 000 à 5 000 euros selon le dimensionnement et la nature du sol.
 
@@ -1500,7 +1519,7 @@ URL : https://stp-terrassement.com/blog/prix-raccordement-enedis.html · mise à
 **Pourquoi le raccordement coûte-t-il plus cher en région d'Aix-en-Provence ?** La part Enedis dépend surtout de la distance au réseau, mais la tranchée sur parcelle est plus chère en PACA à cause de la roche calcaire dure. Le recours à un brise-roche hydraulique (BRH) pour ouvrir la tranchée fait passer le prix au mètre linéaire de 25 - 35 € en terre ordinaire à 40 - 70 € en sol rocheux, soit 60 à 100 % de plus.
 
 ### Prix Remblai Terrain au m³ 2027 | Remblaiement & Apport
-URL : https://stp-terrassement.com/blog/prix-remblai-terrain.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-remblai-terrain.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'un remblai de terrain au m³ en 2027 ?** Le prix d'un remblai de terrain se situe entre 15 et 45 €/m³ fourni-livré en 2027, selon le matériau choisi. La terre de remblai coûte 15 à 35 €/m³, le tout-venant 0/80 entre 20 et 40 €/m³. En ajoutant la mise en oeuvre et le compactage, comptez 30 à 70 €/m³ posé en région PACA.
 
@@ -1534,7 +1553,7 @@ URL : https://stp-terrassement.com/blog/prix-terrassement-m2.html · mise à jou
 **Le terrassement est-il plus cher en Provence ?** Le prix au m³ est le même partout dans le département ; ce qui change, c'est la ligne qui s'applique. Les sols calcaires d'Aix et de Marseille font souvent passer une fouille de 25 à 40 €/m³ (sol meuble) à 50 à 90 €/m³ (brise-roche).
 
 ### Prix terrassement piscine 8x4 : 2 500 à 5 000 € (2027)
-URL : https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.html · mise à jour : 2026-12-07
 
 **Quel est le prix du terrassement d'une piscine 6x3 ?** Le terrassement d'une piscine 6x3 m coûte entre 1 500 et 3 000 € en sol meuble, et 3 000 à 6 500 € en sol rocheux (brise-roche nécessaire). Le volume excavé est d'environ 40 à 50 m³, évacuation des terres en supplément (25 à 35 €/m³ pour une décharge à moins de 10 km, taxe de décharge comprise).
 
@@ -1549,7 +1568,7 @@ URL : https://stp-terrassement.com/blog/prix-terrassement-piscine-dimensions.htm
 **L'évacuation des terres est-elle comprise dans le prix ?** Rarement. L'évacuation en décharge agréée coûte 25 à 35 €/m³ pour une décharge à moins de 10 km, chargement, camion et taxe de décharge compris. Pour une piscine 8x4 (95 à 100 m³ foisonnés), comptez 2 400 à 3 500 € supplémentaires si aucune réutilisation sur place n'est possible. Pour vérifier les règles applicables : les règles d'urbanisme pour une piscine sur Service-Public.fr et la carte des risques de votre parcelle sur Géorisques.
 
 ### Prix terrassement rocheux 2027 : BRH, calcaire, 50 à 90 €/m³
-URL : https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html · mise à jour : 2026-12-07
 
 **Comment savoir si mon terrain est rocheux avant les travaux ?** Trois indices : les affleurements visibles sur la parcelle ou chez les voisins, la carte géologique du BRGM consultable en ligne, et surtout un sondage à la pelle mécanique. En Provence, la roche peut apparaître à 40 cm sous une pelouse parfaitement plane.
 
@@ -1562,7 +1581,7 @@ URL : https://stp-terrassement.com/blog/prix-terrassement-rocheux-brh.html · mi
 **La roche excavée a-t-elle une valeur ?** Le calcaire propre se revend rarement mais se réutilise très bien : concassé en 0/80 pour les plateformes, en blocs pour un enrochement. Sur un chantier de sous-sol, cette réutilisation économise couramment 2 000 à 4 000 € d'évacuation et d'achat de matériaux.
 
 ### Prix Tranchée au Mètre Linéaire 2027 | Tarifs Réseaux VRD
-URL : https://stp-terrassement.com/blog/prix-tranchee-ml.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-tranchee-ml.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'une tranchée au mètre linéaire en 2027 ?** Le prix d'une tranchée se situe entre 15 et 90 €/ml TTC en 2027, selon la profondeur (de 0,50 m à 1,20 m) et la nature du sol. En sol meuble comptez 15 à 30 €/ml, en terre ordinaire 25 à 45 €/ml (25 à 35 €/ml à 0,80 m), et en sol calcaire ou rocheux de 30 €/ml à 0,50 m jusqu'à 90 €/ml à 1,20 m (40 à 70 €/ml à 0,80 m) en raison du recours au brise-roche hydraulique fréquent en PACA.
 
@@ -1617,7 +1636,7 @@ URL : https://stp-terrassement.com/blog/rabotage-enrobe-prix.html · mise à jou
 **Un enrobé fatigué à reprendre ?** STP Terrassement rabote et refait les allées et cours en enrobé dans les Bouches-du-Rhône. Nous venons regarder avant de chiffrer : parfois une simple recharge suffit et coûte deux fois moins cher.
 
 ### Raccordement tout-à-l'égout : prix 2027 + exemple de devis
-URL : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html · mise à jour : 2026-12-07
 
 **Combien coûte un raccordement au tout-à-l'égout ?** Le budget complet se situe entre 6 000 et 16 000 € en 2027 : partie privée de 3 000 à 9 000 €, branchement public de 1 500 à 4 000 € réalisé par l'exploitant sur devis, et PFAC de 30 € par m² de surface de plancher dans la Métropole Aix-Marseille-Provence.
 
@@ -1636,7 +1655,7 @@ URL : https://stp-terrassement.com/blog/raccordement-tout-egout-prix.html · mis
 **Peut-on raccorder les eaux pluviales au tout-à-l'égout ?** Non sur un réseau séparatif : les eaux pluviales sont infiltrées sur la parcelle, stockées ou dirigées vers un réseau pluvial. Le règlement du service assainissement précise la règle de votre rue.
 
 ### Prix Cuve Récupération Eau de Pluie 2027 | Enterrée
-URL : https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'une cuve de récupération d'eau de pluie enterrée en 2027 ?** Une cuve enterrée posée coûte entre 3 000 et 5 000 € pour 3 000 L, et de 6 000 à 12 000 € pour 7 500 à 10 000 L, pose et terrassement compris. Le matériau (polyéthylène ou béton) et l'accessibilité du chantier font varier la facture finale.
 
@@ -1655,7 +1674,7 @@ URL : https://stp-terrassement.com/blog/recuperation-eau-pluie-prix.html · mise
 **L'installation d'une cuve d'eau de pluie est-elle rentable en PACA ?** Avec les restrictions d'eau et les arrêtés sécheresse fréquents l'été en Provence, une cuve enterrée sécurise l'arrosage et réduit la facture d'eau. Le retour sur investissement varie de 8 à 15 ans pour l'arrosage seul, et se réduit nettement avec les usages intérieurs (WC, lave-linge).
 
 ### Chemin d'accès raviné par la pluie : réparer, prix 2027
-URL : https://stp-terrassement.com/blog/reparer-chemin-acces-ravine.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/reparer-chemin-acces-ravine.html · mise à jour : 2026-12-07
 
 **Combien coûte la réparation d'un chemin d'accès raviné ?** Un simple rechargement en empierrement compacté coûte 25 à 45 €/m² dans notre grille 2027. Une reprise complète revient à environ 83 € HT/m² sans revêtement sur notre devis type de Cabriès, et de 60 € HT/m² (494 m²) à environ 123 € HT/m² (45 m²) avec un enrobé.
 
@@ -1670,7 +1689,7 @@ URL : https://stp-terrassement.com/blog/reparer-chemin-acces-ravine.html · mise
 **Faut-il mettre de l'enrobé sur un chemin raviné ?** Seulement sur une structure saine : l'enrobé à chaud coûte 30 à 55 €/m² posé, hors préparation. Posé sur un chemin creusé ou mal drainé, il se fissure et se déforme. Il ruisselle aussi davantage : il faut prévoir où va l'eau.
 
 ### Revêtement allée carrossable : comparatif et prix 2027
-URL : https://stp-terrassement.com/blog/revetement-allee-carrossable.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/revetement-allee-carrossable.html · mise à jour : 2026-12-07
 
 **Quelle différence entre une allée carrossable et une allée piétonne ?** L'épaisseur de la structure. Une allée piétonne se contente de 10 à 15 cm de fondation ; une allée carrossable en demande 15 à 25 cm de grave compactée sous le revêtement, pour répartir la charge du véhicule sans poinçonner le sol.
 
@@ -1740,7 +1759,7 @@ URL : https://stp-terrassement.com/blog/terrassement-garage-guide.html · mise �
 **Un garage en plus ajoute-t-il de la valeur à la maison ?** Oui, un garage double augmente en moyenne la valeur de 5 à 12 % selon la région et la qualité de l'ouvrage.
 
 ### Terrassement Maison Individuelle : Étapes & Prix 2027
-URL : https://stp-terrassement.com/blog/terrassement-maison-individuelle-guide.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/terrassement-maison-individuelle-guide.html · mise à jour : 2026-12-07
 
 **Combien coûte le terrassement d'une maison individuelle en 2027 ?** Le terrassement complet d'une maison individuelle coûte entre 5 000 et 18 000 euros en 2027, selon la surface d'emprise au sol, la nature du terrain et la complexité du projet. En région PACA, les sols calcaires peuvent augmenter le budget de 20 à 40 %.
 
@@ -1801,7 +1820,7 @@ URL : https://stp-terrassement.com/blog/terrassement-sous-sol-prix.html · mise 
 **Un sous-sol ou un vide sanitaire : que choisir en PACA ?** En région rocheuse comme Aix-en-Provence, le terrassement d'un sous-sol au BRH coûte cher. Si vous n'avez pas besoin d'un volume habitable enterré, un vide sanitaire est une alternative bien plus économique : excavation réduite, pas de soutènement profond ni de cuvelage lourd.
 
 ### Terrassement Terrain en Pente : Techniques & Solutions
-URL : https://stp-terrassement.com/blog/terrassement-terrain-en-pente.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/terrassement-terrain-en-pente.html · mise à jour : 2026-12-07
 
 **Comment terrasser un terrain en pente ?** Par gradins successifs du haut vers le bas, avec stabilisation de chaque palier par mur ou talus, et drainage systématique derrière chaque ouvrage.
 
@@ -1854,7 +1873,7 @@ URL : https://stp-terrassement.com/blog/viabilisation-terrain-constructible.html
 ## Pages de référence
 
 ### Tarifs terrassement 2027 : grille de prix, Bouches-du-Rhône
-URL : https://stp-terrassement.com/tarifs-terrassement-2026.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/tarifs-terrassement-2026.html · mise à jour : 2026-12-07
 
 **Les prix de cette grille sont-ils HT ou TTC ?** Toutes taxes comprises pour un particulier, sauf mention HT dans la ligne. La TVA est de 20 % sur le terrassement d'une construction neuve et de 10 % sur certains travaux d'amélioration d'un logement de plus de deux ans : le devis précise toujours le taux applicable.
 
@@ -1882,7 +1901,7 @@ URL : https://stp-terrassement.com/realisations.html · mise à jour : 2026-12-0
 URL : https://stp-terrassement.com/zones-intervention.html · mise à jour : 2026-12-05
 
 ### Devis terrassement : 7 exemples chiffrés + demande 24 h
-URL : https://stp-terrassement.com/devis-gratuit.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/devis-gratuit.html · mise à jour : 2026-12-07
 
 **Un devis de terrassement est-il vraiment gratuit ?** Oui, chez STP Terrassement le devis et la visite technique sur votre terrain sont gratuits et sans engagement. Un devis n'est payant que si l'entreprise l'annonce explicitement avant de le réaliser, ce qui arrive surtout quand il demande une étude technique poussée.
 
@@ -1913,7 +1932,7 @@ URL : https://stp-terrassement.com/contact.html · mise à jour : 2026-12-05
 URL : https://stp-terrassement.com/qui-sommes-nous.html · mise à jour : 2026-12-05
 
 ### Vérifier un devis de terrassement : les 15 points à contrôler
-URL : https://stp-terrassement.com/verifier-devis-terrassement.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/verifier-devis-terrassement.html · mise à jour : 2026-12-07
 
 **Comment savoir si un devis de terrassement est correct ?** Vérifiez que chaque poste porte une quantité, une unité et un prix unitaire, que l'évacuation des terres a sa ligne avec sa destination, que l'assurance décennale couvre bien le terrassement, et que la TVA, le délai, la validité et l'acompte sont écrits.
 
@@ -1927,6 +1946,104 @@ URL : https://stp-terrassement.com/verifier-devis-terrassement.html · mise à j
 
 **STP Terrassement peut-il relire un devis d'une autre entreprise ?** Oui, gratuitement : envoyez une photo ou le PDF du devis par WhatsApp au 07 45 14 20 49. Nous vous disons s'il manque une ligne ou une mention, sans juger le prix d'un confrère.
 
+### Calculateurs de terrassement, VRD et enrobé gratuits
+URL : https://stp-terrassement.com/outils.html · mise à jour : 2026-12-07
+
+**Les outils sont-ils gratuits ?** Oui, sans inscription. Le calcul se fait dans votre navigateur : rien ne nous est envoyé tant que vous ne remplissez pas le formulaire de devis.
+
+**D'où viennent les prix ?** De notre grille de tarifs pour les Bouches-du-Rhône. Chaque résultat montre ses quantités et ses prix unitaires.
+
+**Puis-je les mettre sur mon site ?** Oui. Sous chaque outil, « Intégrer à mon site » donne un code à coller.
+
+**Les calculateurs remplacent-ils un devis ?** Non. Ils donnent un ordre de grandeur à partir de dimensions et de prix moyens. L'accès, le sol réel, la pente et les réseaux changent le prix : seul un devis après visite engage l'entreprise.
+
+**Puis-je imprimer le résultat ?** Oui. « Imprimer ou PDF » sort une feuille avec vos dimensions, les quantités et le budget. Choisissez « Enregistrer au format PDF » dans la fenêtre d'impression pour garder un fichier.
+
+**Que deviennent les données que je saisis ?** Elles restent dans votre navigateur. Si vous cliquez sur « Recevoir un devis précis », le récapitulatif est recopié dans le formulaire : vous pouvez le modifier ou l'effacer avant l'envoi.
+
+### Quel cerfa pour mes travaux ? Assistant et pièces à joindre
+URL : https://stp-terrassement.com/assistant-demarches-travaux.html · mise à jour : 2026-12-07
+
+**Quel cerfa pour une déclaration préalable ?** Le 16702 pour une construction ou des travaux (piscine, clôture, mur), le 16703 pour un aménagement (terrassement, parking).
+
+**Quelle pièce est toujours demandée ?** Le plan de situation, DP1. Les autres dépendent du projet.
+
+**Combien de temps faut-il attendre ?** Un mois pour une déclaration préalable, deux mois pour un permis de maison ou de démolir. Un mois de plus en secteur protégé.
+
+**Quel cerfa pour un terrassement ?** Le 16703, si le terrassement dépasse 2 m de hauteur ou de profondeur sur 100 m² ou plus. En dessous, le code de l'urbanisme ne demande aucun dossier, sous réserve du PLU.
+
+**Quel cerfa pour une piscine ?** Le 16702 pour un bassin de plus de 10 m² et jusqu'à 100 m², sans abri ou avec un abri de 1,80 m au plus. Au-delà de 100 m², ou avec un abri plus haut sur un bassin de plus de 10 m², il faut un permis de construire.
+
+**Quel cerfa pour démolir ?** Le 13405, permis de démolir, si la commune l'impose ou si le bâtiment est en secteur protégé. La mairie vous dit si votre adresse est concernée.
+
+**Puis-je commencer sans réponse de la mairie ?** Pour une déclaration préalable ou un permis courant, l'absence de réponse à la fin du délai vaut en général accord. Demandez alors un certificat à la mairie. Dans certains secteurs protégés, le silence vaut refus.
+
+### Mur de clôture ou de soutènement : hauteur et autorisation
+URL : https://stp-terrassement.com/mur-cloture-regles-hauteur.html · mise à jour : 2026-12-07
+
+**Un mur de soutènement demande-t-il une autorisation ?** Non, quelle que soit sa hauteur, sauf en secteur protégé. Il doit vraiment retenir des terres.
+
+**À partir de quelle hauteur déclarer un mur de clôture ?** À partir de 2 m partout. En dessous, seulement si la commune l'a décidé ou en secteur protégé.
+
+**Qui fixe la hauteur maximale ?** Le PLU de la commune, puis le règlement du lotissement.
+
+**Puis-je construire un mur de soutènement de 3 m sans autorisation ?** Le code de l'urbanisme ne demande pas de dossier hors secteur protégé. Le PLU peut limiter la hauteur, et un mur de 3 m se calcule : étude de sol, note de calcul et drainage.
+
+**Comment mesurer la hauteur d'un mur sur un terrain en pente ?** Le PLU le précise souvent : depuis le terrain naturel avant travaux, au point le plus bas. Faites une coupe et demandez à la mairie d'où elle compte.
+
+**Le voisin doit-il donner son accord pour un mur ?** Pas si le mur est construit entièrement chez vous, fondations comprises. Sur la limite même, il faut son accord.
+
+**Qui entretient un mur de soutènement entre deux terrains ?** En général, le propriétaire des terres retenues, car le mur lui profite. Les titres de propriété peuvent dire autre chose.
+
+### Notice descriptive de terrassement : générateur et exemple
+URL : https://stp-terrassement.com/notice-descriptive-declaration-prealable.html · mise à jour : 2026-12-07
+
+**Quand la notice est-elle obligatoire ?** Dans un permis de construire une maison : c'est la pièce PCMI4. En déclaration préalable, la notice DP11 ne concerne que certains secteurs protégés.
+
+**Que doit-elle dire ?** L'état du terrain, le projet, les mouvements de terre, les matériaux, l'eau de pluie et la végétation.
+
+**Quelle longueur ?** Une page suffit pour un terrassement de maison.
+
+**Qui peut écrire la notice descriptive ?** Vous-même, votre architecte ou votre constructeur. Aucun diplôme n'est exigé pour la rédiger.
+
+**La notice engage-t-elle le demandeur ?** Oui. L'autorisation est donnée sur la base du dossier : des matériaux ou des hauteurs différents peuvent être considérés comme non conformes.
+
+**Mes données sont-elles enregistrées par le générateur ?** Non. Le texte s'écrit dans votre navigateur. Copiez-le avant de fermer la page.
+
+### DT-DICT : qui déclare, délais et étapes avant de creuser
+URL : https://stp-terrassement.com/assistant-dt-dict.html · mise à jour : 2026-12-07
+
+**Qui fait la DT et la DICT ?** Le client fait la DT, même s'il est particulier. L'entreprise qui creuse fait la DICT.
+
+**Combien de temps faut-il prévoir ?** 9 jours pour la DT et 7 jours pour la DICT, déclarées en ligne, jours fériés non compris.
+
+**Où déclarer ?** Sur declarermonchantier.fr pour un particulier, ou sur le guichet unique des réseaux. La consultation est gratuite.
+
+**Un particulier doit-il faire une DT-DICT pour une petite tranchée ?** Oui. Il n'existe pas de dispense générale pour les particuliers. Sont dispensés les travaux sans effet sur le sol et le labour agricole de 40 cm au plus.
+
+**La déclaration est-elle payante ?** La consultation du guichet unique est gratuite. Pour un particulier, declarermonchantier.fr l'est aussi. Méfiez-vous des sites privés qui facturent la démarche sans le dire clairement.
+
+**Que faire en cas d'urgence, comme une fuite ?** Une procédure d'avis de travaux urgents existe pour les travaux imprévus et nécessaires à la sécurité. Elle suppose un ordre écrit et l'information des exploitants.
+
+**Que faire si la pelle touche un câble ?** Arrêtez l'engin, éloignez tout le monde, prévenez l'exploitant indiqué sur la réponse à la DICT. Pour le gaz, appelez le 18 ou le 112 depuis un endroit éloigné. Ne rebouchez pas.
+
+### Dossier SPANC : pièces, étapes et contrôle avant remblai
+URL : https://stp-terrassement.com/dossier-spanc-assainissement.html · mise à jour : 2026-12-07
+
+**Quand déposer le dossier SPANC ?** Avant les travaux, et avant le permis pour une maison neuve : l'attestation du SPANC se joint au dossier.
+
+**Combien de contrôles ?** Deux : le projet sur plan, puis l'installation posée, avant le remblai.
+
+**L'étude de filière est-elle obligatoire ?** Pas partout : c'est le règlement du SPANC qui le dit. Beaucoup de services la demandent.
+
+**Qui est mon SPANC dans le pays d'Aix ?** Le service dépend de la Métropole Aix-Marseille-Provence ou de son exploitant, selon la commune. La mairie vous donne le bon contact.
+
+**Que se passe-t-il si je remblaie avant le contrôle ?** Le SPANC ne peut plus vérifier la pose. Il peut demander de rouvrir la fouille ou rendre un avis défavorable.
+
+**J'achète une maison dont la fosse n'est pas conforme : quel délai ?** Les travaux sont à faire dans l'année qui suit la signature de l'acte de vente. Faites chiffrer la mise aux normes avant de négocier.
+
+**Faut-il une autorisation d'urbanisme pour changer une fosse ?** Pour le remplacement seul, le dossier va au SPANC, pas au service d'urbanisme. Vérifiez en mairie si le terrain est en secteur protégé.
+
 ## Pages par commune (réponses « En bref »)
 
 ### Assainissement individuel Aix-en-Provence : devis 24 h
@@ -1939,7 +2056,7 @@ URL : https://stp-terrassement.com/assainissement-individuel-aix-en-provence.htm
 **Qu'est-ce que le SPANC et quelles sont ses obligations ?** Le SPANC contrôle les installations d'assainissement individuel : conception, réalisation et fonctionnement périodique. Un avis favorable est obligatoire pour la mise en service. Lors d'une vente, le diagnostic ANC est obligatoire.
 
 ### Bordures T2 & caniveaux Aix-en-Provence : devis 24 h
-URL : https://stp-terrassement.com/bordures-caniveaux-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/bordures-caniveaux-aix-en-provence.html · mise à jour : 2026-12-07
 
 **Quelle est la différence entre une bordure T2 et une bordure T3 ?** La bordure T2 mesure 1 mètre de long, 15 cm de large et 25 cm de haut. C'est la plus utilisée pour les allées résidentielles et les séparations de voirie.
 

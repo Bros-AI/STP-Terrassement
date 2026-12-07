@@ -93,7 +93,7 @@
         "@id": "https://stp-terrassement.com/#organization"
       },
       "datePublished": "2026-06-24",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-07",
       "image": {
         "@type": "ImageObject",
         "url": "https://stp-terrassement.com/images/illustrations/comment-calculer-volume-terrassement-1600.webp",
@@ -387,7 +387,9 @@
 <ol>
 <li><a href="#la-formule-de-base-du-cubage-de-terrassement">Comment calculer un volume de terrassement&nbsp;?</a></li>
 <li><a href="#le-foisonnement-le-piege-n-1-du-calcul-de-volume">Le foisonnement : le piège n°1 du calcul de volume</a></li>
-<li><a href="#calculateur-de-cubage-et-de-foisonnement">Calculateur de cubage et de foisonnement</a></li>
+
+<li><a href="#outil-cubage">Calculateur de cubage et de foisonnement</a></li>
+<li><a href="#outil-foisonnement">Convertisseur de foisonnement</a></li>
 <li><a href="#exemple-de-chantier-chiffre-une-plateforme-a-simiane-collong">Exemple de chantier chiffré : une plateforme à Simiane-Collongue</a></li>
 <li><a href="#convertir-les-m-en-tonnes-et-en-nombre-de-bennes">Convertir les m³ en tonnes et en nombre de bennes</a></li>
 <li><a href="#du-volume-au-budget-pourquoi-le-cubage-pilote-le-devis">Du volume au budget : pourquoi le cubage pilote le devis</a></li>
@@ -463,48 +465,41 @@
                     </table>
 
                     
-<p>Ces montants se lisent avec notre <a href="../tarifs-terrassement-2026.html">grille de tarifs terrassement 2027</a>, qui réunit sur une page les prix des autres postes d'un chantier.</p>
-<!-- base-prix:start --><p class="u-muted base-prix">Grille vérifiée en novembre 2026, appliquée à nos devis pour les chantiers 2027. Détail poste par poste&nbsp;: <a href="../tarifs-terrassement-2026.html">grille de tarifs 2027</a>.</p><!-- base-prix:end --><p>En région PACA, et particulièrement autour d'<strong>Aix-en-Provence</strong>, les sols calcaires sont fréquents : leur coefficient élevé (1,50) gonfle fortement le volume à transporter, d'où l'intérêt d'un <a href="etude-sol-g1-g2.html">diagnostic de sol G1/G2</a> en amont pour anticiper le bon coefficient.</p>
+<p>Ces montants se lisent avec notre <a href="../tarifs-terrassement-2026.html">grille de tarifs terrassement 2027</a>, qui réunit sur une page les prix des autres postes d'un chantier.</p><p>En région PACA, et particulièrement autour d'<strong>Aix-en-Provence</strong>, les sols calcaires sont fréquents : leur coefficient élevé (1,50) gonfle fortement le volume à transporter, d'où l'intérêt d'un <a href="etude-sol-g1-g2.html">diagnostic de sol G1/G2</a> en amont pour anticiper le bon coefficient.</p>
 
                     <h3>Le tassement du remblai : le coefficient inverse</h3>
                     <p>Pour le <strong>remblai</strong>, le phénomène s'inverse. Un matériau d'apport, une fois mis en place et compacté par couches, perd du volume : c'est le tassement. On applique alors un coefficient compris entre 0,85 et 0,90. Autrement dit, pour obtenir 100 m³ de remblai compacté en place, il faut commander environ 110 à 120 m³ de matériau livré, car une partie du volume « disparaît » au compactage. Oublier ce coefficient, c'est se retrouver avec une plateforme sous-dimensionnée en fin de chantier.</p>
 
-                    <h2 id="calculateur-de-cubage-et-de-foisonnement">Calculateur de cubage et de foisonnement</h2>
-                    <p>Entrez les dimensions de la fouille et la nature du sol : le calculateur donne le volume en place, le volume foisonné à évacuer, le nombre de voyages de camion et une fourchette de budget tirée de notre <a href="../tarifs-terrassement-2026.html">grille de tarifs</a>.</p>
-                    <div class="cubage" id="cubage" data-grille="../tarifs.json" role="group" aria-labelledby="calculateur-de-cubage-et-de-foisonnement">
-                        <div class="cubage__fields">
-                            <label for="cubage-longueur">Longueur (m)
-                                <input id="cubage-longueur" type="number" inputmode="decimal" min="0" step="0.1" value="10">
-                            </label>
-                            <label for="cubage-largeur">Largeur (m)
-                                <input id="cubage-largeur" type="number" inputmode="decimal" min="0" step="0.1" value="8">
-                            </label>
-                            <label for="cubage-profondeur">Profondeur (m)
-                                <input id="cubage-profondeur" type="number" inputmode="decimal" min="0" step="0.05" value="0.4">
-                            </label>
-                            <label for="cubage-sol">Nature du sol
-                                <select id="cubage-sol">
-                                    <option data-coef="1.10" data-prestation="Terrassement terrain plat, sol meuble">Sable (coefficient 1,10)</option>
-                                    <option data-coef="1.15" data-prestation="Terrassement terrain plat, sol meuble">Tout-venant / grave (1,15)</option>
-                                    <option data-coef="1.25" data-prestation="Terrassement terrain plat, sol meuble" selected>Terre végétale (1,25)</option>
-                                    <option data-coef="1.30" data-prestation="Terrassement terrain plat, sol meuble">Argile (1,30)</option>
-                                    <option data-coef="1.50" data-prestation="Terrassement sol rocheux (BRH)">Calcaire / roche (1,50)</option>
-                                </select>
-                            </label>
-                        </div>
-                        <div class="cubage__result" aria-live="polite" hidden>
-                            <dl>
-                                <div><dt>Volume en place</dt><dd data-out="place"></dd></div>
-                                <div><dt>Volume foisonné à évacuer (× <span data-out="coef"></span>)</dt><dd data-out="foisonne"></dd></div>
-                                <div><dt>Voyages de camion</dt><dd><span data-out="bennes8"></span> avec une benne de 8 m³, <span data-out="bennes15"></span> avec un 8x4 de 15 m³</dd></div>
-                            </dl>
-                            <p class="cubage__budget" hidden><strong>Budget indicatif : <span data-out="budget"></span></strong><br><span data-out="detail"></span> Terrain plat et accessible ; pente, accès étroit ou décharge éloignée font monter le prix. Ne vaut pas devis.</p>
-                            <p><a class="btn btn-primary" href="../devis-gratuit.html">Recevoir un devis précis sous 24 h</a></p>
-                        </div>
-                        <noscript><p>Le calculateur a besoin de JavaScript. La formule est simple : longueur × largeur × profondeur, multiplié par le coefficient de foisonnement du tableau ci-dessus.</p></noscript>
-                    </div>
+                    <link rel="stylesheet" href="../css/outils.css">
+<!-- outil:cubage -->
+<div class="outil" id="outil-cubage" data-outil="cubage" data-base="../" role="group" aria-labelledby="outil-cubage-t">
+<h2 id="outil-cubage-t" class="outil__titre">Calculateur de cubage et de foisonnement</h2>
+<p class="outil__intro">Entrez la fouille et la nature du sol. Pour un terrain en pente, mettez la profondeur moyenne.</p>
+<div class="outil__champs"><label for="o-cubage-L"><span>Longueur (m)</span><input id="o-cubage-L" name="L" type="number" inputmode="decimal" min="0" step="any" value="10"></label><label for="o-cubage-l"><span>Largeur (m)</span><input id="o-cubage-l" name="l" type="number" inputmode="decimal" min="0" step="any" value="8"></label><label for="o-cubage-p"><span>Profondeur (m)</span><input id="o-cubage-p" name="p" type="number" inputmode="decimal" min="0" step="any" value="0.4"></label><label for="o-cubage-sol"><span>Nature du sol</span><select id="o-cubage-sol" name="sol"><option value="sable">Sable</option><option value="grave">Tout-venant, grave</option><option value="vegetale" selected>Terre végétale</option><option value="argile">Argile</option><option value="roche">Calcaire, roche</option></select></label><label for="o-cubage-d"><span>Distance de la décharge</span><select id="o-cubage-d" name="d"><option value="10" selected>Moins de 10 km</option><option value="25">10 à 25 km</option><option value="plus">Plus de 25 km</option></select></label></div>
+<div class="outil__resultat" aria-live="polite"><dl><div><dt>Volume en place</dt><dd>32 m³</dd></div><div><dt>Volume foisonné à évacuer (× 1,25)</dt><dd>40 m³</dd></div><div><dt>Voyages de camion</dt><dd>5 voyages en benne de 8 m³, 3 en 8x4 de 15 m³</dd></div></dl><p class="outil__budget">Budget indicatif : <strong>1 800 € à 2 700 € TTC</strong></p><ul class="outil__postes"><li>Terrassement : 32 m³ × 25 à 40 € = 800 € à 1 300 €</li><li>Évacuation en décharge : 40 m³ × 25 à 35 € = 1 000 € à 1 400 €</li></ul><p class="outil__note">Terrain plat et accessible : une pente ou un accès étroit font monter le prix.</p><p class="outil__note">Ordre de grandeur tiré de notre <a href="../tarifs-terrassement-2026.html">grille de tarifs</a>, ne vaut pas devis.</p></div>
+<div class="outil__actions"><a class="btn btn-primary" data-act="devis" href="../devis-gratuit.html">Recevoir un devis précis</a><button type="button" data-act="imprimer">Imprimer ou PDF</button><button type="button" data-act="copier">Copier le récapitulatif</button><button type="button" data-act="integrer" aria-expanded="false">Intégrer à mon site</button></div>
+<p class="outil__etat" role="status"></p>
+<div class="outil__embed" hidden><label for="o-cubage-code">Code à coller dans votre page (gratuit)</label><textarea id="o-cubage-code" readonly rows="4">&lt;iframe src=&quot;https://stp-terrassement.com/outils/embed.html?outil=cubage&quot; title=&quot;Calculateur de cubage et de foisonnement&quot; width=&quot;100%&quot; height=&quot;760&quot; style=&quot;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&quot;https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html#outil-cubage&quot; rel=&quot;nofollow&quot;&gt;Calculateur de cubage et de foisonnement : STP Terrassement&lt;/a&gt;&lt;/p&gt;</textarea></div>
+<details class="outil__methode"><summary>Comment c’est calculé</summary><p>Volume en place = longueur × largeur × profondeur. Volume à évacuer = volume en place × coefficient de foisonnement : sable 1,10 ; grave 1,15 ; terre végétale 1,25 ; argile 1,30 ; roche 1,50. On creuse le volume en place, on évacue le volume foisonné : les deux prix au m³ ne s’appliquent pas au même volume.</p></details>
+</div>
+<!-- /outil:cubage -->
+<!-- base-prix:start --><p class="u-muted base-prix">Grille vérifiée en novembre 2026, appliquée à nos devis pour les chantiers 2027. Détail poste par poste&nbsp;: <a href="../tarifs-terrassement-2026.html">grille de tarifs 2027</a>.</p><!-- base-prix:end -->
+<!-- outil:foisonnement -->
+<div class="outil" id="outil-foisonnement" data-outil="foisonnement" data-base="../" role="group" aria-labelledby="outil-foisonnement-t">
+<h2 id="outil-foisonnement-t" class="outil__titre">Convertisseur de foisonnement</h2>
+<p class="outil__intro">Un m³ de déblai n’est pas un m³ de benne, ni un m³ de remblai compacté. Convertissez dans les trois sens.</p>
+<div class="outil__champs"><label for="o-foisonnement-v"><span>Volume connu (m³)</span><input id="o-foisonnement-v" name="v" type="number" inputmode="decimal" min="0" step="any" value="30"></label><label for="o-foisonnement-sens"><span>Ce volume est</span><select id="o-foisonnement-sens" name="sens"><option value="place" selected>En place, dans le sol</option><option value="charge">Chargé, en benne</option><option value="compacte">Compacté, en remblai fini</option></select></label><label for="o-foisonnement-sol" data-si="sens|place|charge"><span>Nature du sol</span><select id="o-foisonnement-sol" name="sol"><option value="sable">Sable</option><option value="grave">Tout-venant, grave</option><option value="vegetale">Terre végétale</option><option value="argile" selected>Argile</option><option value="roche">Calcaire, roche</option></select></label></div>
+<div class="outil__resultat" aria-live="polite"><dl><div><dt>Volume en place</dt><dd>30 m³</dd></div><div><dt>Volume chargé (× 1,3)</dt><dd>39 m³</dd></div><div><dt>Poids approximatif</dt><dd>59 à 70 t</dd></div></dl></div>
+<div class="outil__actions"><a class="btn btn-primary" data-act="devis" href="../devis-gratuit.html">Recevoir un devis précis</a><button type="button" data-act="imprimer">Imprimer ou PDF</button><button type="button" data-act="copier">Copier le récapitulatif</button><button type="button" data-act="integrer" aria-expanded="false">Intégrer à mon site</button></div>
+<p class="outil__etat" role="status"></p>
+<div class="outil__embed" hidden><label for="o-foisonnement-code">Code à coller dans votre page (gratuit)</label><textarea id="o-foisonnement-code" readonly rows="4">&lt;iframe src=&quot;https://stp-terrassement.com/outils/embed.html?outil=foisonnement&quot; title=&quot;Convertisseur de foisonnement&quot; width=&quot;100%&quot; height=&quot;760&quot; style=&quot;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&quot;https://stp-terrassement.com/blog/comment-calculer-volume-terrassement.html#outil-foisonnement&quot; rel=&quot;nofollow&quot;&gt;Convertisseur de foisonnement : STP Terrassement&lt;/a&gt;&lt;/p&gt;</textarea></div>
+<details class="outil__methode"><summary>Comment c’est calculé</summary><p>Volume chargé = volume en place × coefficient de foisonnement du sol. Remblai compacté = volume livré × 0,85 à 0,90. Poids = volume chargé × densité du matériau en vrac (1,3 à 1,5 t/m³ pour la terre végétale, 1,5 à 1,8 pour l’argile humide, 1,8 à 2,0 pour la grave, 2,2 à 2,5 pour la roche concassée).</p></details>
+</div>
+<!-- /outil:foisonnement -->
 
-                    <h2 id="exemple-de-chantier-chiffre-une-plateforme-a-simiane-collong">Exemple de chantier chiffré : une plateforme à Simiane-Collongue</h2>
+<h2 id="exemple-de-chantier-chiffre-une-plateforme-a-simiane-collong">Exemple de chantier chiffré : une plateforme à Simiane-Collongue</h2>
                     <p>Prenons un cas concret pour appliquer toutes ces notions. Un client souhaite créer une <strong>plateforme de 10 m × 8 m</strong> pour un futur garage, avec un décaissement de 0,40 m dans un sol de terre végétale.</p>
                     <ol>
                         <li><strong>Volume en place :</strong> 10 × 8 × 0,40 = 32 m³ de déblais à excaver.</li>
@@ -633,6 +628,8 @@
 
                     <h2>Pour aller plus loin</h2>
                         <ul class="u-x61">
+<li><i class="fa-solid fa-arrow-right"></i> <a href="ou-evacuer-terres-gravats-aix-marseille.html">Où évacuer la terre autour d'Aix et Marseille</a></li>
+<li><i class="fa-solid fa-arrow-right"></i> <a href="../outils.html">Tous les calculateurs</a></li>
 <li><i class="fa-solid fa-arrow-right"></i> <a href="devis-terrassement-guide.html">Lire un devis de terrassement</a></li>
                             <li><i class="fa-solid fa-arrow-right"></i> <a href="prix-terrassement-m2.html">Prix terrassement au m² 2027</a></li>
                             <li><i class="fa-solid fa-arrow-right"></i> <a href="prix-evacuation-gravats.html">Prix évacuation des gravats</a></li>
@@ -658,7 +655,7 @@
                 </div>
             </div>
         </section>
-    <p class="page-updated"><i class="fa-solid fa-calendar-check"></i> Page mise à jour le <time datetime="2026-12-05">5 décembre 2026</time></p>
+    <p class="page-updated"><i class="fa-solid fa-calendar-check"></i> Page mise à jour le <time datetime="2026-12-07">7 décembre 2026</time></p>
 </main>
 
     <footer>
@@ -700,6 +697,7 @@
                 <a href="../realisations.html">Réalisations</a>
                 <a href="../blog.html">Blog</a>
                 <a href="../tarifs-terrassement-2026.html">Tarifs 2027</a>
+                <a href="../outils.html">Calculateurs gratuits</a>
                 <a href="../zones-intervention.html">Zones d'intervention</a>
                 <a href="../contact.html">Contact</a>
                 <a href="../devis-gratuit.html">Devis Gratuit</a>
@@ -742,6 +740,10 @@
     <!-- gfav:start --><script type="module" src="../js/gfav.js"></script><!-- gfav:end -->
     <script src="../js/exit-intent.js" defer></script>
     <script src="../js/engage.js" defer></script>
-    <script src="../js/cubage.js" defer></script>
+<!-- outils-js -->
+<script src="../js/outils.js" defer></script>
+<script src="../js/outils-calculs.js" defer></script>
+<script src="../js/outils-page.js" defer></script>
+<!-- /outils-js -->
 </body>
 </html>

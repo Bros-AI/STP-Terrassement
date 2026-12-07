@@ -216,7 +216,9 @@ FIXED = {'index.html', 'blog.html', 'tarifs-terrassement-2026.html', 'lexique-te
          'realisations.html', 'zones-intervention.html', 'plan-du-site.html',
          'devis-gratuit.html', 'contact.html', 'mentions-legales.html',
          'politique-confidentialite.html', 'qui-sommes-nous.html',
-         'verifier-devis-terrassement.html'}
+         'verifier-devis-terrassement.html',
+         'outils.html', 'assistant-demarches-travaux.html', 'mur-cloture-regles-hauteur.html',
+         'notice-descriptive-declaration-prealable.html', 'assistant-dt-dict.html', 'dossier-spanc-assainissement.html'}
 HEAD = ('<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
         '        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n'

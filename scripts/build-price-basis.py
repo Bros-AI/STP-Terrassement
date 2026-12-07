@@ -68,6 +68,11 @@ def build(rel, t):
         s, e = out.rfind('<!-- prix-grille:start -->', 0, pos), out.find('<!-- prix-grille:end -->', pos)
         if s != -1 and e != -1 and out.rfind('<!-- prix-grille:end -->', 0, pos) < s:
             pos = e + len('<!-- prix-grille:end -->')
+    # même règle pour un outil de calcul (build-outils.mjs)
+    if pos is not None:
+        for m in re.finditer(r'<!-- outil:([\w-]+) -->.*?<!-- /outil:\1 -->', out, re.S):
+            if m.start() < pos < m.end():
+                pos = m.end()
     if pos is None:  # page chiffrée sans « € » littéral : après le renvoi à la grille
         for m in re.finditer(r'<p\b[^>]*>(?:(?!</p>).)*?tarifs-terrassement-2026\.html.*?</p>', out[main:], re.S):
             pos, where = main + m.end(), 'renvoi à la grille'
