@@ -3,7 +3,7 @@
 .outil .outil__titre { margin: 0 0 8px; font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.25; color: var(--dark, #111827); }
 .outil .outil__titre::before { display: none; }
 .outil .outil__intro { margin: 0 0 16px; line-height: 1.6; }
-.outil__champs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 215px), 1fr)); gap: 14px; align-items: end; }
+.outil__champs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr)); gap: 14px; align-items: end; }
 .outil label { display: block; font-weight: 600; font-size: 0.95rem; line-height: 1.4; color: var(--dark, #111827); }
 .outil [hidden] { display: none !important; }
 .outil__large { grid-column: 1 / -1; }

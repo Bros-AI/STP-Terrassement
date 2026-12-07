@@ -2554,7 +2554,7 @@ a.gfav:hover, .gfav-box a.gfav:hover, .gfav-done a.gfav:hover { background: var(
 .exemple-devis-figure figcaption { font-size: .875rem; color: var(--text-light); margin-top: 8px; }
 .exemple-devis-pdf { font-weight: 700; }
 /* devis-gratuit.html : une carte par type de travaux */
-.devis-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; margin-top: 10px; }
+.devis-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 22px; margin-top: 10px; }
 .devis-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--gray-dark); border-radius: 12px; overflow: hidden; }
 .devis-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .devis-card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
@@ -2603,3 +2603,23 @@ main > nav[aria-label="Fil d'Ariane"] + .page-hero { display: flex; align-items:
 /* --- AUDIT QA 2026-12: « Sophie Perrimond , STP Terrassement » — the comma after the byline link is a separate flex
    item of .article-meta span (gap 6px), hence the space before it. --- */
 .article-meta span > a[href*="qui-sommes-nous"] { margin-right: -6px; }
+
+/* --- Page devis (2026-12) : les étapes en une seule section, image à gauche et liste à droite. Elles étaient dites deux
+   fois, dans une colonne qui laissait la moitié de la page vide depuis que le formulaire est dans le bandeau. --- */
+.etapes-devis { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.etapes-devis .post-figure { margin: 0; }
+.etapes-devis ol { list-style: none; margin: 0; padding: 0; counter-reset: etape; display: grid; gap: 28px; }
+.etapes-devis li { position: relative; padding-left: 60px; counter-increment: etape; }
+.etapes-devis li::before { content: counter(etape); position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--primary); color: #111827; font-weight: 700; line-height: 40px; text-align: center; }
+.etapes-devis h3 { margin: 0 0 6px; font-size: 1.3rem; line-height: 40px; }
+.etapes-devis p { margin: 0; line-height: 1.65; color: var(--text); }
+.etapes-devis-note { max-width: 820px; margin: 40px auto 0; text-align: center; line-height: 1.65; color: var(--text); }
+.etapes-devis p a, .etapes-devis-note a, .lire-devis p a:not(.btn), .faq-item p a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 900px) { .etapes-devis { grid-template-columns: 1fr; gap: 28px; } }
+.lire-devis h2 { margin-bottom: 14px; }
+.lire-devis p { line-height: 1.65; margin-bottom: 14px; }
+.faq-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 48px; }
+.faq-item h3 { margin: 0 0 8px; font-size: 1.2rem; line-height: 1.35; }
+.faq-item p { margin: 0; line-height: 1.65; color: var(--text); }
+/* « En bref » collé au bandeau sombre ou à la section grise qui suit */
+.brief-section + div, .brief-section + .u-x89 { margin-top: 34px; }
