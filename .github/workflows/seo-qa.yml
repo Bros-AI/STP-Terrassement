@@ -25,3 +25,15 @@ jobs:
       - run: python scripts/build-footer.py --check
       - run: node scripts/build-outils.mjs --check
       - run: node --test tests/outils.test.mjs
+
+  # Les outils et le devis dans WebKit (le moteur de Safari, réglé comme un iPhone) et Chromium
+  navigateurs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: npm install --no-save --no-package-lock playwright@1.59.1
+      - run: npx playwright install --with-deps webkit chromium
+      - run: node tests/navigateurs.mjs
