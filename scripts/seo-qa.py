@@ -176,6 +176,14 @@ def main():
         # document must start with the doctype (a script once inserted a <figure> before <head>)
         if os.path.basename(f) not in NOINDEX_PAGES and not t.lstrip().startswith('<!DOCTYPE html>'):
             err(f'{fn}: document must start with <!DOCTYPE html>')
+        # Un lien dit où il mène : ni « En savoir plus », ni un titre Google recopié (« Prix Enrobé au m² | Tarifs & Guide Complet »)
+        _src = re.sub(r'<script.*?</script>', '', t, flags=re.S)
+        for _lab in re.findall(r'<a\b[^>]*>(.*?)</a>', _src, re.S) + re.findall(r'<span class="u-more">(.*?)</span>', _src, re.S):
+            _lab = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', _lab)).split())
+            if re.fullmatch(r"(en savoir plus|lire la suite|lire l['’]article|lire plus|lire le guide|lire l['’]exemple|voir plus|découvrir|cliquez ici|ici)\W*", _lab, re.I):
+                err(f'{fn}: link text says nothing about its target: « {_lab} »')
+            elif ' | ' in _lab or 'Guide Complet' in _lab or re.search(r"\b[ldLD] [éeaiouhÉ][a-zé]{2,}", _lab):
+                err(f'{fn}: link text is a pasted title or lost its apostrophe: « {_lab[:80]} »')
 
         # forbidden legacy values — everywhere, even noindex pages
         for p in FORBIDDEN:

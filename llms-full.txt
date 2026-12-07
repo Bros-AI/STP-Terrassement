@@ -915,7 +915,7 @@ URL : https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html 
 **Un drainage suffit-il à stabiliser une maison sur argile ?** Non. Le drainage limite le gonflement hivernal mais n'empêche pas le retrait estival, qui est la cause principale des fissures. Il accompagne une reprise en sous-œuvre ou des fondations approfondies ; seul, il ne stabilise une maison que si les désordres sont mineurs et liés à un excès d'eau ponctuel.
 
 ### Fosse Septique vs Tout-à-l'Égout : Comparatif Complet
-URL : https://stp-terrassement.com/blog/fosse-septique-vs-tout-egout.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/fosse-septique-vs-tout-egout.html · mise à jour : 2026-12-07
 
 **Quelle est la différence entre fosse septique et tout-à-l'égout ?** La fosse est un système autonome individuel (assainissement non collectif), le tout-à-l'égout est un réseau collectif communal reliant les habitations à une station d'épuration.
 
@@ -1320,7 +1320,7 @@ URL : https://stp-terrassement.com/blog/prix-demolition-dalle-beton.html · mise
 **Faut-il refaire une dalle après démolition ?** Pas systématiquement. Si vous souhaitez un jardin ou une zone perméable, le décaissement et l'apport de terre végétale suffisent.
 
 ### Démolir un mur : prix 2027 (clôture, porteur, soutènement)
-URL : https://stp-terrassement.com/blog/prix-demolition-mur.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-demolition-mur.html · mise à jour : 2026-12-07
 
 **Quel est le prix pour démolir un mur ?** Comptez 25 à 50 €/m² HT pour un mur de clôture en parpaing, semelle et évacuation comprises (indicatif), 15 à 60 €/m² pour une cloison et 1 500 à 4 000 € pour une ouverture courante dans un mur porteur, étude et linteau compris.
 
@@ -1500,7 +1500,7 @@ URL : https://stp-terrassement.com/blog/prix-raccordement-eau-potable.html · mi
 **Peut-on se raccorder sur la conduite d'un voisin ?** Non : chaque propriété doit avoir son propre branchement et son compteur, sauf accord écrit du service des eaux. Un piquage sur l'installation d'un voisin n'est pas autorisé.
 
 ### Prix Raccordement Électrique ENEDIS 2027 | Tarifs
-URL : https://stp-terrassement.com/blog/prix-raccordement-enedis.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-raccordement-enedis.html · mise à jour : 2026-12-07
 
 **Quel est le prix d'un raccordement électrique ENEDIS en 2027 ?** Pour une maison neuve, Enedis facture 1 903,68 € TTC (1 586,40 € HT) un branchement individuel standard en basse tension jusqu'à 36 kVA : c'est le tarif officiel du barème de raccordement V8, en vigueur depuis le 28 octobre 2026, après la réfaction de 40 %. À cela s'ajoute la tranchée de raccordement sur votre parcelle, réalisée par votre terrassier : 25 à 35 €/ml en terre ordinaire, 40 à 70 €/ml en sol rocheux, hors fourreau et sable. Budget total : 2 200 à 3 500 € TTC à moins de 30 m du réseau, 3 500 à 8 000 € entre 30 et 100 m sans extension, 7 000 à 16 000 € avec extension de réseau.
 
@@ -1852,7 +1852,7 @@ URL : https://stp-terrassement.com/blog/verifier-devis-enrobe.html · mise à jo
 **Le devis doit-il prévoir l'évacuation de l'eau ?** Oui : une pente vers un point de collecte, et si nécessaire un caniveau à grille (120 à 200 € par mètre linéaire posé) raccordé à un exutoire autorisé. Un enrobé est étanche : l'eau doit partir ailleurs que vers la maison ou chez le voisin.
 
 ### Viabiliser un terrain constructible : étapes et démarches 2027
-URL : https://stp-terrassement.com/blog/viabilisation-terrain-constructible.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/viabilisation-terrain-constructible.html · mise à jour : 2026-12-07
 
 **Qu'est-ce qu'un terrain viabilisé ?** C'est un terrain raccordé aux réseaux publics essentiels : eau potable, électricité, assainissement (collectif ou autonome) et idéalement télécom et gaz.
 
@@ -1898,7 +1898,7 @@ URL : https://stp-terrassement.com/lexique-terrassement.html · mise à jour : 2
 URL : https://stp-terrassement.com/realisations.html · mise à jour : 2026-12-05
 
 ### Zones d'intervention : Aix, Marseille, Bouches-du-Rhône
-URL : https://stp-terrassement.com/zones-intervention.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/zones-intervention.html · mise à jour : 2026-12-07
 
 ### Devis terrassement : 7 exemples chiffrés + demande 24 h
 URL : https://stp-terrassement.com/devis-gratuit.html · mise à jour : 2026-12-07
@@ -2821,7 +2821,7 @@ URL : https://stp-terrassement.com/enrochement-fuveau.html · mise à jour : 202
 **Faut-il une autorisation pour un enrochement à Fuveau ?** Un mur de soutènement, enrochement compris, est dispensé de toute formalité par le code de l'urbanisme (article R*421-3), sauf dans le périmètre d'un site patrimonial remarquable ou aux abords d'un monument historique. Si le chantier crée un remblai ou un déblai de plus de 2 m de haut sur au moins 100 m², une déclaration préalable est requise. Le PLU de Fuveau peut imposer des prescriptions sur les matériaux et les hauteurs.
 
 ### Terrassement Fuveau : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-fuveau.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-fuveau.html · mise à jour : 2026-12-07
 
 **Le plateau calcaire est-il difficile à terrasser ?** Le plateau calcaire de Fuveau nécessite un brise-roche hydraulique pour fragmenter la roche. STP Terrassement dispose de l'équipement adapté et de l'expérience nécessaire pour ces terrains rocheux. Demandez votre devis gratuit.
 
@@ -2857,7 +2857,7 @@ URL : https://stp-terrassement.com/terrassement-piscine-trets.html · mise à jo
 **Quelle est la meilleure période pour terrasser une piscine à Trets ?** La meilleure période pour le terrassement piscine à Trets s'étend de septembre à mai. Le sol est plus facile à travailler hors des grosses chaleurs estivales qui durcissent l'argile.
 
 ### Terrassement Trets : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-trets.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-trets.html · mise à jour : 2026-12-07
 
 **Quel type de sol trouve-t-on à Trets ?** Trets se situe dans la vallée de l'Arc, avec des sols variés : alluvions fertiles dans la plaine, argile et calcaire sur les coteaux. Les anciens terrains agricoles possèdent une terre végétale riche. Demandez votre devis gratuit.
 

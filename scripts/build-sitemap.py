@@ -121,6 +121,18 @@ def unify_onpage(blob: str, page=None) -> str:
     return BOLD_TAG_RE.sub('', blob)
 
 
+# Link labels (December 2026): « En savoir plus » on the « Autres prestations » cards now names what the page
+# shows, card titles got their « à » (« Enrobé Pertuis » -> « Enrobé à Pertuis »), and the chips got a full
+# label. Same links, same targets: the labels are folded, a link added or removed still counts.
+MORE_RE = re.compile(r'(<span class="u-more">)[^<]*')
+CARD_H3_RE = re.compile(r'<h3 class="u-h3dark">[^<]*</h3>(?=\s*<p class="u-p">)')
+CHIP_RE = re.compile(r'(<a class="u-chip" href="[^"]*"[^>]*><i [^>]*></i>)[^<]*')
+
+
+def unify_labels(blob: str) -> str:
+    return CHIP_RE.sub(r'\1', CARD_H3_RE.sub('<h3></h3>', MORE_RE.sub(r'\1', blob)))
+
+
 def git(*args):
     return subprocess.run(['git'] + list(args), cwd=ROOT, capture_output=True,
                           text=True, encoding='utf-8', errors='replace').stdout
@@ -134,6 +146,7 @@ def meaningful(blob: str, page=None) -> str:
     blob = BADGE_RE.sub('<span>badge</span>', blob)
     blob = unify_cards(blob)
     blob = unify_typography(blob)
+    blob = unify_labels(blob)
     blob = NAVBAR_RE.sub('<nav class="navbar"></nav>', blob)
     blob = FOOTER_RE.sub('<footer></footer>', blob)
     blob = ZONE_BADGE_RE.sub('>zone</a></span>', blob)

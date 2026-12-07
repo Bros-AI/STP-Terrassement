@@ -3190,3 +3190,10 @@ comme requête principale.
   les liens mènent aux fiches Service-Public, pas aux PDF.
 - **À revoir en janvier 2027** : `blog/ou-evacuer-terres-gravats-aix-marseille.html`, reprise gratuite des gravats
   triés (réforme annoncée) et tarifs MAT'ILD (relevés de juillet 2025, HT ou TTC non précisé). Aucun site n'a été appelé.
+
+## Cartes sans trou et textes de liens (7 décembre 2026)
+
+- **Cartes** : la dernière ligne d'une grille remplit toujours la largeur (règles en fin de `css/styles.css`). Ajouter ou retirer une carte ne demande rien. Contrôle : `tests/navigateurs.mjs`, toutes les pages, à 1280 et 900 px.
+- **Liens** : 514 « En savoir plus » nomment ce que montre la page ; environ 200 titres Google recopiés et les puces des guides ont un libellé clair, celui de `plan-du-site.html`, repris par `build-fresh-links.py`. `seo-qa.py` refuse un texte vide de sens, un titre recopié ou une apostrophe perdue.
+- **Pages peu liées** : devis de démolition, de VRD et de raccordement, copropriété, borne de recharge, Peynier. Six communes de `zones-intervention.html` menaient au devis alors qu'elles ont leur page.
+- **Dates** : ces libellés ne datent pas les pages (`unify_labels` dans `build-sitemap.py`, `minor-edits.json`) ; un lien ajouté compte.
