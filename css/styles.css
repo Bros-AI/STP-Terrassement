@@ -2041,7 +2041,7 @@ a[style*="var(--link)"] { text-decoration: underline; }
 .lead-form textarea.lead-input { resize: vertical; min-height: 84px; }
 .lead-form .btn-block { margin-top: 4px; }
 /* honeypot: off-screen, never announced, never focusable */
-.lead-hp { position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden !important;
+.lead-hp { position: absolute !important; left: 0 !important; /* sinon Safari la place à droite du champ et la page défile de côté */ width: 1px !important; height: 1px !important; overflow: hidden !important;
     clip: rect(0 0 0 0) !important; clip-path: inset(50%) !important; white-space: nowrap !important; }
 .form-alt { text-align: center; font-size: .9rem; margin-top: 12px; color: var(--text-light); }
 .form-alt a { color: var(--link); font-weight: 700; }

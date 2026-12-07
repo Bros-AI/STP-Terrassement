@@ -7,6 +7,7 @@
  *
  *   node tests/navigateurs.mjs [webkit] [chromium]      # les deux par défaut
  *   NAVIGATEUR=/chemin/vers/chrome node tests/navigateurs.mjs chromium
+ *   CAPTURES=dossier : enregistre quelques écrans, à regarder (la CI les garde 7 jours)
  *   (Playwright est installé par la CI ; ailleurs, PLAYWRIGHT=/chemin/vers/playwright-core)
  */
 import { createRequire } from 'node:module';
@@ -40,6 +41,7 @@ const O = require(join(ROOT, 'js/outils.js'));
 for (const f of ['outils-calculs', 'outils-calculs2', 'outils-demarches']) require(join(ROOT, `js/${f}.js`));
 const pages = [...new Set(O.defs.map((d) => d.page)), 'index.html', 'outils.html', 'devis-gratuit.html', 'contact.html'];
 
+const VUES = ['blog/dessouchage-prix-souche.html', 'dossier-spanc-assainissement.html', 'notice-descriptive-declaration-prealable.html', 'contact.html', 'devis-gratuit.html'];
 const erreurs = [];
 for (const nom of choix) {
     const nav = await pw[nom].launch(process.env.NAVIGATEUR ? { executablePath: process.env.NAVIGATEUR } : {});
@@ -97,6 +99,11 @@ for (const nom of choix) {
         });
         r.pb.forEach((x) => dire(p, x));
         essayes += r.n;
+        if (process.env.CAPTURES && VUES.includes(p)) {
+            const o = g.locator('[data-outil], form.lead-form').first();
+            await o.scrollIntoViewIfNeeded();
+            await g.screenshot({ path: join(process.env.CAPTURES, `${nom}-${p.replace(/\W+/g, '-')}.png`) });
+        }
         await g.close();
     }
     if (essayes !== O.defs.length) dire('outils', `${essayes} essayés sur ${O.defs.length}`);
