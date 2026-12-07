@@ -3170,3 +3170,23 @@ comme requête principale.
   et le comparer ») recouvre en partie la page E et `comprendre-devis-terrassement`. Angles séparés
   (exemple chiffré de plateforme / checklist et textes / vocabulaire), liens croisés ; à arbitrer
   sur la Search Console après 8 semaines.
+
+## 7 décembre 2026 : calculateurs, assistants de démarches, sites de dépôt
+
+- **54 outils dans 44 pages.** Chaque outil est posé dans le guide qui explique sa méthode, pas sur une page à
+  lui : 50 pages presque vides auraient concurrencé les guides. `outils.html` les liste, avec une recherche.
+- Définitions : `js/outils-calculs.js`, `js/outils-calculs2.js`, `js/outils-demarches.js`. Moteur : `js/outils.js`.
+  `node scripts/build-outils.mjs` écrit formulaire et résultat de départ entre `<!-- outil:ID -->` et
+  `<!-- /outil:ID -->`. À relancer après tout changement de `tarifs.json`. Remplace `js/cubage.js`.
+- Prix : lignes de `tarifs.json`, sinon `INDICATIFS`, qui nomme le guide où la fourchette est publiée. La CI
+  (`tests/outils.test.mjs`) le vérifie, avec les valeurs vides ou extrêmes et les seuils d'urbanisme.
+- `check-prices.py`, `build-faq-schema.py` et `seo-qa.py` ignorent les blocs d'outil là où ils fausseraient le contrôle.
+- Devis : le récapitulatif passe après le `#` de l'adresse (`js/devis-outil.js`), donc jamais au serveur.
+- Intégration : `outils/embed.html` (noindex). Le lien du code est en `nofollow` : les règles de Google sur les
+  liens demandent de ne pas transmettre de signal depuis un widget distribué. Les liens utiles viendront des
+  sites qui citent un guide ou la grille PDF d'eux-mêmes.
+- Grille PDF : `tools/grille-partenaires/`. Si le test d'empreinte échoue, la grille a changé : régénérer le PDF.
+- Textes d'urbanisme, DT-DICT, SPANC et cerfa vérifiés le 7 décembre 2026. Les numéros de cerfa changent :
+  les liens mènent aux fiches Service-Public, pas aux PDF.
+- **À revoir en janvier 2027** : `blog/ou-evacuer-terres-gravats-aix-marseille.html`, reprise gratuite des gravats
+  triés (réforme annoncée) et tarifs MAT'ILD (relevés de juillet 2025, HT ou TTC non précisé). Aucun site n'a été appelé.

@@ -452,7 +452,7 @@ def main():
             n_forms = len(re.findall(r'<form\b', t))
             if n_forms != 1:
                 err(f'{fn}: {n_forms} quote forms (want exactly 1)')
-            names = re.findall(r'<(?:input|textarea|select)\b[^>]*name="([^"]+)"', t)
+            names = re.findall(r'<(?:input|textarea|select)\b[^>]*name="([^"]+)"', t[t.find('<form'):t.find('</form>')])
             visible = sorted(x for x in names if x not in ('access_key', 'subject', 'from_name', 'page', 'botcheck'))
             if visible != ['email', 'message', 'phone']:
                 err(f'{fn}: quote form fields are {visible} (want email, message, phone)')

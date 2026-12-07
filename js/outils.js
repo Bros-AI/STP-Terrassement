@@ -161,6 +161,7 @@
         r.lignes.forEach(function (l) { out.push(nu(l[0]) + ' : ' + nu(l[1])); });
         if (r.total && r.postes.length) {
             out.push('Budget indicatif : ' + fourchette(r.total.min, r.total.max) + ' TTC (grille STP Terrassement, ne vaut pas devis)');
+            r.postes.forEach(function (p) { out.push('- ' + p.l + ' : ' + fourchette(p.q * p.prix.min, p.q * p.prix.max)); });
         }
         (r.listes || []).forEach(function (l) {
             if (!l.items.length) return;

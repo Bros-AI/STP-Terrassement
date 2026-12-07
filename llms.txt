@@ -2,7 +2,7 @@
 
 > STP Terrassement est le nom commercial de SOPHIE TERRASSEMENT PROVENCE (S.T.P), SAS installée à Simiane-Collongue (13109) : terrassement, VRD, assainissement, aménagement extérieur et démolition à Aix-en-Provence, Marseille et dans les Bouches-du-Rhône. Le site publie sa grille de prix (grille vérifiée novembre 2026, appliquée aux devis 2027), des guides chiffrés et des devis types tirés de chantiers réels.
 
-Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-05.
+Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-07.
 
 Identité, reprise des mentions légales (https://stp-terrassement.com/mentions-legales.html) :
 
@@ -75,6 +75,17 @@ Faits clés :
 - [Devis VRD : que doit-il contenir ? Exemple commenté](https://stp-terrassement.com/blog/devis-vrd-que-doit-il-contenir.html): Les tranchées et fourreaux de chaque réseau depuis la limite du terrain jusqu'à la maison, les regards, coffrets et boîtes de branchement côté privé, le remblaiement et la remise en état.
 - [Pourquoi 2 devis de terrassement varient du simple au double](https://stp-terrassement.com/blog/pourquoi-devis-terrassement-differents.html): Pourquoi un devis de terrassement est-il beaucoup moins cher que les autres ? Le plus souvent parce qu'il ne compte pas la même chose : terres laissées sur place au lieu d'être évacuées, sol supposé meuble sans prix pour le rocher, volume en place au lieu de foisonné, ou postes absents comme le…
 - [Devis enrobé : 7 points à vérifier avant de signer](https://stp-terrassement.com/blog/verifier-devis-enrobe.html): Quelle épaisseur d'enrobé doit figurer sur le devis ? Pour une allée de voitures légères, 5 à 6 cm d'enrobé à chaud compacté, sur une couche de forme en grave.
+
+## Calculateurs et démarches
+
+- [Calculateurs de terrassement, VRD et enrobé gratuits](https://stp-terrassement.com/outils.html): Les outils sont-ils gratuits ? Oui, sans inscription. Le calcul se fait dans votre navigateur : rien ne nous est envoyé tant que vous ne remplissez pas le formulaire de devis.
+- [Quel cerfa pour mes travaux ? Assistant et pièces à joindre](https://stp-terrassement.com/assistant-demarches-travaux.html): Le 16702 pour une construction ou des travaux (piscine, clôture, mur), le 16703 pour un aménagement (terrassement, parking).
+- [DT-DICT : qui déclare, délais et étapes avant de creuser](https://stp-terrassement.com/assistant-dt-dict.html): Le client fait la DT, même s'il est particulier. L'entreprise qui creuse fait la DICT.
+- [Mur de clôture ou de soutènement : hauteur et autorisation](https://stp-terrassement.com/mur-cloture-regles-hauteur.html): Un mur de soutènement demande-t-il une autorisation ? Non, quelle que soit sa hauteur, sauf en secteur protégé. Il doit vraiment retenir des terres.
+- [Notice descriptive de terrassement : générateur et exemple](https://stp-terrassement.com/notice-descriptive-declaration-prealable.html): Dans un permis de construire une maison : c'est la pièce PCMI4.
+- [Dossier SPANC : pièces, étapes et contrôle avant remblai](https://stp-terrassement.com/dossier-spanc-assainissement.html): Avant les travaux, et avant le permis pour une maison neuve : l'attestation du SPANC se joint au dossier.
+- [Où évacuer terre et gravats à Aix et Marseille : adresses 13](https://stp-terrassement.com/blog/ou-evacuer-terres-gravats-aix-marseille.html): Dans une installation qui accepte les terres inertes : plateforme de recyclage, carrière en remblaiement ou ISDI.
+- [Grille PDF : viabilisation, VRD et SPANC en Pays d'Aix](https://stp-terrassement.com/exemples-devis/grille-viabilisation-vrd-spanc-pays-d-aix.pdf): prix TTC sur une page, pour géomètres, agences et notaires.
 
 ## Services
 
