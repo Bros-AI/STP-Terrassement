@@ -47,7 +47,9 @@
 .outils-recherche { max-width: 560px; margin: 0 0 10px; }
 .outils-recherche input { display: block; width: 100%; min-height: 52px; margin-top: 6px; padding: 12px 14px; border: 2px solid #6b7280; border-radius: 8px; font: inherit; font-size: 1.05rem; }
 .outils-recherche input:focus-visible { outline: 3px solid #A64B07; outline-offset: 2px; }
-.article-content ul.outils-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; margin: 16px 0 8px; padding: 0; list-style: none; }
+.article-content ul.outils-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 16px 0 8px; padding: 0; list-style: none; }
+.article-content .outils-liste > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 700px) { .article-content ul.outils-liste { grid-template-columns: minmax(0, 1fr); } .article-content .outils-liste > li:last-child:nth-child(odd) { grid-column: auto; } }
 .article-content .outils-liste li { margin: 0; }
 .article-content .outils-liste a { display: block; height: 100%; padding: 14px 16px; border: 1px solid #d1d5db; border-radius: 10px; background: #fff; text-decoration: none; color: #374151; line-height: 1.45; }
 .article-content .outils-liste a:hover { border-color: #A64B07; }
