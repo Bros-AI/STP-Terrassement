@@ -2,7 +2,7 @@
 
 > STP Terrassement est le nom commercial de SOPHIE TERRASSEMENT PROVENCE (S.T.P), SAS installée à Simiane-Collongue (13109) : terrassement, VRD, assainissement, aménagement extérieur et démolition à Aix-en-Provence, Marseille et dans les Bouches-du-Rhône. Le site publie sa grille de prix (grille vérifiée novembre 2026, appliquée aux devis 2027), des guides chiffrés et des devis types tirés de chantiers réels.
 
-Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-07.
+Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-11.
 
 Identité, reprise des mentions légales (https://stp-terrassement.com/mentions-legales.html) :
 
@@ -148,7 +148,7 @@ Faits clés :
 - [Enrobé coloré : rouge, pigmenté ou porphyre, prix au m² 2027](https://stp-terrassement.com/blog/enrobe-colore-prix.html)
 - [Enrobé drainant : prix au m², pose et limites réelles](https://stp-terrassement.com/blog/enrobe-drainant-prix.html)
 - [Enrochement cyclopéen : définition, usages et prix 2027](https://stp-terrassement.com/blog/enrochement-cyclopeen.html)
-- [Enrochement paysager : prix 2027, 150 à 250 €/m² posé](https://stp-terrassement.com/blog/enrochement-paysager-guide.html)
+- [Enrochement paysager : pierre, jardin et prix au m²](https://stp-terrassement.com/blog/enrochement-paysager-guide.html)
 - [Enrochement : quelles pierres et comment le réaliser](https://stp-terrassement.com/blog/enrochement-pierres-mise-en-oeuvre.html)
 - [Épaisseur enrobé : allée, parking et cour en 2027](https://stp-terrassement.com/blog/epaisseur-enrobe-allee.html)
 - [Étude de sol assainissement : prix 2027 et rôle du SPANC](https://stp-terrassement.com/blog/etude-filiere-assainissement-prix.html)

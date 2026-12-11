@@ -684,6 +684,22 @@ def main():
             if re.search(r'href="(?:\.\./)?' + re.escape(old) + '"', t):
                 err(f'{fn}: links to merged page {old} (link {redirects[old]} instead)')
 
+    # Frozen titles (Search Console audit, December 2026). The guides that lost the most clicks during the
+    # November 2026 core update had had their <title> rewritten 4 to 6 times since August, three times in the
+    # two weeks of the update: each rewrite makes Google test the page again. A title now changes only on
+    # purpose: edit scripts/frozen-titles.json in the same commit, with today's date as "since", and leave a
+    # title alone for at least 90 days after its last change (SPECS-SEO-IA.md, « Titres gelés »).
+    frozen_path = os.path.join(ROOT, 'scripts', 'frozen-titles.json')
+    frozen = json.load(open(frozen_path, encoding='utf-8')) if os.path.exists(frozen_path) else {}
+    for page, entry in sorted(frozen.items()):
+        if not os.path.exists(page):
+            err(f'scripts/frozen-titles.json: {page} does not exist (merged or renamed? remove the entry)')
+            continue
+        m = re.search(r'<title>(.*?)</title>', open(page, encoding='utf-8').read(), re.S)
+        if not m or m.group(1).strip() != entry['title']:
+            err(f'{page}: <title> changed but scripts/frozen-titles.json still says « {entry["title"]} » '
+                f'(since {entry["since"]}). A title change is a decision: update the entry and its date in the same commit')
+
     # focus indicators must stay visible (a11y)
     css = open('css/styles.css', encoding='utf-8').read()
     if re.search(r'outline\s*:\s*(none|0)\b', css):

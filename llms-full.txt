@@ -2,7 +2,7 @@
 
 > STP Terrassement est le nom commercial de SOPHIE TERRASSEMENT PROVENCE (S.T.P), SAS installée à Simiane-Collongue (13109) : terrassement, VRD, assainissement, aménagement extérieur et démolition à Aix-en-Provence, Marseille et dans les Bouches-du-Rhône. Le site publie sa grille de prix (grille vérifiée novembre 2026, appliquée aux devis 2027), des guides chiffrés et des devis types tirés de chantiers réels.
 
-Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-07.
+Prix indicatifs pour un particulier, TTC sauf mention HT, Bouches-du-Rhône (grille vérifiée novembre 2026, appliquée aux devis 2027). Ils ne valent pas devis : un chiffrage ferme demande une visite. Toutes les prestations chiffrées, en données : https://stp-terrassement.com/tarifs.json. Version longue (réponses « En bref » et FAQ de chaque page, pages par commune) : https://stp-terrassement.com/llms-full.txt. Contenu mis à jour le 2026-12-11.
 
 Identité, reprise des mentions légales (https://stp-terrassement.com/mentions-legales.html) :
 
@@ -420,7 +420,7 @@ URL : https://stp-terrassement.com/blog/autorisation-terrassement-declaration-pr
 **Le terrassement d'une maison demande-t-il une déclaration à part ?** Non. Les affouillements et exhaussements nécessaires à l'exécution d'un permis de construire sont couverts par ce permis. La DT-DICT reste obligatoire avant de creuser.
 
 ### Bateau de trottoir : prix 2027, autorisation et travaux
-URL : https://stp-terrassement.com/blog/bateau-trottoir-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/bateau-trottoir-prix.html · mise à jour : 2026-12-03
 
 **Combien coûte la création d'un bateau de trottoir ?** De 1 000 à 1 800 € TTC pour un simple abaissement de bordure sur 3 à 4 m, et de 2 500 à 3 500 € quand le trottoir et son revêtement sont à refaire. Le déplacement d'un candélabre ou d'un coffret s'ajoute sur devis.
 
@@ -716,7 +716,7 @@ URL : https://stp-terrassement.com/blog/enrobe-a-chaud-prix-tonne.html · mise �
 **Combien de temps attendre avant de rouler sur un enrobé neuf ?** Comptez 24 à 48 heures pour une voiture, davantage en pleine chaleur estivale, et évitez pendant la première semaine les manœuvres de roues braquées à l'arrêt, qui marquent un enrobé encore tendre. Le revêtement atteint sa dureté définitive au bout de quelques semaines, une fois les bitumes stabilisés.
 
 ### Enrobé beige : prix au m² 2027, 45 à 75 € posé
-URL : https://stp-terrassement.com/blog/enrobe-beige-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/enrobe-beige-prix.html · mise à jour : 2026-11-29
 
 **Quel est le prix d'un enrobé beige au m² ?** De 45 à 75 €/m² posé, hors préparation du terrain, qui ajoute 25 à 45 €/m². Le beige se situe en haut de la fourchette des enrobés colorés, à cause du liant de synthèse.
 
@@ -771,7 +771,7 @@ URL : https://stp-terrassement.com/blog/enrobe-colore-prix.html · mise à jour 
 **Un enrobé coloré chez vous ?** STP Terrassement pose l'enrobé noir et l'enrobé coloré à Aix-en-Provence, Marseille et alentours. Nous chiffrons la surface, la couleur et le rabotage éventuel dans le même devis.
 
 ### Enrobé drainant : prix au m², pose et limites réelles
-URL : https://stp-terrassement.com/blog/enrobe-drainant-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/enrobe-drainant-prix.html · mise à jour : 2026-11-29
 
 **Quel est le prix d'un enrobé drainant au m² ?** Comptez 50 à 75 €/m² pour la seule couche de surface, et 85 à 130 €/m² pour l'ensemble complet avec structure réservoir et décapage, en 2027 dans les Bouches-du-Rhône. Méfiez-vous des devis sous 80 €/m² pour un ouvrage « drainant » : ils ne comptent que le tapis de surface, qui ne draine rien sans la couche réservoir en dessous.
 
@@ -802,8 +802,8 @@ URL : https://stp-terrassement.com/blog/enrochement-cyclopeen.html · mise à jo
 
 **Un enrochement cyclopéen doit-il être drainé ?** Oui. Un géotextile à l'arrière des blocs empêche la terre de colmater les vides, et un drain en pied évacue l'eau vers un exutoire. Sans eux, la poussée de l'eau s'ajoute à celle des terres.
 
-### Enrochement paysager : prix 2027, 150 à 250 €/m² posé
-URL : https://stp-terrassement.com/blog/enrochement-paysager-guide.html · mise à jour : 2026-12-05
+### Enrochement paysager : pierre, jardin et prix au m²
+URL : https://stp-terrassement.com/blog/enrochement-paysager-guide.html · mise à jour : 2026-12-11
 
 **Quel est le prix d'un enrochement au m² ?** 150 à 250 € par m² de parement, pierre fournie et posée, en 2027. La qualité de la pierre, la hauteur et l'accès au chantier placent le prix dans la fourchette.
 
@@ -898,7 +898,7 @@ URL : https://stp-terrassement.com/blog/etude-sol-g1-g2.html · mise à jour : 2
 **Peut-on construire sans étude de sol ?** Oui sauf en zone argile, mais à vos risques et périls. Les fissures pour sols instables ne sont pas prises en charge par la décennale si l'étude a été négligée.
 
 ### Fondations sur sol argileux : étude G2, micropieux et prix
-URL : https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/fondations-sol-argileux-micropieux.html · mise à jour : 2026-11-29
 
 **Quel est le prix des fondations sur un sol argileux ?** Pour une maison neuve de 100 m², comptez le lot fondations habituel de 12 000 à 20 000 € majoré de 10 à 20 % pour des semelles approfondies ou un radier rigide, soit 1 500 à 4 000 € de surcoût. Les micropieux, réservés aux couches porteuses profondes, se chiffrent à l'unité : 1 000 à 2 000 € par micropieu de 6 à 12 m, huit à douze micropieux pour un pavillon, plus 1 500 à 3 000 € d'amenée de la foreuse.
 
@@ -953,7 +953,7 @@ URL : https://stp-terrassement.com/blog/gestion-eaux-pluviales-maison.html · mi
 **Pourquoi la gestion des eaux pluviales est-elle critique en PACA ?** La région connaît des épisodes méditerranéens et cévenols où il tombe en quelques heures l'équivalent de plusieurs semaines de pluie. Combinés à des sols calcaires parfois peu perméables et à une forte imperméabilisation, ces orages provoquent ruissellements et inondations. Un dimensionnement sérieux des ouvrages est donc indispensable.
 
 ### Location de chargeuse compacte : prix 2027 et usages
-URL : https://stp-terrassement.com/blog/location-chargeuse-compacte.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/location-chargeuse-compacte.html · mise à jour : 2026-12-03
 
 **Combien coûte la location d'un Bobcat à la journée ?** Comptez 200 à 320 € pour la machine seule selon sa capacité, auxquels s'ajoutent 150 à 300 € de transport aller-retour, 50 à 110 € de carburant et l'assurance bris de machine. Le coût réel d'une journée se situe donc entre 420 et 790 €. Avec chauffeur, comptez 500 à 600 € la journée, soit 650 à 900 € transport inclus.
 
@@ -970,7 +970,7 @@ URL : https://stp-terrassement.com/blog/location-chargeuse-compacte.html · mise
 **Besoin d'une chargeuse avec ou sans chauffeur ?** STP Terrassement intervient avec ses propres engins dans les Bouches-du-Rhône. Dites-nous ce que vous avez à déplacer : nous vous dirons quelle machine convient, et si la louer est plus économique que nous confier le chantier.
 
 ### Location dumper : prix 2027, 100 à 180 €/jour
-URL : https://stp-terrassement.com/blog/location-dumper-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/location-dumper-prix.html · mise à jour : 2026-11-29
 
 **Quel est le prix de location d'un dumper à la journée ?** De 100 à 180 € par jour pour un dumper de 1 à 3 tonnes, sans chauffeur. Le transport aller-retour ajoute 150 à 300 €.
 
@@ -1040,7 +1040,7 @@ URL : https://stp-terrassement.com/blog/micro-station-epuration-guide.html · mi
 **Qui valide l'installation d'une micro-station ?** Le SPANC contrôle la conformité avant remblaiement et lors de la mise en service. Certificat délivré sous 15-30 jours.
 
 ### Mise aux normes assainissement : prix 2027 et délais
-URL : https://stp-terrassement.com/blog/mise-aux-normes-assainissement-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/mise-aux-normes-assainissement-prix.html · mise à jour : 2026-11-29
 
 **Combien coûte une mise aux normes d'assainissement individuel ?** De 6 000 à 12 000 € TTC posé selon la filière : 6 000 à 10 000 € pour une fosse toutes eaux avec épandage, 7 000 à 11 000 € pour une micro-station, 8 000 à 12 000 € pour un filtre compact. L'étude de sol ajoute 400 à 800 €.
 
@@ -1116,7 +1116,7 @@ URL : https://stp-terrassement.com/blog/ou-evacuer-terres-gravats-aix-marseille.
 **Qu'est-ce qu'une ISDI ?** Une installation de stockage de déchets inertes. Elle reçoit des matériaux qui ne pourrissent pas et ne polluent pas : terre, pierre, béton, tuiles.
 
 ### Pente d'une canalisation d'évacuation : calcul, 1 à 3 cm/m
-URL : https://stp-terrassement.com/blog/pente-canalisation-evacuation-calcul.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/pente-canalisation-evacuation-calcul.html · mise à jour : 2026-11-29
 
 **Quelle est la pente minimale d'une canalisation d'eaux usées ?** 1 cm par mètre pour un collecteur enterré, selon le NF DTU 60.11. Les services d'assainissement demandent souvent plus : 3 cm par mètre pour un branchement dans vingt communes du nord-ouest de la métropole Aix-Marseille-Provence.
 
@@ -1165,7 +1165,7 @@ URL : https://stp-terrassement.com/blog/plage-piscine-prix-revetement.html · mi
 **Peut-on poser une plage de piscine sur l'ancien dallage ?** Seulement si l'ancien support est sain, plan et sans affaissement le long du bassin, ce qui se vérifie avec deux sondages. Une résine drainante ou un carrelage sur plots peuvent alors venir dessus. Sur un dallage fissuré ou creusé, la dépose (25 à 40 €/m²) est le seul choix durable.
 
 ### Poste de relevage : prix 2027, installation et obligations
-URL : https://stp-terrassement.com/blog/poste-relevage-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/poste-relevage-prix.html · mise à jour : 2026-12-03
 
 **Quel est le prix d'un poste de relevage pour une maison ?** Un poste individuel enterré coûte 3 500 à 7 000 € TTC fourni et posé. Avec tranchée, conduite, regard et ligne électrique, notre exemple d'une maison à 22 m de la rue arrive à 5 476 € HT, soit 6 024 € TTC, hors PFAC.
 
@@ -1193,7 +1193,7 @@ URL : https://stp-terrassement.com/blog/pourquoi-devis-terrassement-differents.h
 **La TVA peut-elle expliquer un écart entre deux devis ?** Oui si l'un affiche ses prix HT et l'autre TTC, ou si l'un applique 10 % et l'autre 20 %. Comparez toujours en TTC, au taux qui correspond à votre projet.
 
 ### Accès mini-pelle : largeur de passage, 0,70 à 1,70 m
-URL : https://stp-terrassement.com/blog/preparer-acces-chantier-mini-pelle.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/preparer-acces-chantier-mini-pelle.html · mise à jour : 2026-12-03
 
 **Quelle largeur de portail faut-il pour une mini-pelle ?** De 0,70 à 1 m pour une micro-pelle d'environ une tonne, et de 1,50 à 1,70 m pour une mini-pelle de 2,5 à 3 tonnes, avec une marge de chaque côté. La largeur exacte figure sur la fiche de la machine.
 
@@ -1263,7 +1263,7 @@ URL : https://stp-terrassement.com/blog/prix-dalle-beton-m2.html · mise à jour
 **Pourquoi couler une dalle tôt le matin en Provence ?** Sous les fortes chaleurs de l'été provençal, un béton coulé en pleine journée sèche trop vite en surface et fissure. Couler tôt le matin et arroser la dalle pendant la cure (ou poser un produit de cure) évite la dessiccation et la fissuration de retrait.
 
 ### Prix décaissement terrain 2027 : 15 à 30 €/m³, exemples
-URL : https://stp-terrassement.com/blog/prix-decaissement-terrain.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/prix-decaissement-terrain.html · mise à jour : 2026-11-29
 
 **Quel est le prix d'un décaissement au m³ ?** De 15 à 30 €/m³ en sol meuble et de 50 à 90 €/m³ en sol rocheux, au brise-roche. L'évacuation des terres s'ajoute : 25 à 35 €/m³ pour une décharge à moins de 10 km.
 
@@ -1619,7 +1619,7 @@ URL : https://stp-terrassement.com/blog/prix-vide-sanitaire.html · mise à jour
 **Combien coûte un vide sanitaire pour une maison de 100 m² ?** Pour une maison de 100 m² d'emprise au sol avec un vide sanitaire de 20 à 40 cm, comptez en moyenne entre 9 000 et 15 000 € TTC selon la hauteur retenue, la nature du sol et l'accessibilité. En sol argileux ou rocheux PACA, prévoyez la fourchette haute.
 
 ### Rabotage enrobé : prix au m², fraisage et reprise
-URL : https://stp-terrassement.com/blog/rabotage-enrobe-prix.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/rabotage-enrobe-prix.html · mise à jour : 2026-11-29
 
 **Quel est le prix du rabotage d'enrobé au m² ?** Comptez 8 à 14 €/m² pour une allée ou une cour de 150 à 500 m², et 12 à 22 €/m² en dessous de 150 m² où le déplacement de la machine pèse davantage que le travail. Sur un parking de plus de 2 000 m², le prix descend à 3,5 à 6 €/m². Ajoutez un minimum de déplacement de 400 à 900 €, qui s'applique quelle que soit la surface.
 
@@ -1704,7 +1704,7 @@ URL : https://stp-terrassement.com/blog/revetement-allee-carrossable.html · mis
 **Votre allée carrossable, chiffrée gratuitement** STP Terrassement prépare le terrain et pose votre allée carrossable à Aix-en-Provence, Marseille et dans les Bouches-du-Rhône. Décaissement, fondation, revêtement : un seul interlocuteur.
 
 ### Blindage de tranchée : obligatoire au-delà de 1,30 m, règles
-URL : https://stp-terrassement.com/blog/securite-tranchee-blindage-talus.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/securite-tranchee-blindage-talus.html · mise à jour : 2026-11-29
 
 **À partir de quelle profondeur le blindage d'une tranchée est-il obligatoire ?** Au-delà de 1,30 m de profondeur, quand la largeur ne dépasse pas les deux tiers de la profondeur et que les parois sont verticales ou presque (article R. 4534-24 du Code du travail). Les autres fouilles sont talutées ou soutenues selon le terrain.
 
@@ -1717,7 +1717,7 @@ URL : https://stp-terrassement.com/blog/securite-tranchee-blindage-talus.html ·
 **Que faire d'une fouille ouverte après un orage ?** Ne pas y descendre avant qu'une personne compétente ait examiné les talus, et consolider le blindage si nécessaire. C'est ce que prévoit le Code du travail après une période de pluie ou de gel.
 
 ### Terrassement extension maison : étapes, fondations et prix 2027
-URL : https://stp-terrassement.com/blog/terrassement-extension-maison.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/blog/terrassement-extension-maison.html · mise à jour : 2026-12-03
 
 **Quel est le prix du terrassement pour une extension de maison ?** Pour 30 m² de plain-pied sur sol stable, environ 6 100 à 11 300 € TTC pour le terrassement, les fondations et une dalle sur terre-plein, évacuation et tranchées comprises. Sur argile, avec étude G2, semelles approfondies et vide sanitaire, environ 9 500 à 18 000 € TTC.
 
@@ -2065,7 +2065,7 @@ URL : https://stp-terrassement.com/bordures-caniveaux-aix-en-provence.html · mi
 **Pourquoi poser des caniveaux CS1 le long d'une allée ?** Les caniveaux CS1 assurent la collecte et l'évacuation des eaux pluviales le long des allées, parkings et cours. Ils évitent le ruissellement sur les surfaces, protègent les fondations et empêchent l'érosion du terrain adjacent.
 
 ### Décaissement de terrain Aix-en-Provence : devis 24 h
-URL : https://stp-terrassement.com/decaissement-terrain-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/decaissement-terrain-aix-en-provence.html · mise à jour : 2026-12-03
 
 **Qu'est-ce qu'un décaissement de terrain ?** Le décaissement consiste à retirer une couche de terre sur un terrain pour atteindre la profondeur souhaitée. On enlève la terre végétale (décapage), puis on creuse jusqu'au niveau requis pour créer un fond de forme stable.
 
@@ -2083,7 +2083,7 @@ URL : https://stp-terrassement.com/demolition-maison-aix-en-provence.html · mis
 **Le diagnostic amiante est-il obligatoire avant démolition ?** Oui : un repérage de l'amiante avant démolition, réalisé par un opérateur certifié, est obligatoire pour tout immeuble dont le permis de construire a été délivré avant le 1er juillet 1997. Il inclut des sondages destructifs et des analyses en laboratoire.
 
 ### Drainage de terrain Aix-en-Provence : devis gratuit 24 h
-URL : https://stp-terrassement.com/drainage-terrain-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/drainage-terrain-aix-en-provence.html · mise à jour : 2026-12-03
 
 **Qu'est-ce qu'un drain français ?** Le drain français est une tranchée remplie de gravier drainant avec un tuyau perforé au fond, enveloppé dans un géotextile. L'eau s'infiltre dans le gravier, entre dans le drain et s'écoule par gravité vers un point d'évacuation.
 
@@ -2092,7 +2092,7 @@ URL : https://stp-terrassement.com/drainage-terrain-aix-en-provence.html · mise
 **Quand faut-il drainer un terrain ?** Quand il y a de l'eau stagnante, des remontées capillaires, un sol argileux, un terrain en pente vers la maison, ou si l'étude de sol le prescrit. Aussi pour tout terrain constructible en zone humide.
 
 ### Enrobé Aix-en-Provence : 30 à 55 €/m² posé, devis gratuit 24 h
-URL : https://stp-terrassement.com/enrobe-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/enrobe-aix-en-provence.html · mise à jour : 2026-12-03
 
 **Quel est le prix de la pose d'enrobé au m² à Aix-en-Provence ?** La pose d'un enrobé à chaud noir à Aix-en-Provence coûte 30 à 55 €/m² TTC, hors préparation du support, selon l'épaisseur et la surface totale. Une allée de garage de 30 m² en enrobé revient à 1 800 à 3 000 € tout compris.
 
@@ -2119,7 +2119,7 @@ URL : https://stp-terrassement.com/fondations-maison-aix-en-provence.html · mis
 **Semelle filante ou radier : comment choisir ?** Les semelles filantes conviennent aux sols porteurs (calcaire, gravier) avec une bonne portance homogène. Le radier est recommandé pour les sols argileux, hétérogènes ou remblayés.
 
 ### Goudronnage Aix-en-Provence : dès 15 €/m², devis gratuit 24 h
-URL : https://stp-terrassement.com/goudronnage-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/goudronnage-aix-en-provence.html · mise à jour : 2026-12-03
 
 **Quel est le prix du goudronnage au m² ?** À Aix-en-Provence, le goudronnage coûte 15 à 30 €/m² en bicouche et 30 à 55 €/m² en enrobé à chaud, TTC et hors préparation du support. Le prix dépend de la surface, de l'épaisseur et des travaux préparatoires. Demandez votre devis gratuit.
 
@@ -2146,7 +2146,7 @@ URL : https://stp-terrassement.com/nivellement-terrain-aix-en-provence.html · m
 **Quelle tolérance altimétrique ?** ± 2 cm pour voirie, ± 1 cm pour construction, ± 0,5 cm pour dallage. Le laser permet d'atteindre ± 1 cm en standard.
 
 ### Pavés autobloquants Aix-en-Provence : pose, devis 24 h
-URL : https://stp-terrassement.com/paves-autobloquants-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/paves-autobloquants-aix-en-provence.html · mise à jour : 2026-11-29
 
 **Quel est le prix de la pose de pavés autobloquants au m² ?** Les pavés béton fournis et posés coûtent 50 à 90 € par m² en 6 cm et 60 à 110 € par m² en 8 cm carrossable, selon le type de pavé et le motif de calepinage. Ce tarif comprend le lit de sable, la pose et les joints ; le décaissement et le fond de forme sont chiffrés en plus. Demandez votre devis gratuit.
 
@@ -2155,7 +2155,7 @@ URL : https://stp-terrassement.com/paves-autobloquants-aix-en-provence.html · m
 **Quelle préparation faut-il avant de poser des pavés ?** La préparation comprend le décaissement (25-35 cm), la pose d'un géotextile, un fond de forme en GNT compactée (15-20 cm), puis un lit de sable (3-5 cm). Les bordures périphériques sont posées avant les pavés.
 
 ### Raccordement tout-à-l'égout Aix-en-Provence : prix 2027, devis
-URL : https://stp-terrassement.com/raccordement-tout-egout-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/raccordement-tout-egout-aix-en-provence.html · mise à jour : 2026-12-03
 
 **Quel est le prix d'un raccordement tout-à-l'égout ?** La partie privée du raccordement coûte entre 3 000€ et 9 000€ à Aix-en-Provence (travaux).
 
@@ -2173,7 +2173,7 @@ URL : https://stp-terrassement.com/terrassement-aix-en-provence.html · mise à 
 **Combien de temps dure un terrassement de maison ?** Pour une maison individuelle sur terrain plat et accessible, comptez 2 à 4 jours : décapage de la terre végétale, décaissement de la plateforme, ouverture des fouilles et réglage.
 
 ### Terrassement piscine Aix-en-Provence : prix 2027, devis 24 h
-URL : https://stp-terrassement.com/terrassement-piscine-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-piscine-aix-en-provence.html · mise à jour : 2026-12-03
 
 **Quel est le prix d'un terrassement pour piscine ?** Le terrassement piscine à Aix-en-Provence coûte 1 500 à 3 000 € pour un bassin de 6 × 3 m et 2 500 à 5 000 € pour un 8 × 4 m, en sol meuble. En sol rocheux, le terrassement se paie 50 à 90 €/m³ au brise-roche. Le prix comprend l'excavation et le fond de forme ; l'évacuation des déblais s'ajoute, à 25 à 35 €/m³ vers une décharge à moins de 10 km.
 
@@ -2182,7 +2182,7 @@ URL : https://stp-terrassement.com/terrassement-piscine-aix-en-provence.html · 
 **Combien de temps dure un terrassement piscine ?** Le terrassement d'une piscine standard dure 1 à 2 jours en sol meuble et 2 à 4 jours en sol rocheux. L'évacuation des déblais nécessite 3 à 6 rotations de camion benne (volume de 30 à 60 m³). Notre équipement performant garantit des délais courts.
 
 ### Terrassement terrain constructible Aix : devis 24 h
-URL : https://stp-terrassement.com/terrassement-terrain-constructible-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-terrain-constructible-aix-en-provence.html · mise à jour : 2026-11-29
 
 **Combien coûte le terrassement d'un terrain constructible ?** 25 à 40 €/m³ en terrain plat et en sol meuble, 35 à 55 €/m³ en terrain en pente et 50 à 90 €/m³ dans le rocher. Le budget d'une maison dépend du sol, de la pente et du volume de déblais : il est chiffré sur devis. Devis gratuit personnalisé.
 
@@ -2191,7 +2191,7 @@ URL : https://stp-terrassement.com/terrassement-terrain-constructible-aix-en-pro
 **Qu'est-ce que le piquetage d'un terrain ?** Le piquetage est le report sur le terrain des limites de la future construction à l'aide de piquets et chaises d'implantation. Il matérialise l'emprise exacte, les cotes de niveau et la position des fouilles.
 
 ### Viabilisation de terrain Aix-en-Provence : devis 24 h
-URL : https://stp-terrassement.com/viabilisation-terrain-aix-en-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/viabilisation-terrain-aix-en-provence.html · mise à jour : 2026-11-29
 
 **Quel est le prix de la viabilisation d'un terrain ?** La viabilisation complète (eau, électricité, assainissement collectif, télécom) coûte entre 7 000€ et 18 000€ TTC hors PFAC à Aix-en-Provence, tranchées et factures des concessionnaires comprises.
 
@@ -2200,7 +2200,7 @@ URL : https://stp-terrassement.com/viabilisation-terrain-aix-en-provence.html ·
 **Combien de temps pour viabiliser un terrain ?** Les travaux de tranchées prennent 5 à 10 jours. Les délais administratifs (demandes de raccordement aux concessionnaires) s'étalent sur 2 à 6 mois. Lancez les démarches dès l'obtention du permis de construire. Contactez-nous pour anticiper.
 
 ### Aménagement extérieur Marseille : allée, cour, pavés, devis 24 h
-URL : https://stp-terrassement.com/amenagement-exterieur-marseille.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/amenagement-exterieur-marseille.html · mise à jour : 2026-11-29
 
 **Quel est le prix d'une allée en enrobé à Marseille ?** À Marseille, une allée en enrobé coûte 30 à 55 € par m² en enrobé à chaud, 25 à 40 € en enrobé à froid (réparations) et 15 à 30 € en bicouche, hors préparation du support, selon l'épaisseur (5 à 10 cm) et l'accessibilité du chantier.
 
@@ -2227,7 +2227,7 @@ URL : https://stp-terrassement.com/demolition-marseille.html · mise à jour : 2
 **Le diagnostic amiante est-il obligatoire avant démolition à Marseille ?** Oui : un repérage de l'amiante avant démolition, réalisé par un opérateur certifié, est obligatoire pour tout immeuble dont le permis de construire a été délivré avant le 1er juillet 1997. À Marseille, une grande partie du parc immobilier est concernée.
 
 ### Drainage de terrain Marseille : étude et devis 24 h
-URL : https://stp-terrassement.com/drainage-terrain-marseille.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/drainage-terrain-marseille.html · mise à jour : 2026-11-29
 
 **Quel est le prix du drainage au mètre linéaire à Marseille ?** Entre 40€ et 80€ TTC/ml en construction neuve (fouille ouverte) et 150€ à 300€/ml autour d'une maison existante, selon le type et la profondeur.
 
@@ -2254,7 +2254,7 @@ URL : https://stp-terrassement.com/enrochement-marseille.html · mise à jour : 
 **Faut-il un permis de construire pour un enrochement à Marseille ?** Un mur de soutènement, enrochement compris, est dispensé de toute formalité par le code de l'urbanisme (article R*421-3), sauf dans le périmètre d'un site patrimonial remarquable ou aux abords d'un monument historique. Si le chantier crée un remblai ou un déblai de plus de 2 m de haut sur au moins 100 m², une déclaration préalable est requise. Le plan local d'urbanisme peut fixer des règles (recul, hauteur, aspect) : renseignez-vous en mairie.
 
 ### Fouilles de fondations à Marseille : terrassement, devis 24 h
-URL : https://stp-terrassement.com/fondations-maison-marseille.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/fondations-maison-marseille.html · mise à jour : 2026-11-29
 
 **Quel est le prix des fondations pour une maison à Marseille ?** Les fondations pour une maison à Marseille coûtent 100 à 200 €/ml en semelles filantes et 120 à 200 €/m² pour un radier. Le budget total se chiffre sur devis, selon le sol et le type de fondation. Demandez votre devis gratuit.
 
@@ -2299,7 +2299,7 @@ URL : https://stp-terrassement.com/raccordement-tout-egout-marseille.html · mis
 **Quelles sont les démarches pour se raccorder à Marseille ?** Les démarches comprennent la demande auprès de la Métropole AMP, l'obtention du permis de fouille, la réalisation des travaux et le contrôle de conformité SERAMM. STP Terrassement vous accompagne dans toutes les étapes.
 
 ### Entreprise terrassement Marseille : devis gratuit 24 h
-URL : https://stp-terrassement.com/terrassement-marseille.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-marseille.html · mise à jour : 2026-12-03
 
 **Quel est le coût d'un terrassement à Marseille ?** Un terrassement à Marseille coûte 25 à 40 €/m³ en sol meuble, 35 à 55 €/m³ en terrain en pente et 50 à 90 €/m³ dans les sols calcaires et rocheux, fréquents dans la ville, qui demandent un brise-roche hydraulique.
 
@@ -2308,7 +2308,7 @@ URL : https://stp-terrassement.com/terrassement-marseille.html · mise à jour :
 **Intervenez-vous dans tous les arrondissements de Marseille ?** Oui, nous intervenons dans tous les arrondissements de Marseille, du Vieux-Port aux quartiers Nord, en passant par les quartiers résidentiels de la Treille, La Valentine, Saint-Julien et Château-Gombert.
 
 ### Terrassement piscine Marseille : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/terrassement-piscine-marseille.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-piscine-marseille.html · mise à jour : 2026-12-03
 
 **Combien coûte un terrassement piscine à Marseille ?** Le terrassement piscine à Marseille coûte 1 500 à 3 000 € pour un bassin de 6 × 3 m et 2 500 à 5 000 € pour un 8 × 4 m, en sol meuble. Sur calcaire nécessitant un BRH, le terrassement se paie 50 à 90 €/m³. Un accès chantier restreint (minipelle compacte, évacuation manuelle) allonge le chantier : le supplément est chiffré sur devis.
 
@@ -2326,7 +2326,7 @@ URL : https://stp-terrassement.com/viabilisation-terrain-marseille.html · mise 
 **Combien de temps dure la viabilisation d'un terrain ?** Les travaux de terrassement durent 5 à 10 jours. Les délais administratifs (demandes de raccordement) prennent 2 à 4 mois. Le calcaire dur de Marseille peut rallonger les travaux de terrassement.
 
 ### VRD et assainissement Marseille : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/vrd-assainissement-marseille.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/vrd-assainissement-marseille.html · mise à jour : 2026-12-03
 
 **Combien coûte un raccordement VRD à Marseille ?** Le prix d'un raccordement VRD complet (eau, électricité, assainissement collectif, télécom) à Marseille varie entre 7 000€ et 18 000€ hors PFAC selon la distance aux réseaux publics, le nombre de réseaux et les contraintes du sous-sol urbain.
 
@@ -2335,7 +2335,7 @@ URL : https://stp-terrassement.com/vrd-assainissement-marseille.html · mise à 
 **Quelles autorisations pour des travaux VRD à Marseille ?** Les travaux VRD à Marseille requièrent un arrêté de voirie pour occupation du domaine public, une DICT pour localiser les réseaux existants, et des autorisations spécifiques auprès de chaque concessionnaire.
 
 ### Terrassement Les Milles : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-les-milles.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-les-milles.html · mise à jour : 2026-12-03
 
 **Faites-vous du terrassement commercial aux Milles ?** Oui, STP Terrassement est spécialisé dans les terrassements commerciaux et industriels sur la Zone d'Activités des Milles. Nous réalisons le décaissement, le nivellement et le compactage de plateformes pour entrepôts, bureaux, commerces et parkings.
 
@@ -2344,7 +2344,7 @@ URL : https://stp-terrassement.com/terrassement-les-milles.html · mise à jour 
 **Le sol des Milles est-il facile ?** Le terrain alluvial des Milles, constitué des dépôts de la rivière Arc, est globalement facile à terrasser. Le sol meuble permet un décaissement rapide à la pelle mécanique sans recours systématique au brise-roche.
 
 ### Terrassement Luynes : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-luynes.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-luynes.html · mise à jour : 2026-12-03
 
 **Quel prix pour un terrassement à Luynes ?** Le terrassement à Luynes coûte 25 à 40 €/m³ en sol meuble : le terrain plat et notre proximité placent la plupart des chantiers dans cette fourchette. Le budget d'une maison se chiffre sur devis, après visite. Devis gratuit sous 24h.
 
@@ -2353,7 +2353,7 @@ URL : https://stp-terrassement.com/terrassement-luynes.html · mise à jour : 20
 **Le terrain plat est-il un avantage ?** Oui, le relief plat de Luynes est un avantage considérable. Le décaissement est plus rapide, le nivellement nécessite moins de remblai, et le compactage est plus homogène.
 
 ### Terrassement Simiane-Collongue : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/terrassement-simiane-collongue.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-simiane-collongue.html · mise à jour : 2026-12-03
 
 **Comment terrasser un terrain en pente à Simiane-Collongue ?** Le terrassement en pente à Simiane-Collongue se réalise par la création de plateformes en paliers. Nous commençons par le décaissement depuis le haut du terrain, avec gestion des déblais vers le bas ou évacuation.
 
@@ -2380,7 +2380,7 @@ URL : https://stp-terrassement.com/demolition-gardanne.html · mise à jour : 20
 **STP peut-il démolir d'anciennes structures industrielles à Gardanne ?** Oui, nous sommes spécialisés dans la démolition de structures industrielles : anciens ateliers, hangars, cheminées, dalles béton renforcées.
 
 ### Enrobé Gardanne : 30 à 55 €/m² posé, devis gratuit 24 h
-URL : https://stp-terrassement.com/enrobe-gardanne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/enrobe-gardanne.html · mise à jour : 2026-12-03
 
 **Quel est le prix de la pose d'enrobé au m² à Gardanne ?** La pose d'un enrobé à chaud noir à Gardanne coûte 30 à 55 €/m² TTC, hors préparation du support, selon l'épaisseur et la surface.
 
@@ -2407,7 +2407,7 @@ URL : https://stp-terrassement.com/terrassement-gardanne.html · mise à jour : 
 **Intervenez-vous rapidement à Gardanne ?** Oui, Gardanne se situe à seulement 10 km d'Aix-en-Provence, soit 15 minutes de trajet. STP Terrassement intervient très rapidement sur Gardanne et les communes voisines comme Mimet, Simiane-Collongue et Bouc-Bel-Air.
 
 ### Terrassement piscine Gardanne : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/terrassement-piscine-gardanne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-piscine-gardanne.html · mise à jour : 2026-12-03
 
 **Combien coûte le terrassement d'une piscine à Gardanne ?** Le terrassement piscine à Gardanne coûte 2 500 à 5 000 € pour une piscine standard (8x4m) en sol meuble. Ce prix comprend l'excavation et le réglage du fond ; l'évacuation des terres s'ajoute, à 25 à 35 €/m³ vers une décharge à moins de 10 km.
 
@@ -2425,7 +2425,7 @@ URL : https://stp-terrassement.com/viabilisation-terrain-gardanne.html · mise �
 **Combien de temps dure la viabilisation ?** Les travaux de tranchées durent 3 à 7 jours. Les démarches administratives (demandes de raccordement) prennent 2 à 4 mois.
 
 ### VRD et assainissement Gardanne : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/vrd-assainissement-gardanne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/vrd-assainissement-gardanne.html · mise à jour : 2026-12-03
 
 **Combien coûte un raccordement VRD à Gardanne ?** Le prix d'un raccordement VRD complet (eau, électricité, assainissement collectif, télécom) à Gardanne varie entre 7 000€ et 18 000€ hors PFAC selon la distance aux réseaux, le nombre de raccordements et la nature du sol argileux qui peut nécessiter des précautions supplémentaires.
 
@@ -2434,7 +2434,7 @@ URL : https://stp-terrassement.com/vrd-assainissement-gardanne.html · mise à j
 **Gardanne est-elle desservie par le tout-à-l'égout ?** Le centre de Gardanne et les quartiers principaux sont desservis par le réseau eaux usées collectif.
 
 ### Aménagement extérieur Bouc-Bel-Air : allée, cour, pavés
-URL : https://stp-terrassement.com/amenagement-exterieur-bouc-bel-air.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/amenagement-exterieur-bouc-bel-air.html · mise à jour : 2026-12-03
 
 **Comment aménager une allée sur terrain rocheux à Bouc-Bel-Air ?** Les terrains rocheux calcaires de Bouc-Bel-Air nécessitent souvent un brise-roche hydraulique (BRH) pour le décaissement.
 
@@ -2452,7 +2452,7 @@ URL : https://stp-terrassement.com/demolition-bouc-bel-air.html · mise à jour 
 **Comment gérer la démolition sur un terrain en pente ?** Bouc-Bel-Air se caractérise par un relief collinaire. Nos équipes utilisent des engins adaptés aux terrains en pente : mini-pelles sur chenilles, pelles araignées.
 
 ### Enrobé Bouc-Bel-Air : 30 à 55 €/m² posé, devis gratuit 24 h
-URL : https://stp-terrassement.com/enrobe-bouc-bel-air.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/enrobe-bouc-bel-air.html · mise à jour : 2026-12-03
 
 **Quel est le prix de l'enrobé au m² à Bouc-Bel-Air ?** Un enrobé à chaud noir coûte 30 à 55 €/m² TTC, hors préparation du support. Sur la roche calcaire, le décaissement au BRH se chiffre à part, 50 à 90 € par m³ extrait. L'enrobé coloré coûte 45 à 75 €/m². Demandez votre devis gratuit.
 
@@ -2497,7 +2497,7 @@ URL : https://stp-terrassement.com/terrassement-piscine-bouc-bel-air.html · mis
 **Quelle piscine pour un terrain en pente ?** La piscine à débordement est idéale pour les terrains en pente de Bouc-Bel-Air, offrant une vue panoramique spectaculaire. La piscine béton (maçonnée ou projetée) s'adapte parfaitement aux formes du terrain.
 
 ### VRD et assainissement Bouc-Bel-Air : prix 2027, devis 24 h
-URL : https://stp-terrassement.com/vrd-assainissement-bouc-bel-air.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/vrd-assainissement-bouc-bel-air.html · mise à jour : 2026-12-03
 
 **Combien coûte un raccordement VRD à Bouc-Bel-Air ?** Le prix d'un raccordement VRD complet (eau, électricité, assainissement collectif, télécom) à Bouc-Bel-Air varie entre 7 000€ et 18 000€ hors PFAC. Le terrain vallonné et les accès parfois difficiles dans les lotissements augmentent les coûts.
 
@@ -2533,7 +2533,7 @@ URL : https://stp-terrassement.com/demolition-vitrolles.html · mise à jour : 2
 **Le désamiantage est-il fréquent sur les chantiers de Vitrolles ?** Oui, de nombreux bâtiments de Vitrolles datent des années 1960-1980, période intensive d'utilisation de l'amiante. Un repérage de l'amiante avant démolition, réalisé par un opérateur certifié, est obligatoire pour tout immeuble dont le permis de construire a été délivré avant le 1er juillet 1997.
 
 ### Enrobé Vitrolles : 30 à 55 €/m² posé, devis gratuit 24 h
-URL : https://stp-terrassement.com/enrobe-vitrolles.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/enrobe-vitrolles.html · mise à jour : 2026-12-03
 
 **Quel est le prix de la pose d'enrobé au m² à Vitrolles ?** La pose d'un enrobé à chaud noir à Vitrolles coûte 30 à 55 €/m² TTC, hors préparation du support, selon l'épaisseur et la surface. Une allée de garage de 30 m² en enrobé revient à 1 800 à 3 000 € tout compris.
 
@@ -2578,7 +2578,7 @@ URL : https://stp-terrassement.com/terrassement-vitrolles.html · mise à jour :
 **Combien coûte un terrassement à Vitrolles ?** Compter 25 à 40 €/m³ en terrain plat et en sol meuble, et 35 à 55 €/m³ en terrain en pente. Les terrains plats des zones commerciales sont moins coûteux à terrasser que les parcelles en hauteur. Demandez votre devis gratuit.
 
 ### VRD et assainissement Vitrolles : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/vrd-assainissement-vitrolles.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/vrd-assainissement-vitrolles.html · mise à jour : 2026-12-03
 
 **Quel est le prix d'une viabilisation à Vitrolles ?** Le coût de viabilisation à Vitrolles varie entre 7 000€ et 18 000€ hors PFAC pour un terrain résidentiel. Le prix dépend de la distance aux réseaux publics, du nombre de raccordements à réaliser et de la nature du sol.
 
@@ -2587,7 +2587,7 @@ URL : https://stp-terrassement.com/vrd-assainissement-vitrolles.html · mise à 
 **Comment fonctionne l'assainissement individuel à Vitrolles ?** Dans les zones de Vitrolles non raccordées au réseau collectif, un assainissement individuel est requis. L'installation comprend : fosse toutes eaux (3000L minimum), filtre compact ou micro-station.
 
 ### Aménagement extérieur Marignane : allée, cour, pavés, devis
-URL : https://stp-terrassement.com/amenagement-exterieur-marignane.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/amenagement-exterieur-marignane.html · mise à jour : 2026-11-29
 
 **Quel est le prix de l'enrobé à Marignane ?** L'enrobé à chaud à Marignane coûte 30 à 55 €/m² posé, hors préparation du support. Le décaissement et la grave de fondation se chiffrent en plus, sur devis.
 
@@ -2605,7 +2605,7 @@ URL : https://stp-terrassement.com/demolition-marignane.html · mise à jour : 2
 **Le désamiantage est-il fréquent à Marignane ?** Très fréquent. Les bâtiments industriels et commerciaux de Marignane, largement construits entre 1960 et 1990, utilisaient couramment l'amiante (toitures fibrociment, calorifugeages, dalles de sol).
 
 ### Enrobé Marignane : 30 à 55 €/m² posé, devis gratuit 24 h
-URL : https://stp-terrassement.com/enrobe-marignane.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/enrobe-marignane.html · mise à jour : 2026-12-03
 
 **Quel est le prix de la pose d'enrobé au m² à Marignane ?** La pose d'un enrobé à chaud noir à Marignane coûte 30 à 55 €/m² TTC, hors préparation du support, selon la surface. Le terrain plat de Marignane permet de réduire les coûts de terrassement préparatoire par rapport aux zones vallonnées.
 
@@ -2641,7 +2641,7 @@ URL : https://stp-terrassement.com/terrassement-piscine-marignane.html · mise �
 **Comment se passe l'évacuation des terres à Marignane ?** Les déblais sont chargés dans des camions benne 6x4 et évacués vers une décharge agréée à proximité de Marignane. Pour une piscine standard 8x4m, comptez 50 à 60 m³ de terre à évacuer, soit environ 4 à 5 rotations de camion.
 
 ### VRD et assainissement Marignane : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/vrd-assainissement-marignane.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/vrd-assainissement-marignane.html · mise à jour : 2026-12-03
 
 **Combien coûte une viabilisation à Marignane ?** La viabilisation à Marignane coûte entre 7 000€ et 18 000€ hors PFAC pour un terrain résidentiel. Le terrain plat et meuble réduit les coûts de terrassement pour les tranchées techniques (25-35€/ml en terre ordinaire contre 40-70€/ml en sol rocheux).
 
@@ -2650,7 +2650,7 @@ URL : https://stp-terrassement.com/vrd-assainissement-marignane.html · mise à 
 **Comment fonctionne l'assainissement à Marignane ?** Marignane dispose d'un réseau d'assainissement collectif bien développé. Le raccordement au collecteur public est la solution standard : pose de canalisation PVC avec pente réglementaire (1-3 cm/m), regard de visite et boîte de branchement.
 
 ### Aménagement extérieur Aubagne : allée, cour, pavés, devis 24 h
-URL : https://stp-terrassement.com/amenagement-exterieur-aubagne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/amenagement-exterieur-aubagne.html · mise à jour : 2026-11-29
 
 **Quel type d'enrobé choisir pour une allée à Aubagne ?** À Aubagne, le choix dépend de votre terrain : en plaine (vallée de l'Huveaune), l'enrobé à chaud standard (6-8 cm) sur fond de forme classique en grave bitume convient parfaitement.
 
@@ -2704,7 +2704,7 @@ URL : https://stp-terrassement.com/raccordement-tout-egout-aubagne.html · mise 
 **Que faire de l'ancienne fosse septique ?** La fosse doit être vidangée par un professionnel agréé, puis neutralisée (percement du fond) et comblée au sable ou gravier. STP Terrassement réalise la neutralisation mécanique et le comblement.
 
 ### Terrassement Aubagne : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-aubagne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-aubagne.html · mise à jour : 2026-12-03
 
 **Quelles sont les particularités du sol à Aubagne ?** Aubagne présente des sols variés : argile dans la vallée de l'Huveaune, calcaire et marne sur les contreforts du Garlaban. Cette diversité nécessite une étude de sol G1/G2 préalable. Demandez votre devis gratuit.
 
@@ -2713,7 +2713,7 @@ URL : https://stp-terrassement.com/terrassement-aubagne.html · mise à jour : 2
 **Intervenez-vous dans les collines du Garlaban ?** Oui, STP Terrassement intervient sur les terrains en pente des collines d'Aubagne et du massif du Garlaban. Nos minipelles compactes accèdent aux chemins étroits et nos brise-roches hydrauliques traitent les affleurements calcaires. Contactez-nous.
 
 ### Terrassement piscine Aubagne : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/terrassement-piscine-aubagne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-piscine-aubagne.html · mise à jour : 2026-12-03
 
 **Quel est le prix du terrassement piscine à Aubagne ?** Le terrassement piscine à Aubagne coûte 1 500 à 3 000 € pour un bassin de 6 × 3 m et 2 500 à 5 000 € pour un 8 × 4 m, en sol meuble. Dans le calcaire dur, le recours au brise-roche porte le terrassement à 50 à 90 €/m³. Demandez votre devis gratuit.
 
@@ -2722,7 +2722,7 @@ URL : https://stp-terrassement.com/terrassement-piscine-aubagne.html · mise à 
 **Peut-on installer une piscine sur terrain en pente ?** Oui, c'est fréquent dans les collines du Garlaban. Le terrassement crée une plateforme horizontale par déblai/remblai. Un mur de soutènement stabilise les terres en amont. STP Terrassement maîtrise ces techniques de terrassement en terrain vallonné.
 
 ### VRD et assainissement Aubagne : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/vrd-assainissement-aubagne.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/vrd-assainissement-aubagne.html · mise à jour : 2026-12-03
 
 **Combien coûte un raccordement VRD à Aubagne ?** Le prix d'un raccordement VRD complet (eau, électricité, assainissement collectif, télécom) à Aubagne varie entre 7 000€ et 18 000€ hors PFAC selon la localisation (plaine de l'Huveaune ou hauteurs du Garlaban), la distance aux réseaux et la nature du sol.
 
@@ -2731,7 +2731,7 @@ URL : https://stp-terrassement.com/vrd-assainissement-aubagne.html · mise à jo
 **Aubagne dispose-t-elle d'un réseau collectif ?** Le centre d'Aubagne et les quartiers urbanisés sont raccordés au réseau collectif. Les zones en périphérie et les hauteurs du Garlaban nécessitent un assainissement non collectif (fosse septique ou micro-station d'épuration) avec conformité SPANC.
 
 ### Aménagement extérieur Salon-de-Provence : allée, cour, pavés
-URL : https://stp-terrassement.com/amenagement-exterieur-salon-de-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/amenagement-exterieur-salon-de-provence.html · mise à jour : 2026-12-03
 
 **Combien coûte une grande allée en enrobé à Salon-de-Provence ?** À Salon-de-Provence, les grandes allées en enrobé à chaud coûtent 30 à 55 €/m², hors préparation du support. Le terrain plat de la Crau facilite les travaux et réduit les coûts de terrassement.
 
@@ -2749,7 +2749,7 @@ URL : https://stp-terrassement.com/demolition-salon-de-provence.html · mise à 
 **Peut-on démolir pour construire du neuf à Salon-de-Provence ?** Oui, de nombreux projets à Salon-de-Provence impliquent la démolition-reconstruction.
 
 ### Enrobé Salon-de-Provence : 30 à 55 €/m² posé, devis 24 h
-URL : https://stp-terrassement.com/enrobe-salon-de-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/enrobe-salon-de-provence.html · mise à jour : 2026-12-03
 
 **Quel est le prix de la pose d'enrobé au m² à Salon-de-Provence ?** La pose d'un enrobé à chaud noir à Salon-de-Provence coûte 30 à 55 €/m² TTC, hors préparation du support, selon l'épaisseur et la surface totale.
 
@@ -2767,7 +2767,7 @@ URL : https://stp-terrassement.com/fondations-maison-salon-de-provence.html · m
 **L'étude de sol est-elle obligatoire à Salon-de-Provence ?** Oui, depuis la loi ELAN de 2018, l'étude géotechnique est obligatoire pour toute construction de maison individuelle dans les zones exposées au retrait-gonflement des argiles. Certains secteurs de Salon-de-Provence sont classés en zone d'aléa moyen.
 
 ### Terrassement piscine Salon-de-Provence : prix 2027, devis 24 h
-URL : https://stp-terrassement.com/terrassement-piscine-salon-de-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-piscine-salon-de-provence.html · mise à jour : 2026-12-03
 
 **Quel est le prix du terrassement piscine à Salon-de-Provence ?** Le terrassement piscine à Salon-de-Provence coûte 1 500 à 3 000 € pour un bassin de 6 × 3 m et 2 500 à 5 000 € pour un 8 × 4 m, en sol meuble, selon l'accessibilité du terrain. Le sol alluvionnaire de la Crau facilite l'excavation, là où un terrain rocheux se terrasse à 50 à 90 €/m³.
 
@@ -2776,7 +2776,7 @@ URL : https://stp-terrassement.com/terrassement-piscine-salon-de-provence.html �
 **Combien de temps dure le terrassement d'une piscine ?** Le terrassement d'une piscine standard (8x4m) prend 1 à 3 jours à Salon-de-Provence. L'excavation dure 1 jour avec une pelle de 14 à 20 tonnes. L'évacuation des déblais et le remblaiement après pose du bassin nécessitent 1 à 2 jours supplémentaires.
 
 ### Terrassement Salon-de-Provence : prix 2027, devis gratuit 24 h
-URL : https://stp-terrassement.com/terrassement-salon-de-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-salon-de-provence.html · mise à jour : 2026-12-03
 
 **Quel est le type de sol à Salon-de-Provence ?** Salon-de-Provence se situe en bordure de la plaine de la Crau, avec des sols alluviaux composés de galets, graviers et limons. Ces sols offrent généralement une bonne portance mais peuvent contenir des poches d'argile. Demandez un devis gratuit.
 
@@ -2794,7 +2794,7 @@ URL : https://stp-terrassement.com/viabilisation-terrain-salon-de-provence.html 
 **Combien de temps dure la viabilisation ?** Les travaux de terrassement et pose des réseaux durent 1 à 3 semaines. Les raccordements par les concessionnaires (Enedis, service des eaux) nécessitent des délais administratifs supplémentaires de 2 à 6 semaines.
 
 ### VRD et assainissement Salon-de-Provence : prix 2027, devis
-URL : https://stp-terrassement.com/vrd-assainissement-salon-de-provence.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/vrd-assainissement-salon-de-provence.html · mise à jour : 2026-12-03
 
 **Combien coûte une viabilisation de terrain à Salon-de-Provence ?** La viabilisation d'un terrain à Salon-de-Provence coûte entre 7 000€ et 18 000€ hors PFAC. Le terrain plat de la plaine de la Crau facilite les travaux et optimise les coûts.
 
@@ -2866,7 +2866,7 @@ URL : https://stp-terrassement.com/terrassement-trets.html · mise à jour : 202
 **Peut-on convertir un terrain agricole en constructible ?** Si votre terrain a obtenu un changement de destination au PLU, STP Terrassement réalise la conversion complète : décapage de la terre végétale, décaissement, fond de forme, compactage et préparation des fondations.
 
 ### Terrassement Peynier : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-peynier.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-peynier.html · mise à jour : 2026-12-03
 
 **Quel budget pour terrasser à Peynier ?** Le terrassement à Peynier coûte 25 à 40 €/m³ en sol meuble, 35 à 55 €/m³ en terrain en pente et 50 à 90 €/m³ dans le rocher. Les grands terrains permettent souvent une gestion efficace des déblais sur place, réduisant les coûts d'évacuation. La fouille d'une piscine de 8 × 4 m en sol meuble coûte 2 500 à 5 000 €.
 
@@ -2875,7 +2875,7 @@ URL : https://stp-terrassement.com/terrassement-peynier.html · mise à jour : 2
 **Combien de temps pour terrasser à Peynier ?** Un terrassement pour maison individuelle à Peynier dure entre 3 et 7 jours. Les projets sur grandes parcelles avec piscine, aménagements et voirie peuvent nécessiter 10 à 15 jours. Le climat méditerranéen permet de travailler presque toute l'année.
 
 ### Terrassement Meyreuil : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-meyreuil.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-meyreuil.html · mise à jour : 2026-12-03
 
 **Le sol argileux de Meyreuil est-il problématique ?** Le sol argilo-calcaire de Meyreuil est classé en zone de risque pour le retrait-gonflement des argiles. L'argile gonfle avec l'eau et se rétracte en sécheresse, pouvant fissurer les constructions.
 
@@ -2893,7 +2893,7 @@ URL : https://stp-terrassement.com/terrassement-venelles.html · mise à jour : 
 **Quelle durée pour un chantier de terrassement à Venelles ?** Grâce au relief plat de Venelles, un terrassement pour fondations de maison individuelle se réalise en 3 à 5 jours ouvrés. Un projet comprenant maison + piscine + aménagements nécessite 7 à 10 jours.
 
 ### Terrassement Éguilles : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-eguilles.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-eguilles.html · mise à jour : 2026-12-03
 
 **Quel budget pour une villa avec piscine à Éguilles ?** Le terrassement complet d'une villa avec piscine à Éguilles se chiffre sur devis, selon la surface, la profondeur du calcaire et les enrochements nécessaires : compter 50 à 90 €/m³ dans le rocher, et 2 500 à 5 000 € pour la fouille d'une piscine de 8 × 4 m en sol meuble. Le brise-roche représente environ 20% du budget sur les terrains les plus durs.
 
@@ -2920,7 +2920,7 @@ URL : https://stp-terrassement.com/enrobe-pertuis.html · mise à jour : 2026-12
 **Combien de temps pour enrober une allée à Pertuis ?** Une allée de 30 à 80m² prend 1 à 2 jours. Une cour de 100 à 200m² : 2 à 4 jours. Le séchage nécessite 24 à 48h avant circulation. Les délais incluent le décaissement, le fond de forme, les bordures et la pose de l'enrobé.
 
 ### Terrassement Pertuis : 25 à 40 €/m³, devis gratuit sous 24 h
-URL : https://stp-terrassement.com/terrassement-pertuis.html · mise à jour : 2026-12-05
+URL : https://stp-terrassement.com/terrassement-pertuis.html · mise à jour : 2026-12-03
 
 **Quel type de sol trouve-t-on à Pertuis ?** Pertuis se situe dans la vallée de la Durance, avec des sols alluviaux composés de galets, sable et limons. Ces sols drainants offrent une bonne portance mais restent hétérogènes. Demandez votre devis gratuit.
 
