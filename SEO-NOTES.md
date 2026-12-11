@@ -3197,3 +3197,52 @@ comme requête principale.
 - **Liens** : 514 « En savoir plus » nomment ce que montre la page ; environ 200 titres Google recopiés et les puces des guides ont un libellé clair, celui de `plan-du-site.html`, repris par `build-fresh-links.py`. `seo-qa.py` refuse un texte vide de sens, un titre recopié ou une apostrophe perdue.
 - **Pages peu liées** : devis de démolition, de VRD et de raccordement, copropriété, borne de recharge, Peynier. Six communes de `zones-intervention.html` menaient au devis alors qu'elles ont leur page.
 - **Dates** : ces libellés ne datent pas les pages (`unify_labels` dans `build-sitemap.py`, `minor-edits.json`) ; un lien ajouté compte.
+
+## Audit Search Console (11 décembre 2026)
+
+**Constat.** Sur 28 jours, les clics montent (2 287 contre 2 028) mais la position moyenne recule de 8,7 à 11,3.
+Les plus fortes pertes sont sur `blog/enrochement-paysager-guide.html` (−102 clics), `mur-soutenement-guide` (−34),
+`prix-raccordement-eau-potable` (−31), `raccordement-tout-egout-prix` (−28), `cout-demolition-maison` (−21) et
+`prix-fondations-maison` (−17). Toutes ces pages sont indexées, avec la bonne canonique. La Core Web Vitals est verte
+(111 URL rapides) et il n'y a aucune action manuelle. La baisse se produit pendant la core update de novembre 2026
+(10–24 novembre).
+
+**Cause retenue : instabilité des pages, pas un défaut technique.**
+- 146 titres ont été réécrits les 26 et 27 novembre, en pleine mise à jour. Les guides qui ont perdu des clics avaient
+  changé de titre 4 à 6 fois depuis août.
+- 213 pages sur 216 se disaient « mises à jour » le 5 ou le 7 décembre. Le calcul des dates se nourrissait de
+  lui-même : le commit qui écrit une date devenait la dernière modification de la page. Les listes de guides datés
+  (« — maj … ») redataient aussi toutes les pages qui les contiennent.
+
+**Décisions (propriétaire produit).**
+1. **Dates.** `meaningful()` (`build-sitemap.py`) ignore désormais les dates elles-mêmes : dateModified, « Mis à
+   jour le », « Page mise à jour le », bandeau des hubs, `maj-date`, ainsi que les blocs `maj-recentes` et
+   `base-prix`. Les reformulations faites sur tout le site sont listées sous `"*"` dans `minor-edits.json` : byline
+   Perrimond, « assurance décennale », « Bouches-du-Rhône ». Elles sont repliées après le retrait du gras. 56 pages
+   retrouvent leur vraie date. Les dates restantes correspondent à de vrais changements : calculateurs, règles
+   d'urbanisme corrigées, listes de quartiers retirées.
+2. **Titres gelés.** `scripts/frozen-titles.json` liste les 221 titres avec la date de leur dernier changement, et
+   `seo-qa.py` échoue si un titre en diffère. Règle dans `SPECS-SEO-IA.md` §3.1 : au plus un changement de titre tous
+   les 90 jours par page, jamais pendant une core update, jamais sur tout le site d'un coup. `bump-year.py` ne doit
+   plus toucher les titres.
+3. **Enrochement.** Le titre redevient « Enrochement paysager : pierre, jardin et prix au m² », celui du 7 octobre,
+   en place quand la page gagnait. Ses requêtes sont « enrochement », « enrochement pierre » et « enrochement
+   paysager », pas « prix 2027 ». Prix et H1 inchangés.
+4. **« 2027 » gardé** dans les autres titres. Les retirer imposerait une deuxième réécriture de tout le site
+   pendant la core update de décembre.
+5. **Pas de fusion des quatre pages « devis de terrassement »** (guide, comprendre, pourquoi, vérifier). Trois
+   datent du 5 décembre et elles n'ont presque aucune impression : elles ne causent pas la baisse. On
+   réexaminera en janvier avec des données. Si leur recouvrement se confirme, `comprendre-devis-terrassement`
+   rejoindra `devis-terrassement-guide`.
+6. **H1 de `amenagement-allee-carrossable`** (Title Case) laissé tel quel : c'est la page qui gagne le plus
+   (+201 clics).
+
+**Indexation à demander dans Search Console** (environ 10 par jour) :
+- `blog.html`, jamais explorée malgré environ 800 liens internes ;
+- `plan-du-site.html`, `lexique-terrassement.html` ;
+- `mur-soutenement-marseille.html`, dernière exploration le 16 juillet ;
+- puis les guides « détectés, non indexés » : cour-gravier, enrobé coloré, location minipelle, location
+  tractopelle, micro-station, puits perdu, Enedis, tranchée, rabotage, récupération d'eau de pluie.
+
+**Ne plus faire :** des passes qui retouchent titres et méta de dizaines de pages à la fois. Une page qui perd se
+corrige seule, avec ses requêtes Search Console sous les yeux.

@@ -118,7 +118,11 @@ def unify_onpage(blob: str, page=None) -> str:
         blob = blob.replace(new, old)
     blob = HIDDEN_RE.sub('', blob)
     blob = PDF_SUBJECT_RE.sub(r'\1', blob)
-    return BOLD_TAG_RE.sub('', blob)
+    blob = BOLD_TAG_RE.sub('', blob)
+    # '*': site-wide rewordings, folded once bold is gone so « les <strong>Bouches-du-Rhône</strong> » matches too
+    for new, old in MINOR_EDITS.get('*', ()):
+        blob = blob.replace(new, old)
+    return blob
 
 
 # Link labels (December 2026): « En savoir plus » on the « Autres prestations » cards now names what the page
@@ -133,6 +137,29 @@ def unify_labels(blob: str) -> str:
     return CHIP_RE.sub(r'\1', CARD_H3_RE.sub('<h3></h3>', MORE_RE.sub(r'\1', blob)))
 
 
+# The dates themselves (Search Console audit, December 2026). build-dates.py writes the date of the last
+# content change into the page (dateModified, « Mis à jour le », « Page mise à jour le », the hub banner) and
+# the blog lists show each guide's date (« — maj 7 décembre 2026 », the « maj-recentes » block). Counting
+# those as content made dating feed on itself: the commit that wrote a date became the page's newest change,
+# and one guide edited elsewhere redated every page that lists it. By 7 December 2026, 213 of 216 pages
+# claimed an update on the 5th or the 7th. Dates and generated date lists are folded; the « base-prix » line
+# (one sentence pointing to the price grid, written by a script on 97 pages) is folded too.
+DATE_RES = [
+    (re.compile(r'("date(?:Modified|Published)":\s*")[^"]*'), r'\1'),
+    (re.compile(r'(Mis (?:&agrave;|à) jour le )[^<]*'), r'\1'),
+    (re.compile(r'(Derni(?:&egrave;|è)re mise (?:&agrave;|à) jour : )[^<\r\n]*'), r'\1'),
+    (re.compile(r'(<p class="page-updated">.*?<time datetime=")[^"]*(">)[^<]*'), r'\1\2'),
+    (re.compile(r'<span class="maj-date">[^<]*</span>'), ''),
+]
+GENERATED_RE = re.compile(r'<!-- (maj-recentes|base-prix):start -->.*?<!-- \1:end -->', re.S)
+
+
+def unify_dates(blob: str) -> str:
+    for rx, rep in DATE_RES:
+        blob = rx.sub(rep, blob)
+    return GENERATED_RE.sub('', blob)
+
+
 def git(*args):
     return subprocess.run(['git'] + list(args), cwd=ROOT, capture_output=True,
                           text=True, encoding='utf-8', errors='replace').stdout
@@ -143,6 +170,7 @@ def meaningful(blob: str, page=None) -> str:
     Line endings are normalised: a CRLF working copy must compare equal to the LF blob git stores."""
     blob = blob.replace('\r\n', '\n')
     blob = unify_onpage(blob, page)
+    blob = unify_dates(blob)
     blob = BADGE_RE.sub('<span>badge</span>', blob)
     blob = unify_cards(blob)
     blob = unify_typography(blob)

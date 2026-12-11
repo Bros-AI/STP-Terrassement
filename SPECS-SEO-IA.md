@@ -55,6 +55,15 @@ insured company stands behind the numbers.
 - One H1; a visible update date; `dateModified` in JSON-LD equal to that date.
 - Phone link, quote link, and WhatsApp reachable without scrolling on mobile.
 - JSON-LD generated from the visible text, never written by hand.
+- **Frozen titles.** Every `<title>` is listed in `scripts/frozen-titles.json`, with the date it last
+  changed; `seo-qa.py` fails when a page's title differs from that list. A title changes only on
+  purpose, in a commit that updates the entry and its date, at most once every 90 days, never
+  during a Google core update, and never across the whole site in one pass. The year in a title
+  does not change: freshness is said by the visible update date and the « base-prix » line.
+- A visible update date moves only when a reader can see new content: template, menu, footer,
+  cards, wording fixes repeated on every page and the dates themselves are folded out by
+  `scripts/build-sitemap.py` (`meaningful()`); site-wide rewordings go in `scripts/minor-edits.json`
+  under `"*"`.
 - No claim the company cannot prove: no job counts, no years attributed to the company, no
   certification that is not held, no trade the company does not carry out.
 
